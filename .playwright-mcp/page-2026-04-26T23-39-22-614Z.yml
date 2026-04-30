@@ -1,0 +1,169 @@
+- generic [active] [ref=e1]:
+  - region "Notifications alt+T"
+  - alert [ref=e2]
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - link "Eros" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]: Eros
+      - navigation [ref=e8]:
+        - link "Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /
+          - img [ref=e10]
+          - text: Dashboard
+        - link "Search" [ref=e15] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e16]
+          - text: Search
+        - link "Subscriptions" [ref=e19] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e20]
+          - text: Subscriptions
+        - link "Downloads" [ref=e22] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e23]
+          - text: Downloads
+        - link "Jobs" [ref=e26] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e27]
+          - text: Jobs
+        - link "Logs" [ref=e30] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e31]
+          - text: Logs
+        - link "Settings" [ref=e34] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e35]
+          - text: Settings
+      - button "Logout" [ref=e39] [cursor=pointer]:
+        - img [ref=e40]
+        - text: Logout
+    - main [ref=e43]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - heading "Downloads" [level=1] [ref=e47]
+            - paragraph [ref=e48]:
+              - text: Manage your download queue
+              - generic [ref=e49]: (6 active)
+          - paragraph [ref=e50]: "Last updated: 11:39:21 PM"
+        - generic [ref=e51]:
+          - generic [ref=e52]:
+            - img [ref=e53]
+            - textbox "Filter downloads..." [ref=e56]
+          - generic [ref=e57]:
+            - button "All" [ref=e58] [cursor=pointer]
+            - button "Downloading" [ref=e59] [cursor=pointer]
+            - button "Paused" [ref=e60] [cursor=pointer]
+            - button "Completed" [ref=e61] [cursor=pointer]
+            - button "Failed" [ref=e62] [cursor=pointer]
+        - table [ref=e65]:
+          - rowgroup [ref=e66]:
+            - row "Name Progress Size Speed ETA Status Added Actions" [ref=e67]:
+              - columnheader [ref=e68]:
+                - checkbox [ref=e69]
+              - columnheader "Name" [ref=e70]
+              - columnheader "Progress" [ref=e71]
+              - columnheader "Size" [ref=e72]
+              - columnheader "Speed" [ref=e73]
+              - columnheader "ETA" [ref=e74]
+              - columnheader "Status" [ref=e75]
+              - columnheader "Added" [ref=e76]
+              - columnheader "Actions" [ref=e77]
+          - rowgroup [ref=e78]:
+            - row "[OnlyFans] JadeHubX Jade Harper Passionate Fuck With Alex Mack (2026)[1080p][AV1][xFans].mkv 100% 356.73 MB 427.0 B/s 446h 14m downloading just now" [ref=e79]:
+              - cell [ref=e80]:
+                - checkbox [ref=e81]
+              - cell "[OnlyFans] JadeHubX Jade Harper Passionate Fuck With Alex Mack (2026)[1080p][AV1][xFans].mkv" [ref=e82]:
+                - generic [ref=e83]: "[OnlyFans] JadeHubX Jade Harper Passionate Fuck With Alex Mack (2026)[1080p][AV1][xFans].mkv"
+              - cell "100%" [ref=e84]:
+                - generic [ref=e88]: 100%
+              - cell "356.73 MB" [ref=e89]
+              - cell "427.0 B/s" [ref=e90]
+              - cell "446h 14m" [ref=e91]
+              - cell "downloading" [ref=e92]:
+                - generic [ref=e93]: downloading
+              - cell "just now" [ref=e94]
+              - cell [ref=e95]:
+                - button [ref=e96] [cursor=pointer]:
+                  - img [ref=e97]
+            - row "FantasyPOV 26 01 09 Jade Harper XXX 2160p MP4-WRB [XC] 1500% 1.75 GB 6.0 B/s 126h 40m downloading just now" [ref=e101]:
+              - cell [ref=e102]:
+                - checkbox [ref=e103]
+              - cell "FantasyPOV 26 01 09 Jade Harper XXX 2160p MP4-WRB [XC]" [ref=e104]:
+                - generic [ref=e105]: FantasyPOV 26 01 09 Jade Harper XXX 2160p MP4-WRB [XC]
+              - cell "1500%" [ref=e106]:
+                - generic [ref=e110]: 1500%
+              - cell "1.75 GB" [ref=e111]
+              - cell "6.0 B/s" [ref=e112]
+              - cell "126h 40m" [ref=e113]
+              - cell "downloading" [ref=e114]:
+                - generic [ref=e115]: downloading
+              - cell "just now" [ref=e116]
+              - cell [ref=e117]:
+                - button [ref=e118] [cursor=pointer]:
+                  - img [ref=e119]
+            - row "FantasyPOV 25 06 19 Jade Harper XXX 2160p MP4-WRB [XC] 3000% 2.55 GB 66.1 KB/s 4h 18m downloading just now" [ref=e123]:
+              - cell [ref=e124]:
+                - checkbox [ref=e125]
+              - cell "FantasyPOV 25 06 19 Jade Harper XXX 2160p MP4-WRB [XC]" [ref=e126]:
+                - generic [ref=e127]: FantasyPOV 25 06 19 Jade Harper XXX 2160p MP4-WRB [XC]
+              - cell "3000%" [ref=e128]:
+                - generic [ref=e132]: 3000%
+              - cell "2.55 GB" [ref=e133]
+              - cell "66.1 KB/s" [ref=e134]
+              - cell "4h 18m" [ref=e135]
+              - cell "downloading" [ref=e136]:
+                - generic [ref=e137]: downloading
+              - cell "just now" [ref=e138]
+              - cell [ref=e139]:
+                - button [ref=e140] [cursor=pointer]:
+                  - img [ref=e141]
+            - row "OnlyFans 26 03 01 Jade Harper Busty Beach Vibes With Jade XXX V 0% 1.52 GB 0 B/s -- queued just now" [ref=e145]:
+              - cell [ref=e146]:
+                - checkbox [ref=e147]
+              - cell "OnlyFans 26 03 01 Jade Harper Busty Beach Vibes With Jade XXX V" [ref=e148]:
+                - generic [ref=e149]: OnlyFans 26 03 01 Jade Harper Busty Beach Vibes With Jade XXX V
+              - cell "0%" [ref=e150]:
+                - generic [ref=e153]: 0%
+              - cell "1.52 GB" [ref=e154]
+              - cell "0 B/s" [ref=e155]
+              - cell "--" [ref=e156]
+              - cell "queued" [ref=e157]:
+                - generic [ref=e158]: queued
+              - cell "just now" [ref=e159]
+              - cell [ref=e160]:
+                - button [ref=e161] [cursor=pointer]:
+                  - img [ref=e162]
+            - row "[ManyVids] ShadeOfOnyx Jade Harper Natural G Cup Stunner Jade Harpers Audition Tryouts [sdXXX].mkv 0% 191.23 MB 0 B/s -- queued just now" [ref=e166]:
+              - cell [ref=e167]:
+                - checkbox [ref=e168]
+              - cell "[ManyVids] ShadeOfOnyx Jade Harper Natural G Cup Stunner Jade Harpers Audition Tryouts [sdXXX].mkv" [ref=e169]:
+                - generic [ref=e170]: "[ManyVids] ShadeOfOnyx Jade Harper Natural G Cup Stunner Jade Harpers Audition Tryouts [sdXXX].mkv"
+              - cell "0%" [ref=e171]:
+                - generic [ref=e174]: 0%
+              - cell "191.23 MB" [ref=e175]
+              - cell "0 B/s" [ref=e176]
+              - cell "--" [ref=e177]
+              - cell "queued" [ref=e178]:
+                - generic [ref=e179]: queued
+              - cell "just now" [ref=e180]
+              - cell [ref=e181]:
+                - button [ref=e182] [cursor=pointer]:
+                  - img [ref=e183]
+            - row "Jade Harper, Violet Grey - Bisexual Aussie Roommates Share A Huge Creampie 2160p 0% 3.03 GB 0 B/s -- queued just now" [ref=e187]:
+              - cell [ref=e188]:
+                - checkbox [ref=e189]
+              - cell "Jade Harper, Violet Grey - Bisexual Aussie Roommates Share A Huge Creampie 2160p" [ref=e190]:
+                - generic [ref=e191]: Jade Harper, Violet Grey - Bisexual Aussie Roommates Share A Huge Creampie 2160p
+              - cell "0%" [ref=e192]:
+                - generic [ref=e195]: 0%
+              - cell "3.03 GB" [ref=e196]
+              - cell "0 B/s" [ref=e197]
+              - cell "--" [ref=e198]
+              - cell "queued" [ref=e199]:
+                - generic [ref=e200]: queued
+              - cell "just now" [ref=e201]
+              - cell [ref=e202]:
+                - button [ref=e203] [cursor=pointer]:
+                  - img [ref=e204]

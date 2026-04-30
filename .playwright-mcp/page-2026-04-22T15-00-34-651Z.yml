@@ -1,0 +1,369 @@
+- generic:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert
+  - generic:
+    - complementary:
+      - generic:
+        - link:
+          - /url: /
+          - generic: Eros
+      - navigation:
+        - link:
+          - /url: /
+          - img
+          - text: Dashboard
+        - link:
+          - /url: /search
+          - img
+          - text: Search
+        - link:
+          - /url: /discovery
+          - img
+          - text: Discovery
+        - link:
+          - /url: /subscriptions
+          - img
+          - text: Subscriptions
+        - link:
+          - /url: /downloads
+          - img
+          - text: Downloads
+        - link:
+          - /url: /jobs
+          - img
+          - text: Jobs
+        - link:
+          - /url: /logs
+          - img
+          - text: Logs
+        - link:
+          - /url: /settings
+          - img
+          - text: Settings
+      - generic:
+        - button:
+          - img
+          - text: Logout
+    - main:
+      - generic:
+        - generic:
+          - generic:
+            - heading [level=1]: Downloads
+            - paragraph:
+              - text: Manage your download queue
+              - generic: (15 active)
+          - paragraph: "Last updated: 3:00:33 PM"
+        - generic:
+          - generic:
+            - img
+            - textbox:
+              - /placeholder: Filter downloads...
+          - generic:
+            - button: All
+            - button: Downloading
+            - button: Paused
+            - button: Completed
+            - button: Failed
+        - generic:
+          - generic:
+            - table:
+              - rowgroup:
+                - row:
+                  - columnheader: Name
+                  - columnheader: Progress
+                  - columnheader: Size
+                  - columnheader: Speed
+                  - columnheader: ETA
+                  - columnheader: Status
+                  - columnheader: Added
+                  - columnheader: Actions
+              - rowgroup:
+                - row:
+                  - cell:
+                    - generic: FantasyPOV 26 01 09 Jade Harper XXX 2160p MP4-WRB [XC]
+                    - generic:
+                      - img
+                      - text: "qBit state: error"
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 1.75 GB
+                  - cell: "-"
+                  - cell: "-"
+                  - cell:
+                    - generic: failed
+                  - cell: just now
+                  - cell:
+                    - button [expanded]:
+                      - img
+                - row:
+                  - cell:
+                    - generic: "[OnlyFans] JadeHubX Jade Harper Green Lingerie Solo (2026)[1080p][AV1][xFans].mkv"
+                    - generic:
+                      - img
+                      - text: "qBit state: error"
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 61.72 MB
+                  - cell: "-"
+                  - cell: "-"
+                  - cell:
+                    - generic: failed
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+                - row:
+                  - cell:
+                    - generic: Jade Harper, Violet Grey - Bisexual Aussie Roommates Share A Huge Creampie 2160p
+                    - generic:
+                      - img
+                      - text: "qBit state: error"
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 3.03 GB
+                  - cell: "-"
+                  - cell: "-"
+                  - cell:
+                    - generic: failed
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+                - row:
+                  - cell:
+                    - generic: Teenikini E63 Dillion Harper And Jade Kush Hump Bunnies 1 480p
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 56.61 MB
+                  - cell: 0 B/s
+                  - cell: 2400h 0m
+                  - cell:
+                    - generic: queued
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+                - row:
+                  - cell:
+                    - generic: Teenikini.E44.Dillion.Harper.And.Jade.Jush.School.Girls.1.XXX.10
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 387.69 MB
+                  - cell: 0 B/s
+                  - cell: 2400h 0m
+                  - cell:
+                    - generic: queued
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+                - row:
+                  - cell:
+                    - generic: "[OnlyFans] JadeHubX Jade Harper Passionate Fuck With Alex Mack (2026)[1080p][AV1][xFans].mkv"
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 356.73 MB
+                  - cell: 0 B/s
+                  - cell: 2400h 0m
+                  - cell:
+                    - generic: queued
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+                - row:
+                  - cell:
+                    - generic: OnlyFans.2025.Jade.Harper.And.Manuel.Ferrara.Round.2.I.Love.Cowgirl.POV.XXX.1080p.MP4-P2P
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 2.50 GB
+                  - cell: 0 B/s
+                  - cell: 2400h 0m
+                  - cell:
+                    - generic: queued
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+                - row:
+                  - cell:
+                    - generic: Teenikini E55 Dillion Harper And Jade Kush Invisible Bikini Teas
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 45.61 MB
+                  - cell: 0 B/s
+                  - cell: 2400h 0m
+                  - cell:
+                    - generic: queued
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+                - row:
+                  - cell:
+                    - generic: FantasyPOV 26 01 09 Jade Harper XXX 1080p MP4-WRB [XC]
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 514.87 MB
+                  - cell: 0 B/s
+                  - cell: 2400h 0m
+                  - cell:
+                    - generic: queued
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+                - row:
+                  - cell:
+                    - generic: OnlyFans 26 03 01 Jade Harper Busty Beach Vibes With Jade XXX V
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 1.52 GB
+                  - cell: 0 B/s
+                  - cell: 2400h 0m
+                  - cell:
+                    - generic: queued
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+                - row:
+                  - cell:
+                    - generic: "[ManyVids] ShadeOfOnyx Jade Harper Natural G Cup Stunner Jade Harpers Audition Tryouts [sdXXX].mkv"
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 191.23 MB
+                  - cell: 0 B/s
+                  - cell: 2400h 0m
+                  - cell:
+                    - generic: queued
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+                - row:
+                  - cell:
+                    - generic: OnlyFans - Jade Harper, Violet Grey - Super Fun Threesome With The Flesh Mechani
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 537.08 MB
+                  - cell: 0 B/s
+                  - cell: 2400h 0m
+                  - cell:
+                    - generic: queued
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+                - row:
+                  - cell:
+                    - generic: OnlyFans 2025 Manuel Ferrara Jade Harper XXX 720p-XLeech.mp4
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 453.86 MB
+                  - cell: 0 B/s
+                  - cell: 2400h 0m
+                  - cell:
+                    - generic: queued
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+                - row:
+                  - cell:
+                    - generic: OnlyFans - Jade Harper, Violet Grey - Bisexual Aussie Roommates Share A Huge
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 646.54 MB
+                  - cell: 0 B/s
+                  - cell: 2400h 0m
+                  - cell:
+                    - generic: queued
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+                - row:
+                  - cell:
+                    - generic: OnlyFans 25 07 19 Jade Harper Aka Jade Hutchison XXX 1080p MP4-
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 1.58 GB
+                  - cell: 0 B/s
+                  - cell: 2400h 0m
+                  - cell:
+                    - generic: queued
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+                - row:
+                  - cell:
+                    - generic: FantasyPOV 25 06 19 Jade Harper XXX 2160p MP4-WRB [XC]
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 2.55 GB
+                  - cell: 0 B/s
+                  - cell: 2400h 0m
+                  - cell:
+                    - generic: queued
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+                - row:
+                  - cell:
+                    - generic: MrLuckyLife - Jade Harper - Busty Beach Vibes With Jade
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 479.47 MB
+                  - cell: 0 B/s
+                  - cell: 2400h 0m
+                  - cell:
+                    - generic: queued
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+                - row:
+                  - cell:
+                    - generic: OnlyFans - Jade Harper, Violet Grey - BGG Creampie Threesome w Zane Walker
+                  - cell:
+                    - generic:
+                      - generic: 0%
+                  - cell: 518.99 MB
+                  - cell: 0 B/s
+                  - cell: 2400h 0m
+                  - cell:
+                    - generic: queued
+                  - cell: just now
+                  - cell:
+                    - button:
+                      - img
+  - menu [active] [ref=e438]:
+    - menuitem "Retry" [ref=e439]:
+      - img [ref=e440]
+      - text: Retry
+    - separator [ref=e443]
+    - menuitem "Remove" [ref=e444]:
+      - img [ref=e445]
+      - text: Remove

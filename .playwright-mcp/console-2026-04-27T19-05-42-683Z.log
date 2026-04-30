@@ -1,0 +1,4 @@
+[    1615ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:9697/api/downloads?page=1&limit=100:0
+[    2628ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:9697/api/downloads?page=1&limit=100:0
+[    4638ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:9697/api/downloads?page=1&limit=100:0
+[   12310ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:9697/login:0

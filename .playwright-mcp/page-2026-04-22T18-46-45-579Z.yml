@@ -1,0 +1,379 @@
+- generic [ref=e10]:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary [ref=e13]:
+      - link "Eros" [ref=e15] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e16]: Eros
+      - navigation [ref=e17]:
+        - link "Dashboard" [ref=e18] [cursor=pointer]:
+          - /url: /
+          - img [ref=e19]
+          - text: Dashboard
+        - link "Search" [ref=e24] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e25]
+          - text: Search
+        - link "Discovery" [ref=e28] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e29]
+          - text: Discovery
+        - link "Subscriptions" [ref=e32] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e33]
+          - text: Subscriptions
+        - link "Downloads" [ref=e35] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e36]
+          - text: Downloads
+        - link "Jobs" [ref=e39] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e40]
+          - text: Jobs
+        - link "Logs" [ref=e43] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e44]
+          - text: Logs
+        - link "Settings" [ref=e47] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e48]
+          - text: Settings
+      - button "Logout" [ref=e52] [cursor=pointer]:
+        - img [ref=e53]
+        - text: Logout
+    - main [ref=e56]:
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - heading "Search" [level=1] [ref=e59]
+          - paragraph [ref=e60]: Search for performers and studios to subscribe
+        - generic [ref=e61]:
+          - img [ref=e62]
+          - textbox "Search performers or studios..." [ref=e65]: Jade
+        - generic [ref=e66]:
+          - tablist [ref=e67]:
+            - tab "All" [selected] [ref=e68] [cursor=pointer]
+            - tab "Performers" [ref=e69] [cursor=pointer]
+            - tab "Studios" [ref=e70] [cursor=pointer]
+          - tabpanel "All" [ref=e71]:
+            - generic [ref=e72]:
+              - generic [ref=e77]:
+                - heading "Performers" [level=3] [ref=e78]:
+                  - img [ref=e79]
+                  - text: Performers
+                - generic [ref=e81]:
+                  - generic [ref=e82]:
+                    - img "Jade" [ref=e84]
+                    - generic [ref=e85]:
+                      - heading "Jade" [level=3] [ref=e86]
+                      - paragraph [ref=e87]: PovTrain
+                      - generic [ref=e88]: American
+                    - button "Subscribe" [ref=e91] [cursor=pointer]: Subscribe
+                  - generic [ref=e93]:
+                    - img "Jade" [ref=e95]
+                    - generic [ref=e96]:
+                      - heading "Jade" [level=3] [ref=e97]
+                      - paragraph [ref=e98]: FTV
+                      - generic [ref=e99]: American
+                    - button "Subscribe" [ref=e102] [cursor=pointer]: Subscribe
+                  - generic [ref=e104]:
+                    - img "Jade" [ref=e106]
+                    - generic [ref=e107]:
+                      - heading "Jade" [level=3] [ref=e108]
+                      - paragraph [ref=e109]: Brunette, DreamNet
+                    - button "Subscribe" [ref=e112] [cursor=pointer]: Subscribe
+                  - generic [ref=e114]:
+                    - img "Jade" [ref=e116]
+                    - generic [ref=e117]:
+                      - heading "Jade" [level=3] [ref=e118]
+                      - paragraph [ref=e119]: DarkBrown, American, b1990
+                      - generic [ref=e120]: American
+                    - button "Subscribe" [ref=e123] [cursor=pointer]: Subscribe
+                  - generic [ref=e125]:
+                    - img "Jade" [ref=e127]
+                    - generic [ref=e128]:
+                      - heading "Jade" [level=3] [ref=e129]
+                      - paragraph [ref=e130]: Asian, c.2014, ExploitedX
+                    - button "Subscribe" [ref=e133] [cursor=pointer]: Subscribe
+                  - generic [ref=e135]:
+                    - img "Jade" [ref=e137]
+                    - generic [ref=e138]:
+                      - heading "Jade" [level=3] [ref=e139]
+                      - paragraph [ref=e140]: Blonde, French, Private
+                      - generic [ref=e141]: French
+                    - button "Subscribe" [ref=e144] [cursor=pointer]: Subscribe
+                  - generic [ref=e146]:
+                    - img "Jade" [ref=e148]
+                    - generic [ref=e149]:
+                      - heading "Jade" [level=3] [ref=e150]
+                      - paragraph [ref=e151]: Brunette, USA, CathysCraving
+                    - button "Subscribe" [ref=e154] [cursor=pointer]: Subscribe
+                  - generic [ref=e156]:
+                    - img "Jade" [ref=e158]
+                    - generic [ref=e159]:
+                      - heading "Jade" [level=3] [ref=e160]
+                      - paragraph [ref=e161]: DarkBrunette, Spanish, PutaLocura
+                      - generic [ref=e162]: Spanish
+                    - button "Subscribe" [ref=e165] [cursor=pointer]: Subscribe
+                  - generic [ref=e167]:
+                    - img "Jade" [ref=e169]
+                    - generic [ref=e170]:
+                      - heading "Jade" [level=3] [ref=e171]
+                      - paragraph [ref=e172]: Latin, c.2002-2004, Karups
+                    - button "Subscribe" [ref=e175] [cursor=pointer]: Subscribe
+                  - generic [ref=e177]:
+                    - img "Jade" [ref=e179]
+                    - generic [ref=e180]:
+                      - heading "Jade" [level=3] [ref=e181]
+                      - paragraph [ref=e182]: DarkBrunette, American, d2014, ExploitedX
+                      - generic [ref=e183]: American
+                    - button "Subscribe" [ref=e186] [cursor=pointer]: Subscribe
+                  - generic [ref=e188]:
+                    - img "Jade" [ref=e190]
+                    - generic [ref=e191]:
+                      - heading "Jade" [level=3] [ref=e192]
+                      - paragraph [ref=e193]: b1986, Czech, c.2008-2010
+                    - paragraph [ref=e195]: Czech Model Jade, from Vyskov, CZ. Jade was born 27th January 1986.
+                    - button "Subscribe" [active] [ref=e197] [cursor=pointer]: Subscribe
+                  - generic [ref=e199]:
+                    - img "Jade Solitaire" [ref=e201]
+                    - generic [ref=e202]:
+                      - heading "Jade Solitaire" [level=3] [ref=e203]
+                      - generic [ref=e204]: American
+                    - button "Subscribe" [ref=e207] [cursor=pointer]: Subscribe
+                  - generic [ref=e209]:
+                    - img "Jade Jamison" [ref=e211]
+                    - generic [ref=e212]:
+                      - heading "Jade Jamison" [level=3] [ref=e213]
+                      - generic [ref=e214]: American
+                    - paragraph [ref=e216]: Jade Jamison.
+                    - button "Subscribe" [ref=e218] [cursor=pointer]: Subscribe
+                  - generic [ref=e220]:
+                    - img "Jade Saratoga" [ref=e222]
+                    - generic [ref=e223]:
+                      - heading "Jade Saratoga" [level=3] [ref=e224]
+                      - generic [ref=e225]: American
+                    - button "Subscribe" [ref=e228] [cursor=pointer]: Subscribe
+                  - generic [ref=e230]:
+                    - img "Jade Jadore" [ref=e232]
+                    - generic [ref=e233]:
+                      - heading "Jade Jadore" [level=3] [ref=e234]
+                      - generic [ref=e235]: French
+                    - paragraph [ref=e237]: Jade Jadore or Jade Jadoree is a French porn actress.
+                    - button "Subscribe" [ref=e239] [cursor=pointer]: Subscribe
+                  - generic [ref=e241]:
+                    - img "Jade Bunot" [ref=e243]
+                    - generic [ref=e244]:
+                      - heading "Jade Bunot" [level=3] [ref=e245]
+                      - generic [ref=e246]: Portuguese
+                    - button "Subscribe" [ref=e249] [cursor=pointer]: Subscribe
+                  - generic [ref=e251]:
+                    - img "Jade Jardelli" [ref=e253]
+                    - generic [ref=e254]:
+                      - heading "Jade Jardelli" [level=3] [ref=e255]
+                      - generic [ref=e256]: Brazilian
+                    - paragraph [ref=e258]: Jade Jardelli.
+                    - button "Subscribe" [ref=e260] [cursor=pointer]: Subscribe
+                  - generic [ref=e262]:
+                    - img "Samantha Jade" [ref=e264]
+                    - heading "Samantha Jade" [level=3] [ref=e266]
+                    - button "Subscribe" [ref=e269] [cursor=pointer]: Subscribe
+                  - generic [ref=e271]:
+                    - img "Jade Sweet" [ref=e273]
+                    - generic [ref=e274]:
+                      - heading "Jade Sweet" [level=3] [ref=e275]
+                      - generic [ref=e276]: Canadian
+                    - button "Subscribe" [ref=e279] [cursor=pointer]: Subscribe
+                  - generic [ref=e281]:
+                    - img "Jade Wilde" [ref=e283]
+                    - generic [ref=e284]:
+                      - heading "Jade Wilde" [level=3] [ref=e285]
+                      - generic [ref=e286]: American
+                    - button "Subscribe" [ref=e289] [cursor=pointer]: Subscribe
+              - generic [ref=e291]:
+                - heading "Studios" [level=3] [ref=e292]:
+                  - img [ref=e293]
+                  - text: Studios
+                - generic [ref=e297]:
+                  - generic [ref=e298]:
+                    - img [ref=e301]
+                    - generic [ref=e305]:
+                      - heading "Jade" [level=3] [ref=e306]
+                      - paragraph [ref=e307]: https://jade.com
+                    - button "Subscribe" [ref=e309] [cursor=pointer]: Subscribe
+                  - generic [ref=e311]:
+                    - img [ref=e314]
+                    - generic [ref=e318]:
+                      - heading "Jadethemaskedtrans" [level=3] [ref=e319]
+                      - paragraph [ref=e320]: https://jadethemaskedtrans.com
+                    - button "Subscribe" [ref=e322] [cursor=pointer]: Subscribe
+                  - generic [ref=e324]:
+                    - img [ref=e327]
+                    - generic [ref=e331]:
+                      - heading "Hentai Douga Jade" [level=3] [ref=e332]
+                      - paragraph [ref=e333]: https://hentaidougajade.com
+                    - button "Subscribe" [ref=e335] [cursor=pointer]: Subscribe
+                  - generic [ref=e337]:
+                    - img [ref=e340]
+                    - generic [ref=e344]:
+                      - heading "Manyvids Freya Jade" [level=3] [ref=e345]
+                      - paragraph [ref=e346]: https://manyvids.com
+                    - button "Subscribe" [ref=e348] [cursor=pointer]: Subscribe
+                  - generic [ref=e350]:
+                    - img [ref=e353]
+                    - generic [ref=e357]:
+                      - heading "Pareja de celosos" [level=3] [ref=e358]
+                      - paragraph [ref=e359]: https://parejadecelosos.com
+                    - button "Subscribe" [ref=e361] [cursor=pointer]: Subscribe
+                  - generic [ref=e363]:
+                    - img [ref=e366]
+                    - generic [ref=e370]:
+                      - 'heading "APClips: Bunnie Jade" [level=3] [ref=e371]'
+                      - paragraph [ref=e372]: https://apclipsbunniejade.com
+                    - button "Subscribe" [ref=e374] [cursor=pointer]: Subscribe
+                  - generic [ref=e376]:
+                    - img [ref=e379]
+                    - generic [ref=e383]:
+                      - 'heading "I Want Clips: Jade Violet" [level=3] [ref=e384]'
+                      - paragraph [ref=e385]: https://iwantclips.com
+                    - button "Subscribe" [ref=e387] [cursor=pointer]: Subscribe
+                  - generic [ref=e389]:
+                    - img [ref=e392]
+                    - generic [ref=e396]:
+                      - heading "Flame Jade" [level=3] [ref=e397]
+                      - paragraph [ref=e398]: https://flamejade.com
+                    - button "Subscribe" [ref=e400] [cursor=pointer]: Subscribe
+                  - generic [ref=e402]:
+                    - img [ref=e405]
+                    - generic [ref=e409]:
+                      - 'heading "Manyvids: Jade Vow" [level=3] [ref=e410]'
+                      - paragraph [ref=e411]: https://manyvidsjadevow.com
+                    - button "Subscribe" [ref=e413] [cursor=pointer]: Subscribe
+                  - generic [ref=e415]:
+                    - img [ref=e418]
+                    - generic [ref=e422]:
+                      - heading "BRILL (JADE)" [level=3] [ref=e423]
+                      - paragraph [ref=e424]: https://brilljade.com
+                    - button "Subscribe" [ref=e426] [cursor=pointer]: Subscribe
+                  - generic [ref=e428]:
+                    - img [ref=e431]
+                    - generic [ref=e435]:
+                      - 'heading "I Want Clips: Crimxonjade" [level=3] [ref=e436]'
+                      - paragraph [ref=e437]: https://iwantclips.com
+                    - button "Subscribe" [ref=e439] [cursor=pointer]: Subscribe
+                  - generic [ref=e441]:
+                    - img [ref=e444]
+                    - generic [ref=e448]:
+                      - 'heading "Manyvids: JadedJuneBug" [level=3] [ref=e449]'
+                      - paragraph [ref=e450]: https://manyvidsjadedjunebug.com
+                    - button "Subscribe" [ref=e452] [cursor=pointer]: Subscribe
+                  - generic [ref=e454]:
+                    - img [ref=e457]
+                    - generic [ref=e461]:
+                      - 'heading "Manyvids: juicyxjaden" [level=3] [ref=e462]'
+                      - paragraph [ref=e463]: https://manyvidsjuicyxjaden.com
+                    - button "Subscribe" [ref=e465] [cursor=pointer]: Subscribe
+                  - generic [ref=e467]:
+                    - img [ref=e470]
+                    - generic [ref=e474]:
+                      - heading "Jade Group" [level=3] [ref=e475]
+                      - paragraph [ref=e476]: https://jadegroup.com
+                    - button "Subscribe" [ref=e478] [cursor=pointer]: Subscribe
+                  - generic [ref=e480]:
+                    - img [ref=e483]
+                    - generic [ref=e487]:
+                      - heading "Autumn-Jade" [level=3] [ref=e488]
+                      - paragraph [ref=e489]: https://bigboobbundle.com
+                    - button "Subscribe" [ref=e491] [cursor=pointer]: Subscribe
+                  - generic [ref=e493]:
+                    - img [ref=e496]
+                    - generic [ref=e500]:
+                      - 'heading "I Want Clips: Tingedjade" [level=3] [ref=e501]'
+                      - paragraph [ref=e502]: https://iwantclips.com
+                    - button "Subscribe" [ref=e504] [cursor=pointer]: Subscribe
+                  - generic [ref=e506]:
+                    - img [ref=e509]
+                    - generic [ref=e513]:
+                      - heading "Kakusankiboujadenet" [level=3] [ref=e514]
+                      - paragraph [ref=e515]: https://kakusankiboujadenet.com
+                    - button "Subscribe" [ref=e517] [cursor=pointer]: Subscribe
+                  - generic [ref=e519]:
+                    - img [ref=e522]
+                    - generic [ref=e526]:
+                      - heading "Jadexspread" [level=3] [ref=e527]
+                      - paragraph [ref=e528]: https://jadexspread.com
+                    - button "Subscribe" [ref=e530] [cursor=pointer]: Subscribe
+                  - generic [ref=e532]:
+                    - img [ref=e535]
+                    - generic [ref=e539]:
+                      - heading "P-jade" [level=3] [ref=e540]
+                      - paragraph [ref=e541]: https://pjade.com
+                    - button "Subscribe" [ref=e543] [cursor=pointer]: Subscribe
+                  - generic [ref=e545]:
+                    - img [ref=e548]
+                    - generic [ref=e552]:
+                      - heading "Jade×best" [level=3] [ref=e553]
+                      - paragraph [ref=e554]: https://jadebest.com
+                    - button "Subscribe" [ref=e556] [cursor=pointer]: Subscribe
+                  - generic [ref=e558]:
+                    - img [ref=e561]
+                    - generic [ref=e565]:
+                      - heading "Jade Net" [level=3] [ref=e566]
+                      - paragraph [ref=e567]: https://jadenet.com
+                    - button "Subscribe" [ref=e569] [cursor=pointer]: Subscribe
+                  - generic [ref=e571]:
+                    - img [ref=e574]
+                    - generic [ref=e578]:
+                      - heading "Perverted Video Jade" [level=3] [ref=e579]
+                      - paragraph [ref=e580]: https://pervertedvideojade.com
+                    - button "Subscribe" [ref=e582] [cursor=pointer]: Subscribe
+                  - generic [ref=e584]:
+                    - img [ref=e587]
+                    - generic [ref=e591]:
+                      - 'heading "I Want Clips: Jadenmadison" [level=3] [ref=e592]'
+                      - paragraph [ref=e593]: https://iwantclips.com
+                    - button "Subscribe" [ref=e595] [cursor=pointer]: Subscribe
+                  - generic [ref=e597]:
+                    - img [ref=e600]
+                    - generic [ref=e604]:
+                      - heading "Thejaderavixen" [level=3] [ref=e605]
+                      - paragraph [ref=e606]: https://thejaderavixen.com
+                    - button "Subscribe" [ref=e608] [cursor=pointer]: Subscribe
+                  - generic [ref=e610]:
+                    - img [ref=e613]
+                    - generic [ref=e617]:
+                      - 'heading "I Want Clips: Goddessjademoon" [level=3] [ref=e618]'
+                      - paragraph [ref=e619]: https://iwantclips.com
+                    - button "Subscribe" [ref=e621] [cursor=pointer]: Subscribe
+                  - generic [ref=e623]:
+                    - img [ref=e626]
+                    - generic [ref=e630]:
+                      - 'heading "Manyvids: Jadeisabel" [level=3] [ref=e631]'
+                      - paragraph [ref=e632]: https://manyvidsjadeisabel.com
+                    - button "Subscribe" [ref=e634] [cursor=pointer]: Subscribe
+                  - generic [ref=e636]:
+                    - img [ref=e639]
+                    - generic [ref=e643]:
+                      - heading "Jade Mercury" [level=3] [ref=e644]
+                      - paragraph [ref=e645]: https://jademercury.com
+                    - button "Subscribe" [ref=e647] [cursor=pointer]: Subscribe
+                  - generic [ref=e649]:
+                    - img [ref=e652]
+                    - generic [ref=e656]:
+                      - 'heading "I Want Clips: Sassy Jade" [level=3] [ref=e657]'
+                      - paragraph [ref=e658]: https://iwantclips.com
+                    - button "Subscribe" [ref=e660] [cursor=pointer]: Subscribe
+                  - generic [ref=e662]:
+                    - img [ref=e665]
+                    - generic [ref=e669]:
+                      - 'heading "I Want Clips: Lovelyjadeee" [level=3] [ref=e670]'
+                      - paragraph [ref=e671]: https://iwantclips.com
+                    - button "Subscribe" [ref=e673] [cursor=pointer]: Subscribe
+                  - generic [ref=e675]:
+                    - img [ref=e678]
+                    - generic [ref=e682]:
+                      - heading "JadeKink" [level=3] [ref=e683]
+                      - paragraph [ref=e684]: https://jadekink.com
+                    - button "Subscribe" [ref=e686] [cursor=pointer]: Subscribe

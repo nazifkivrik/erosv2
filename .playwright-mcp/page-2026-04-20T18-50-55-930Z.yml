@@ -1,0 +1,13 @@
+- generic [ref=e3]:
+  - generic [ref=e6]:
+    - img [ref=e8]
+    - generic [ref=e44]:
+      - generic [ref=e45]: Select a definition
+      - combobox "Select a definition" [disabled] [ref=e46]:
+        - option "ThePornDB" [selected]
+    - button [ref=e48] [cursor=pointer]:
+      - img [ref=e49]
+  - generic [ref=e52]:
+    - generic:
+      - generic:
+        - generic: loading

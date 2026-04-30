@@ -1,0 +1,111 @@
+- generic [ref=e1]:
+  - region "Notifications alt+T":
+    - list:
+      - listitem [ref=e284]:
+        - img [ref=e286]
+        - generic [ref=e289]: Connection created
+  - button "Open Next.js Dev Tools" [ref=e20] [cursor=pointer]:
+    - img [ref=e21]
+  - alert [ref=e24]
+  - generic [ref=e25]:
+    - complementary [ref=e26]:
+      - link "Eros" [ref=e28] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e29]: Eros
+      - navigation [ref=e30]:
+        - link "Dashboard" [ref=e31] [cursor=pointer]:
+          - /url: /
+          - img [ref=e32]
+          - text: Dashboard
+        - link "Search" [ref=e37] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e38]
+          - text: Search
+        - link "Discovery" [ref=e41] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e42]
+          - text: Discovery
+        - link "Subscriptions" [ref=e45] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e46]
+          - text: Subscriptions
+        - link "Downloads" [ref=e48] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e49]
+          - text: Downloads
+        - link "Jobs" [ref=e52] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e53]
+          - text: Jobs
+        - link "Logs" [ref=e56] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e57]
+          - text: Logs
+        - link "Settings" [ref=e60] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e61]
+          - text: Settings
+      - button "Logout" [ref=e65] [cursor=pointer]:
+        - img [ref=e66]
+        - text: Logout
+    - main [ref=e69]:
+      - generic [ref=e175]:
+        - generic [ref=e176]:
+          - heading "Settings" [level=1] [ref=e177]
+          - paragraph [ref=e178]: Configure your Eros application
+        - generic [ref=e179]:
+          - tablist [ref=e180]:
+            - tab "General" [ref=e181] [cursor=pointer]:
+              - img [ref=e182]
+              - text: General
+            - tab "Services" [selected] [ref=e185] [cursor=pointer]:
+              - img [ref=e186]
+              - text: Services
+            - tab "Download Paths" [ref=e189] [cursor=pointer]:
+              - img [ref=e190]
+              - text: Download Paths
+            - tab "Torrent" [ref=e192] [cursor=pointer]:
+              - img [ref=e193]
+              - text: Torrent
+            - tab "AI Config" [ref=e196] [cursor=pointer]:
+              - img [ref=e197]
+              - text: AI Config
+            - tab "Jobs" [ref=e207] [cursor=pointer]:
+              - img [ref=e208]
+              - text: Jobs
+            - tab "File Mgmt" [ref=e211] [cursor=pointer]:
+              - img [ref=e212]
+              - text: File Mgmt
+          - tabpanel "Services" [ref=e239]:
+            - generic [ref=e240]:
+              - generic [ref=e241]:
+                - generic [ref=e242]:
+                  - heading "Service Connections" [level=3] [ref=e243]
+                  - paragraph [ref=e244]: Manage external service connections
+                - button "Add Connection" [active] [ref=e245] [cursor=pointer]:
+                  - img [ref=e246]
+                  - text: Add Connection
+              - table [ref=e291]:
+                - rowgroup [ref=e292]:
+                  - row "Name Type Provider URL Status Actions" [ref=e293]:
+                    - columnheader "Name" [ref=e294]
+                    - columnheader "Type" [ref=e295]
+                    - columnheader "Provider" [ref=e296]
+                    - columnheader "URL" [ref=e297]
+                    - columnheader "Status" [ref=e298]
+                    - columnheader "Actions" [ref=e299]
+                - rowgroup [ref=e300]:
+                  - row "qBittorrent torrent client qbittorrent http://localhost:8180 Active" [ref=e301]:
+                    - cell "qBittorrent" [ref=e302]
+                    - cell "torrent client" [ref=e303]:
+                      - generic [ref=e304]: torrent client
+                    - cell "qbittorrent" [ref=e305]
+                    - cell "http://localhost:8180" [ref=e306]
+                    - cell "Active" [ref=e307]:
+                      - generic [ref=e308]: Active
+                    - cell [ref=e309]:
+                      - generic [ref=e310]:
+                        - button [ref=e311] [cursor=pointer]:
+                          - img [ref=e312]
+                        - button [ref=e315] [cursor=pointer]:
+                          - img [ref=e316]

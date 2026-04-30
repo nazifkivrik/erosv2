@@ -1,0 +1,185 @@
+- generic [ref=e3]:
+  - generic [ref=e6]:
+    - img [ref=e8]
+    - generic [ref=e44]:
+      - generic [ref=e45]: Select a definition
+      - combobox "Select a definition" [ref=e46]:
+        - option "ThePornDB" [selected]
+    - button [ref=e48] [cursor=pointer]:
+      - img [ref=e49]
+  - generic [ref=e51]:
+    - generic:
+      - img
+    - generic [ref=e53]:
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - heading "ThePornDB v3.24.717 OAS 3.0" [level=1] [ref=e59]:
+            - text: ThePornDB
+            - generic [ref=e60]:
+              - generic [ref=e62]: v3.24.717
+              - generic [ref=e64]: OAS 3.0
+          - link "https://api.theporndb.net/specs?openapi.json" [ref=e65] [cursor=pointer]:
+            - /url: https://api.theporndb.net/specs?openapi.json
+            - generic [ref=e66]: https://api.theporndb.net/specs?openapi.json
+        - paragraph [ref=e69]: API documentation for the ThePornDB API
+        - link "ThePornDB - Website" [ref=e72] [cursor=pointer]:
+          - /url: https://api.theporndb.net/
+      - button "Authorize" [ref=e76] [cursor=pointer]:
+        - generic [ref=e77]: Authorize
+        - img [ref=e78]
+      - textbox "Filter by tag" [ref=e83]
+      - generic [ref=e86]:
+        - heading "Scenes Scenes Expand operation" [level=3] [ref=e89] [cursor=pointer]:
+          - link "Scenes" [ref=e90]:
+            - /url: "#/Scenes"
+          - paragraph [ref=e93]: Scenes
+          - button "Expand operation" [ref=e94]:
+            - img [ref=e95]
+        - heading "Jav Jav Expand operation" [level=3] [ref=e99] [cursor=pointer]:
+          - link "Jav" [ref=e100]:
+            - /url: "#/Jav"
+          - paragraph [ref=e103]: Jav
+          - button "Expand operation" [ref=e104]:
+            - img [ref=e105]
+        - heading "Movies Movies Expand operation" [level=3] [ref=e109] [cursor=pointer]:
+          - link "Movies" [ref=e110]:
+            - /url: "#/Movies"
+          - paragraph [ref=e113]: Movies
+          - button "Expand operation" [ref=e114]:
+            - img [ref=e115]
+        - heading "Bulk Bulk Expand operation" [level=3] [ref=e119] [cursor=pointer]:
+          - link "Bulk" [ref=e120]:
+            - /url: "#/Bulk"
+          - paragraph [ref=e123]: Bulk
+          - button "Expand operation" [ref=e124]:
+            - img [ref=e125]
+        - heading "Changes Changes Expand operation" [level=3] [ref=e129] [cursor=pointer]:
+          - link "Changes" [ref=e130]:
+            - /url: "#/Changes"
+          - paragraph [ref=e133]: Changes
+          - button "Expand operation" [ref=e134]:
+            - img [ref=e135]
+        - heading "Directors Directors Expand operation" [level=3] [ref=e139] [cursor=pointer]:
+          - link "Directors" [ref=e140]:
+            - /url: "#/Directors"
+          - paragraph [ref=e143]: Directors
+          - button "Expand operation" [ref=e144]:
+            - img [ref=e145]
+        - heading "Favorites Favorites Expand operation" [level=3] [ref=e149] [cursor=pointer]:
+          - link "Favorites" [ref=e150]:
+            - /url: "#/Favorites"
+          - paragraph [ref=e153]: Favorites
+          - button "Expand operation" [ref=e154]:
+            - img [ref=e155]
+        - heading "Hashes Hashes Expand operation" [level=3] [ref=e159] [cursor=pointer]:
+          - link "Hashes" [ref=e160]:
+            - /url: "#/Hashes"
+          - paragraph [ref=e163]: Hashes
+          - button "Expand operation" [ref=e164]:
+            - img [ref=e165]
+        - heading "User User Expand operation" [level=3] [ref=e169] [cursor=pointer]:
+          - link "User" [ref=e170]:
+            - /url: "#/User"
+          - paragraph [ref=e173]: User
+          - button "Expand operation" [ref=e174]:
+            - img [ref=e175]
+        - heading "PerformerSites PerformerSites Expand operation" [level=3] [ref=e179] [cursor=pointer]:
+          - link "PerformerSites" [ref=e180]:
+            - /url: "#/PerformerSites"
+          - paragraph [ref=e183]: PerformerSites
+          - button "Expand operation" [ref=e184]:
+            - img [ref=e185]
+        - generic [ref=e188]:
+          - heading "Performers Performers Collapse operation" [level=3] [ref=e245] [cursor=pointer]:
+            - link "Performers" [ref=e190]:
+              - /url: "#/Performers"
+            - paragraph [ref=e193]: Performers
+            - button "Collapse operation" [expanded] [active] [ref=e246]:
+              - img [ref=e247]
+          - generic [ref=e250]:
+            - generic [ref=e253] [cursor=pointer]:
+              - button "GET /performers List/Search Performers" [ref=e254]:
+                - generic [ref=e255]: GET
+                - generic [ref=e256]:
+                  - link "/performers" [ref=e258]:
+                    - /url: "#/Performers/listPerformers"
+                  - generic [ref=e259]: List/Search Performers
+              - generic "Copy to clipboard"
+              - button "authorization button unlocked" [ref=e262]:
+                - img [ref=e263]
+              - button "get /performers" [ref=e265]:
+                - img [ref=e266]
+            - generic [ref=e270] [cursor=pointer]:
+              - 'button "GET /performers/{identifier} Get Performer" [ref=e271]':
+                - generic [ref=e272]: GET
+                - generic [ref=e273]:
+                  - 'link "/performers/{identifier}" [ref=e275]':
+                    - /url: "#/Performers/getPerformer"
+                    - generic [ref=e276]:
+                      - text: /performers
+                      - text: "/{identifier}"
+                  - generic [ref=e277]: Get Performer
+              - generic "Copy to clipboard"
+              - button "authorization button unlocked" [ref=e280]:
+                - img [ref=e281]
+              - 'button "get /performers/{identifier}" [ref=e283]':
+                - img [ref=e284]
+            - generic [ref=e288] [cursor=pointer]:
+              - 'button "GET /performers/{identifier}/similar Get Similar Performers" [ref=e289]':
+                - generic [ref=e290]: GET
+                - generic [ref=e291]:
+                  - 'link "/performers/{identifier}/similar" [ref=e293]':
+                    - /url: "#/Performers/getPerformerSimilar"
+                    - generic [ref=e294]:
+                      - text: /performers
+                      - text: "/{identifier}"
+                      - text: /similar
+                  - generic [ref=e295]: Get Similar Performers
+              - generic "Copy to clipboard"
+              - button "authorization button unlocked" [ref=e298]:
+                - img [ref=e299]
+              - 'button "get /performers/{identifier}/similar" [ref=e301]':
+                - img [ref=e302]
+            - generic [ref=e306] [cursor=pointer]:
+              - button "GET /performers/similar Get Similar Performers by IDs" [ref=e307]:
+                - generic [ref=e308]: GET
+                - generic [ref=e309]:
+                  - link "/performers/similar" [ref=e311]:
+                    - /url: "#/Performers/getPerformerSimilarByIDs"
+                    - generic [ref=e312]:
+                      - text: /performers
+                      - text: /similar
+                  - generic [ref=e313]: Get Similar Performers by IDs
+              - generic "Copy to clipboard"
+              - button "authorization button unlocked" [ref=e316]:
+                - img [ref=e317]
+              - button "get /performers/similar" [ref=e319]:
+                - img [ref=e320]
+        - heading "Ratings Ratings Expand operation" [level=3] [ref=e199] [cursor=pointer]:
+          - link "Ratings" [ref=e200]:
+            - /url: "#/Ratings"
+          - paragraph [ref=e203]: Ratings
+          - button "Expand operation" [ref=e204]:
+            - img [ref=e205]
+        - heading "Sites Sites Expand operation" [level=3] [ref=e209] [cursor=pointer]:
+          - link "Sites" [ref=e210]:
+            - /url: "#/Sites"
+          - paragraph [ref=e213]: Sites
+          - button "Expand operation" [ref=e214]:
+            - img [ref=e215]
+        - heading "Tags Tags Expand operation" [level=3] [ref=e219] [cursor=pointer]:
+          - link "Tags" [ref=e220]:
+            - /url: "#/Tags"
+          - paragraph [ref=e223]: Tags
+          - button "Expand operation" [ref=e224]:
+            - img [ref=e225]
+        - heading "Collection Collection Expand operation" [level=3] [ref=e229] [cursor=pointer]:
+          - link "Collection" [ref=e230]:
+            - /url: "#/Collection"
+          - paragraph [ref=e233]: Collection
+          - button "Expand operation" [ref=e234]:
+            - img [ref=e235]
+      - heading "Schemas" [level=4] [ref=e240] [cursor=pointer]:
+        - button "Schemas" [ref=e241]:
+          - generic [ref=e242]: Schemas
+          - img [ref=e243]

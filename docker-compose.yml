@@ -1,0 +1,125 @@
+# =============================================================================
+# Eros v2 - Docker Compose Configuration
+# =============================================================================
+# Multi-app deployment with shared media/downloads paths.
+#
+# Usage:
+#   - Copy this file to docker-compose.yml (or docker-compose.override.yml)
+#   - Customize environment variables in .env file
+#   - Run: docker compose up -d
+#
+# Shared Directory Structure (default):
+#   ./data/
+#     ├── eros/
+#     │   ├── config/          # Eros configuration
+#     │   └── db/              # SQLite database
+#     ├── qbittorrent/
+#     │   └── config/         # qBittorrent configuration
+#     ├── jellyfin/
+#     │   └── config/         # Jellyfin configuration
+#     ├── prowlarr/
+#     │   └── config/         # Prowlarr configuration
+#     ├── downloads/           # Shared download directory
+#     │   ├── completed/       # Completed qBittorrent downloads
+#     │   └── torrent files/  # Torrent active files
+#     └── media/              # Organized media (Jellyfin library)
+#         ├── movies/
+#         ├── tv/
+#         └── music/
+#
+# Permissions: All containers use PUID/PGID (default 1000:1000)
+#             Adjust to match your user's UID/GID on host system.
+# =============================================================================
+
+services:
+  eros:
+    image: eros:latest
+    container_name: eros
+    ports:
+      - "9697:3000"
+      - "9698:3001"
+    environment:
+      # IMPORTANT: Change this to a random 32+ character string for security
+      - SESSION_SECRET=${SESSION_SECRET:-e5b4d3aa38c554d9badc5db3a00cf7ca1255b6fccf054b32b8c888b045579c2f}
+      - DB_PATH=/data/eros.db
+      - SERVER_PORT=3001
+      - WEB_PORT=3000
+      # Permissions - must match other containers
+      - PUID=${PUID:-1000}
+      - PGID=${PGID:-1000}
+    volumes:
+      # Eros configuration and database
+      - ${APPDATA:-./data}/eros/config:/config
+      - ${APPDATA:-./data}/eros/db:/data
+      # Shared download directory (qBittorrent downloads go here)
+      - ${DOWNLOADS:-./data/downloads}:/downloads
+      # Organized media directory (Jellyfin serves from here)
+      - ${MEDIA:-./data/media/adult}:/media
+    depends_on:
+      - qbittorrent
+      - prowlarr
+    restart: unless-stopped
+
+  qbittorrent:
+    image: lscr.io/linuxserver/qbittorrent:latest
+    container_name: qbittorrent
+    environment:
+      - PUID=${PUID:-1000}
+      - PGID=${PGID:-1000}
+      - WEBUI_PORT=8180
+    ports:
+      - "8180:8180"
+      - "6881:6881"
+      - "6881:6881/udp"
+    volumes:
+      # qBittorrent configuration
+      - ${APPDATA:-./data}/qbittorrent/config:/config
+      # Shared download directory (maps to qBittorrent's default download location)
+      - ${DOWNLOADS:-./data/downloads}:/downloads
+    restart: unless-stopped
+
+  prowlarr:
+    image: lscr.io/linuxserver/prowlarr:latest
+    container_name: prowlarr
+    environment:
+      - PUID=${PUID:-1000}
+      - PGID=${PGID:-1000}
+    ports:
+      - "9696:9696"
+    volumes:
+      # Prowlarr configuration
+      - ${APPDATA:-./data}/prowlarr/config:/config
+    restart: unless-stopped
+
+  jellyfin:
+    image: lscr.io/linuxserver/jellyfin:latest
+    container_name: jellyfin
+    environment:
+      - PUID=${PUID:-1000}
+      - PGID=${PGID:-1000}
+    ports:
+      - "8096:8096"
+    volumes:
+      # Jellyfin configuration
+      - ${APPDATA:-./data}/jellyfin/config:/config
+      # Organized media directory (Jellyfin serves from here)
+      - ${MEDIA:-./data/media}:/media
+    restart: unless-stopped
+
+  flaresolverr:
+    image: ghcr.io/flaresolverr/flaresolverr:latest
+    container_name: flaresolverr
+    environment:
+      - LOG_LEVEL=info
+    ports:
+      - "8191:8191"
+    restart: unless-stopped
+
+# No named volumes needed - using bind mounts for file sharing
+# Remove this volumes section if you want to use only bind mounts
+# volumes:
+#   eros_data:
+#   eros_config:
+#   qbittorrent_config:
+#   prowlarr_config:
+#   jellyfin_config:

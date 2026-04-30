@@ -1,0 +1,55 @@
+- generic:
+  - generic [active]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - navigation [ref=e6]:
+            - button "previous" [disabled] [ref=e7]:
+              - img "previous" [ref=e8]
+            - generic [ref=e10]:
+              - generic [ref=e11]: 1/
+              - text: "1"
+            - button "next" [disabled] [ref=e12]:
+              - img "next" [ref=e13]
+          - img
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - img [ref=e17]
+            - generic "Latest available version is detected (16.2.4)." [ref=e19]: Next.js 16.2.4
+            - generic [ref=e20]: Webpack
+          - img
+      - dialog "Build Error" [ref=e22]:
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]:
+              - generic [ref=e29]: Build Error
+              - generic [ref=e30]:
+                - button "Copy Error Info" [ref=e31] [cursor=pointer]:
+                  - img [ref=e32]
+                - link "Go to related documentation" [ref=e34] [cursor=pointer]:
+                  - /url: https://nextjs.org/docs/app/building-your-application/routing/route-groups
+                  - img [ref=e35]
+                - button "Attach Node.js inspector" [ref=e37] [cursor=pointer]:
+                  - img [ref=e38]
+            - generic [ref=e47]: "You cannot have two parallel pages that resolve to the same path. Please check /(auth)/setup/page and /setup/page. Refer to the route group docs for more information: https://nextjs.org/docs/app/building-your-application/routing/route-groups"
+          - generic [ref=e49]:
+            - generic [ref=e51]:
+              - img [ref=e53]
+              - generic [ref=e56]: src/app/(auth)/setup/page.tsx
+              - button "Open in editor" [ref=e57] [cursor=pointer]:
+                - img [ref=e59]
+            - generic [ref=e63]:
+              - text: "You cannot have two parallel pages that resolve to the same path. Please check /(auth)/setup/page and /setup/page. Refer to the route group docs for more information:"
+              - link "https://nextjs.org/docs/app/building-your-application/routing/route-groups" [ref=e64] [cursor=pointer]:
+                - /url: https://nextjs.org/docs/app/building-your-application/routing/route-groups
+        - generic [ref=e65]: "1"
+        - generic [ref=e66]: "2"
+    - generic [ref=e71] [cursor=pointer]:
+      - button "Open Next.js Dev Tools" [ref=e72]:
+        - img [ref=e73]
+      - button "Open issues overlay" [ref=e77]:
+        - generic [ref=e78]:
+          - generic [ref=e79]: "0"
+          - generic [ref=e80]: "1"
+        - generic [ref=e81]: Issue
+  - alert [ref=e82]

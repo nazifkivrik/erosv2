@@ -1,0 +1,18 @@
+- generic [active] [ref=e1]:
+  - region "Notifications alt+T"
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - heading "Welcome to Eros" [level=3] [ref=e6]
+      - paragraph [ref=e7]: Set up your admin account
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - text: Username
+        - textbox "Username" [ref=e11]:
+          - /placeholder: admin
+      - generic [ref=e12]:
+        - text: Password
+        - textbox "Password" [ref=e13]:
+          - /placeholder: ••••••••
+      - paragraph [ref=e16]: Setup failed
+      - button "Create Account" [ref=e14] [cursor=pointer]
+  - alert [ref=e15]

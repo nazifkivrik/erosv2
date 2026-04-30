@@ -1,0 +1,175 @@
+- generic [active] [ref=e1]:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e20] [cursor=pointer]:
+    - img [ref=e21]
+  - alert [ref=e24]
+  - generic [ref=e25]:
+    - complementary [ref=e26]:
+      - link "Eros" [ref=e28] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e29]: Eros
+      - navigation [ref=e30]:
+        - link "Dashboard" [ref=e31] [cursor=pointer]:
+          - /url: /
+          - img [ref=e32]
+          - text: Dashboard
+        - link "Search" [ref=e37] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e38]
+          - text: Search
+        - link "Discovery" [ref=e41] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e42]
+          - text: Discovery
+        - link "Subscriptions" [ref=e45] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e46]
+          - text: Subscriptions
+        - link "Downloads" [ref=e48] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e49]
+          - text: Downloads
+        - link "Jobs" [ref=e52] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e53]
+          - text: Jobs
+        - link "Logs" [ref=e56] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e57]
+          - text: Logs
+        - link "Settings" [ref=e60] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e61]
+          - text: Settings
+      - button "Logout" [ref=e65] [cursor=pointer]:
+        - img [ref=e66]
+        - text: Logout
+    - main [ref=e69]:
+      - generic [ref=e70]:
+        - generic [ref=e71]:
+          - heading "Dashboard" [level=1] [ref=e72]
+          - paragraph [ref=e73]: Overview of your Eros system
+        - generic [ref=e74]:
+          - generic [ref=e75]:
+            - generic [ref=e76]:
+              - heading "Total Scenes" [level=3] [ref=e77]
+              - img [ref=e78]
+            - generic [ref=e81]: "19"
+          - generic [ref=e82]:
+            - generic [ref=e83]:
+              - heading "Active Subscriptions" [level=3] [ref=e84]
+              - img [ref=e85]
+            - generic [ref=e88]: "1"
+          - generic [ref=e89]:
+            - generic [ref=e90]:
+              - heading "Active Downloads" [level=3] [ref=e91]
+              - img [ref=e92]
+            - generic [ref=e96]: "15"
+          - generic [ref=e97]:
+            - generic [ref=e98]:
+              - heading "System Status" [level=3] [ref=e99]
+              - img [ref=e100]
+            - generic [ref=e103]: healthy
+        - generic [ref=e104]:
+          - generic [ref=e105]:
+            - generic [ref=e106]:
+              - heading "Active Downloads" [level=3] [ref=e107]
+              - link "View all" [ref=e108] [cursor=pointer]:
+                - /url: /downloads
+            - generic [ref=e109]:
+              - generic [ref=e110]:
+                - generic [ref=e111]:
+                  - generic [ref=e112]: Teenikini E63 Dillion Harper And Jade Kush Hump Bunnies 1 480p
+                  - generic [ref=e113]: queued
+                - generic [ref=e116]: 0%
+                - generic [ref=e117]:
+                  - generic [ref=e118]: 0 B/s
+                  - generic [ref=e119]: "ETA: 2400h 0m"
+              - generic [ref=e120]:
+                - generic [ref=e121]:
+                  - generic [ref=e122]: Teenikini.E44.Dillion.Harper.And.Jade.Jush.School.Girls.1.XXX.10
+                  - generic [ref=e123]: queued
+                - generic [ref=e126]: 0%
+                - generic [ref=e127]:
+                  - generic [ref=e128]: 0 B/s
+                  - generic [ref=e129]: "ETA: 2400h 0m"
+              - generic [ref=e130]:
+                - generic [ref=e131]:
+                  - generic [ref=e132]: "[OnlyFans] JadeHubX Jade Harper Passionate Fuck With Alex Mack (2026)[1080p][AV1][xFans].mkv"
+                  - generic [ref=e133]: queued
+                - generic [ref=e136]: 0%
+                - generic [ref=e137]:
+                  - generic [ref=e138]: 0 B/s
+                  - generic [ref=e139]: "ETA: 2400h 0m"
+              - generic [ref=e140]:
+                - generic [ref=e141]:
+                  - generic [ref=e142]: OnlyFans.2025.Jade.Harper.And.Manuel.Ferrara.Round.2.I.Love.Cowgirl.POV.XXX.1080p.MP4-P2P
+                  - generic [ref=e143]: queued
+                - generic [ref=e146]: 0%
+                - generic [ref=e147]:
+                  - generic [ref=e148]: 0 B/s
+                  - generic [ref=e149]: "ETA: 2400h 0m"
+              - generic [ref=e150]:
+                - generic [ref=e151]:
+                  - generic [ref=e152]: Teenikini E55 Dillion Harper And Jade Kush Invisible Bikini Teas
+                  - generic [ref=e153]: queued
+                - generic [ref=e156]: 0%
+                - generic [ref=e157]:
+                  - generic [ref=e158]: 0 B/s
+                  - generic [ref=e159]: "ETA: 2400h 0m"
+          - generic [ref=e160]:
+            - generic [ref=e161]:
+              - heading "Recent Activity" [level=3] [ref=e162]
+              - link "View all" [ref=e163] [cursor=pointer]:
+                - /url: /logs
+            - generic [ref=e164]:
+              - generic [ref=e165]:
+                - img [ref=e166]
+                - generic [ref=e168]:
+                  - paragraph [ref=e169]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e170]: 2m ago
+              - generic [ref=e171]:
+                - img [ref=e172]
+                - generic [ref=e174]:
+                  - paragraph [ref=e175]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e176]: 7m ago
+              - generic [ref=e177]:
+                - img [ref=e178]
+                - generic [ref=e180]:
+                  - paragraph [ref=e181]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e182]: 12m ago
+              - generic [ref=e183]:
+                - img [ref=e184]
+                - generic [ref=e186]:
+                  - paragraph [ref=e187]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e188]: 17m ago
+              - generic [ref=e189]:
+                - img [ref=e190]
+                - generic [ref=e192]:
+                  - paragraph [ref=e193]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e194]: 22m ago
+              - generic [ref=e195]:
+                - img [ref=e196]
+                - generic [ref=e198]:
+                  - paragraph [ref=e199]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e200]: 27m ago
+              - generic [ref=e201]:
+                - img [ref=e202]
+                - generic [ref=e204]:
+                  - paragraph [ref=e205]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e206]: 32m ago
+              - generic [ref=e207]:
+                - img [ref=e208]
+                - generic [ref=e210]:
+                  - paragraph [ref=e211]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e212]: 37m ago
+              - generic [ref=e213]:
+                - img [ref=e214]
+                - generic [ref=e216]:
+                  - paragraph [ref=e217]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e218]: 42m ago
+              - generic [ref=e219]:
+                - img [ref=e220]
+                - generic [ref=e222]:
+                  - paragraph [ref=e223]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e224]: 47m ago

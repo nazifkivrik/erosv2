@@ -1,0 +1,120 @@
+- generic [active] [ref=e1]:
+  - region "Notifications alt+T"
+  - alert [ref=e2]
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - link "Eros" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]: Eros
+      - navigation [ref=e8]:
+        - link "Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /
+          - img [ref=e10]
+          - text: Dashboard
+        - link "Search" [ref=e15] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e16]
+          - text: Search
+        - link "Subscriptions" [ref=e19] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e20]
+          - text: Subscriptions
+        - link "Downloads" [ref=e22] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e23]
+          - text: Downloads
+        - link "Jobs" [ref=e26] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e27]
+          - text: Jobs
+        - link "Logs" [ref=e30] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e31]
+          - text: Logs
+        - link "Settings" [ref=e34] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e35]
+          - text: Settings
+      - button "Logout" [ref=e39] [cursor=pointer]:
+        - img [ref=e40]
+        - text: Logout
+    - main [ref=e43]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - heading "Downloads" [level=1] [ref=e47]
+            - paragraph [ref=e48]: Manage your download queue
+          - paragraph [ref=e49]: "Last updated: 12:00:00 AM"
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - img [ref=e52]
+            - textbox "Filter downloads..." [ref=e55]
+          - generic [ref=e56]:
+            - button "All" [ref=e57] [cursor=pointer]
+            - button "Downloading" [ref=e58] [cursor=pointer]
+            - button "Paused" [ref=e59] [cursor=pointer]
+            - button "Completed" [ref=e60] [cursor=pointer]
+            - button "Failed" [ref=e61] [cursor=pointer]
+        - table [ref=e64]:
+          - rowgroup [ref=e65]:
+            - row "Name Progress Size Speed ETA Status Added Actions" [ref=e66]:
+              - columnheader [ref=e67]
+              - columnheader "Name" [ref=e69]
+              - columnheader "Progress" [ref=e70]
+              - columnheader "Size" [ref=e71]
+              - columnheader "Speed" [ref=e72]
+              - columnheader "ETA" [ref=e73]
+              - columnheader "Status" [ref=e74]
+              - columnheader "Added" [ref=e75]
+              - columnheader "Actions" [ref=e76]
+          - rowgroup [ref=e77]:
+            - row [ref=e78]:
+              - cell [ref=e79]
+              - cell [ref=e81]
+              - cell [ref=e83]
+              - cell [ref=e85]
+              - cell [ref=e87]
+              - cell [ref=e89]
+              - cell [ref=e91]
+              - cell [ref=e93]
+              - cell [ref=e95]
+            - row [ref=e97]:
+              - cell [ref=e98]
+              - cell [ref=e100]
+              - cell [ref=e102]
+              - cell [ref=e104]
+              - cell [ref=e106]
+              - cell [ref=e108]
+              - cell [ref=e110]
+              - cell [ref=e112]
+              - cell [ref=e114]
+            - row [ref=e116]:
+              - cell [ref=e117]
+              - cell [ref=e119]
+              - cell [ref=e121]
+              - cell [ref=e123]
+              - cell [ref=e125]
+              - cell [ref=e127]
+              - cell [ref=e129]
+              - cell [ref=e131]
+              - cell [ref=e133]
+            - row [ref=e135]:
+              - cell [ref=e136]
+              - cell [ref=e138]
+              - cell [ref=e140]
+              - cell [ref=e142]
+              - cell [ref=e144]
+              - cell [ref=e146]
+              - cell [ref=e148]
+              - cell [ref=e150]
+              - cell [ref=e152]
+            - row [ref=e154]:
+              - cell [ref=e155]
+              - cell [ref=e157]
+              - cell [ref=e159]
+              - cell [ref=e161]
+              - cell [ref=e163]
+              - cell [ref=e165]
+              - cell [ref=e167]
+              - cell [ref=e169]
+              - cell [ref=e171]

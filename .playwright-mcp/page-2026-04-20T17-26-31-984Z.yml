@@ -1,0 +1,134 @@
+- generic:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert
+  - generic:
+    - complementary:
+      - generic:
+        - link:
+          - /url: /
+          - generic: Eros
+      - navigation:
+        - link:
+          - /url: /
+          - img
+          - text: Dashboard
+        - link:
+          - /url: /search
+          - img
+          - text: Search
+        - link:
+          - /url: /discovery
+          - img
+          - text: Discovery
+        - link:
+          - /url: /subscriptions
+          - img
+          - text: Subscriptions
+        - link:
+          - /url: /downloads
+          - img
+          - text: Downloads
+        - link:
+          - /url: /jobs
+          - img
+          - text: Jobs
+        - link:
+          - /url: /logs
+          - img
+          - text: Logs
+        - link:
+          - /url: /settings
+          - img
+          - text: Settings
+      - generic:
+        - button:
+          - img
+          - text: Logout
+    - main:
+      - generic:
+        - generic:
+          - heading [level=1]: Settings
+          - paragraph: Configure your Eros application
+        - generic:
+          - tablist:
+            - tab:
+              - img
+              - text: General
+            - tab:
+              - img
+              - text: Services
+            - tab [selected]:
+              - img
+              - text: Quality
+            - tab:
+              - img
+              - text: Download Paths
+            - tab:
+              - img
+              - text: Torrent
+            - tab:
+              - img
+              - text: AI Config
+            - tab:
+              - img
+              - text: Jobs
+            - tab:
+              - img
+              - text: File Mgmt
+          - tabpanel:
+            - generic:
+              - generic:
+                - button [expanded]:
+                  - img
+                  - text: Add Profile
+              - generic:
+                - generic:
+                  - img
+                  - paragraph: No quality profiles configured
+                  - paragraph: Create a profile to define download quality preferences
+  - dialog "Create Quality Profile" [ref=e136]:
+    - generic [ref=e137]:
+      - heading "Create Quality Profile" [level=2] [ref=e138]
+      - paragraph [ref=e139]: Configure quality preferences for downloads
+    - generic [ref=e140]:
+      - generic [ref=e142]:
+        - text: Profile Name
+        - textbox "Profile Name" [active] [ref=e143]:
+          - /placeholder: e.g., HD Preferred
+      - generic [ref=e144]:
+        - generic [ref=e145]:
+          - generic [ref=e146]: Preferences (in priority order)
+          - button "Add Preference" [ref=e147] [cursor=pointer]:
+            - img [ref=e148]
+            - text: Add Preference
+        - generic [ref=e150]:
+          - generic [ref=e151]:
+            - button [disabled]:
+              - img
+            - button [disabled]:
+              - img
+          - generic [ref=e152]: "#1"
+          - combobox [ref=e153] [cursor=pointer]:
+            - generic: 1080p
+            - img [ref=e154]
+          - combobox [ref=e156]
+          - combobox [ref=e157] [cursor=pointer]:
+            - generic: webdl
+            - img [ref=e158]
+          - combobox [ref=e160]
+          - generic [ref=e161]:
+            - generic [ref=e162]: "Min seeds:"
+            - spinbutton [ref=e163]: "1"
+          - generic [ref=e164]:
+            - generic [ref=e165]: "Max GB:"
+            - spinbutton [ref=e166]: "20"
+          - button [ref=e167] [cursor=pointer]:
+            - img [ref=e168]
+      - generic [ref=e171]:
+        - button "Cancel" [ref=e172] [cursor=pointer]
+        - button "Create" [ref=e173] [cursor=pointer]
+    - button "Close" [ref=e174] [cursor=pointer]:
+      - img [ref=e175]
+      - generic [ref=e178]: Close

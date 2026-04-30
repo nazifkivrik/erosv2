@@ -1,0 +1,22 @@
+[     653ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[    4814ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[    6504ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[    6676ms] [LOG] [HMR] connected @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[   56276ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/api/discovery/search:0
+[   56285ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[   60790ms] [LOG] [Fast Refresh] done in 4505ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[   62401ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[   64809ms] [LOG] [Fast Refresh] done in 2409ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[   64931ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[   65538ms] [LOG] [Fast Refresh] done in 608ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[   69303ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1777076072758 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/search:0
+[   97145ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/api/discovery/search:0
+[  100146ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1777076072758 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/search:0
+[  234596ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1777076072758 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/search:0

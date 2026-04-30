@@ -1,0 +1,4 @@
+[     510ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:9697/studios?_rsc=ovqpc:0
+[     528ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:9697/performers?_rsc=ovqpc:0
+[   56879ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:9697/settings:0
+[   99823ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://localhost:9697/api/service-connections/test:0

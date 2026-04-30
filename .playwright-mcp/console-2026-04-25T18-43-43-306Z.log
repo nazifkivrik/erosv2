@@ -1,0 +1,3 @@
+[     163ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:9697/login:0
+[   27454ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:9697/studios?_rsc=1r34m:0
+[   27459ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:9697/performers?_rsc=1r34m:0

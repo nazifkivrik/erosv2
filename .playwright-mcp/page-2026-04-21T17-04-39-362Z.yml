@@ -1,0 +1,683 @@
+- generic:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert
+  - generic:
+    - complementary:
+      - generic:
+        - link:
+          - /url: /
+          - generic: Eros
+      - navigation:
+        - link:
+          - /url: /
+          - img
+          - text: Dashboard
+        - link:
+          - /url: /search
+          - img
+          - text: Search
+        - link:
+          - /url: /discovery
+          - img
+          - text: Discovery
+        - link:
+          - /url: /subscriptions
+          - img
+          - text: Subscriptions
+        - link:
+          - /url: /downloads
+          - img
+          - text: Downloads
+        - link:
+          - /url: /jobs
+          - img
+          - text: Jobs
+        - link:
+          - /url: /logs
+          - img
+          - text: Logs
+        - link:
+          - /url: /settings
+          - img
+          - text: Settings
+      - generic:
+        - button:
+          - img
+          - text: Logout
+    - main:
+      - generic:
+        - generic:
+          - generic:
+            - heading [level=1]: Logs
+            - paragraph: Job execution history
+          - generic:
+            - button:
+              - img
+            - button:
+              - img
+              - text: Export
+        - generic:
+          - generic:
+            - img
+            - textbox:
+              - /placeholder: Search logs...
+          - combobox [expanded]:
+            - generic: All Sources (42)
+            - img
+        - generic:
+          - generic:
+            - table:
+              - rowgroup:
+                - row:
+                  - columnheader: Status
+                  - columnheader: Level
+                  - columnheader: Source
+                  - columnheader: Message
+                  - columnheader: Duration
+                  - columnheader: Time
+              - rowgroup:
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 1m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 6m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 11m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 16m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 21m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 26m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 1s
+                  - cell: 32m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 37m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 38m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 39m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 40m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 41m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 42m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 43m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 44m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 45m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 46m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 47m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 0s
+                  - cell: 48m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Torrent Monitor
+                  - cell:
+                    - paragraph: Torrent Monitor check — 0 active
+                  - cell: 1s
+                  - cell: 49m ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 7 groups found, 0 added
+                  - cell: 25s
+                  - cell: 1h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 0 groups found, 0 added
+                  - cell: 2m 0s
+                  - cell: 1h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 7 groups found, 2 added
+                  - cell: 23s
+                  - cell: 1h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 6 groups found, 0 added
+                  - cell: 9s
+                  - cell: 2h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 6 groups found, 1 added
+                  - cell: 29s
+                  - cell: 2h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 5 groups found, 4 added
+                  - cell: 2m 7s
+                  - cell: 4h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 3 groups found, 0 added
+                  - cell: 1m 7s
+                  - cell: 5h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 3 groups found, 0 added
+                  - cell: 8s
+                  - cell: 5h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 7 groups found, 0 added
+                  - cell: 1m 7s
+                  - cell: 5h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 7 groups found, 5 added
+                  - cell: 21s
+                  - cell: 5h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 7 groups found, 0 added
+                  - cell: 8s
+                  - cell: 6h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 0 groups found, 0 added
+                  - cell: 30s
+                  - cell: 6h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 5 groups found, 0 added
+                  - cell: 1m 4s
+                  - cell: 6h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 2 groups found, 1 added
+                  - cell: 28s
+                  - cell: 11h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Metadata Refresh
+                  - cell:
+                    - paragraph: metadata refresh completed (2/2)
+                  - cell: 1s
+                  - cell: 14h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 2 groups found, 0 added
+                  - cell: 2s
+                  - cell: 17h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 2 groups found, 2 added
+                  - cell: 3s
+                  - cell: 17h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 2 groups found, 0 added
+                  - cell: 2s
+                  - cell: 17h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 3 groups found, 0 added
+                  - cell: 4s
+                  - cell: 17h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 3 groups found, 3 added
+                  - cell: 43s
+                  - cell: 21h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Subscription Search
+                  - cell:
+                    - paragraph: Subscription Search — 0 groups found, 0 added
+                  - cell: 1m 0s
+                  - cell: 21h ago
+                - row:
+                  - cell:
+                    - generic:
+                      - img
+                  - cell:
+                    - generic: info
+                  - cell:
+                    - generic:
+                      - img
+                      - generic: Metadata Refresh
+                  - cell:
+                    - paragraph: metadata refresh completed (0/0)
+                  - cell: 0s
+                  - cell: 1d ago
+        - generic:
+          - paragraph: Showing 42 entries (auto-refresh every 10s)
+          - generic:
+            - button [disabled]: Previous
+            - button: Next
+  - listbox [ref=e832]:
+    - option "All Sources (42)" [active] [selected] [ref=e833]:
+      - img [ref=e836]
+      - generic [ref=e838]: All Sources (42)
+    - option "Torrent Monitor (20)" [ref=e839]:
+      - generic [ref=e841]: Torrent Monitor (20)
+    - option "Subscription Search (20)" [ref=e842]:
+      - generic [ref=e844]: Subscription Search (20)
+    - option "Metadata Refresh (2)" [ref=e845]:
+      - generic [ref=e847]: Metadata Refresh (2)

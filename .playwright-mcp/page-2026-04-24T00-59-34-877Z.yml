@@ -1,0 +1,144 @@
+- generic [ref=e10]:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert [ref=e11]
+  - generic [ref=e26]:
+    - complementary [ref=e27]:
+      - link "Eros" [ref=e29] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e30]: Eros
+      - navigation [ref=e31]:
+        - link "Dashboard" [ref=e32] [cursor=pointer]:
+          - /url: /
+          - img [ref=e33]
+          - text: Dashboard
+        - link "Search" [ref=e38] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e39]
+          - text: Search
+        - link "Discovery" [ref=e42] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e43]
+          - text: Discovery
+        - link "Subscriptions" [ref=e46] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e47]
+          - text: Subscriptions
+        - link "Performers" [ref=e49] [cursor=pointer]:
+          - /url: /performers
+          - img [ref=e50]
+          - text: Performers
+        - link "Studios" [ref=e55] [cursor=pointer]:
+          - /url: /studios
+          - img [ref=e56]
+          - text: Studios
+        - link "Downloads" [ref=e60] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e61]
+          - text: Downloads
+        - link "Jobs" [ref=e64] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e65]
+          - text: Jobs
+        - link "Logs" [ref=e68] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e69]
+          - text: Logs
+        - link "Settings" [ref=e72] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e73]
+          - text: Settings
+      - button "Logout" [ref=e77] [cursor=pointer]:
+        - img [ref=e78]
+        - text: Logout
+    - main [ref=e81]:
+      - generic [ref=e227]:
+        - generic [ref=e228]:
+          - heading "Settings" [level=1] [ref=e229]
+          - paragraph [ref=e230]: Configure your Eros application
+        - generic [ref=e231]:
+          - tablist [ref=e232]:
+            - tab "General" [ref=e233] [cursor=pointer]:
+              - img [ref=e234]
+              - text: General
+            - tab "Services" [ref=e237] [cursor=pointer]:
+              - img [ref=e238]
+              - text: Services
+            - tab "Quality" [ref=e241] [cursor=pointer]:
+              - img [ref=e242]
+              - text: Quality
+            - tab "Download Paths" [ref=e244] [cursor=pointer]:
+              - img [ref=e245]
+              - text: Download Paths
+            - tab "Torrent" [ref=e247] [cursor=pointer]:
+              - img [ref=e248]
+              - text: Torrent
+            - tab "Matching" [active] [selected] [ref=e251] [cursor=pointer]:
+              - img [ref=e252]
+              - text: Matching
+            - tab "Jobs" [ref=e254] [cursor=pointer]:
+              - img [ref=e255]
+              - text: Jobs
+            - tab "File Mgmt" [ref=e258] [cursor=pointer]:
+              - img [ref=e259]
+              - text: File Mgmt
+          - tabpanel "Matching" [ref=e287]:
+            - generic [ref=e288]:
+              - generic [ref=e291] [cursor=pointer]:
+                - generic [ref=e292]:
+                  - img [ref=e293]
+                  - generic [ref=e296]:
+                    - heading "Eşleştirme Rehberi" [level=3] [ref=e297]
+                    - paragraph [ref=e298]: Hangi yöntemi ne zaman seçmelisiniz?
+                - img [ref=e299]
+              - generic [ref=e301]:
+                - generic [ref=e302]:
+                  - heading "Eşleştirme Yöntemi" [level=3] [ref=e303]
+                  - paragraph [ref=e304]: Torrent eşleştirme ve seçim yöntemini belirleyin
+                - generic [ref=e306]:
+                  - button "Metin Tabanlı Jaccard benzerliği ile gruplama. AI gerekmez." [ref=e307] [cursor=pointer]:
+                    - img [ref=e308]
+                    - generic [ref=e310]:
+                      - paragraph [ref=e311]: Metin Tabanlı
+                      - paragraph [ref=e312]: Jaccard benzerliği ile gruplama. AI gerekmez.
+                  - button "Semantic Embedding ile akıllı gruplama. Daha doğru sonuçlar." [ref=e313] [cursor=pointer]:
+                    - img [ref=e314]
+                    - generic [ref=e324]:
+                      - paragraph [ref=e325]: Semantic
+                      - paragraph [ref=e326]: Embedding ile akıllı gruplama. Daha doğru sonuçlar.
+                  - button "LLM Seçimi AI ile en iyi torrenti seçer. Gruplama yapılmaz." [ref=e327] [cursor=pointer]:
+                    - img [ref=e328]
+                    - generic [ref=e330]:
+                      - paragraph [ref=e331]: LLM Seçimi
+                      - paragraph [ref=e332]: AI ile en iyi torrenti seçer. Gruplama yapılmaz.
+              - generic [ref=e333]:
+                - generic [ref=e334]:
+                  - img [ref=e335]
+                  - generic [ref=e338]:
+                    - heading "Gruplama Ayarları" [level=3] [ref=e339]
+                    - paragraph [ref=e340]: Embedding benzerliği ve model parametreleri
+                - generic [ref=e341]:
+                  - generic [ref=e342]:
+                    - generic [ref=e343]:
+                      - generic [ref=e344]: Embedding Benzerlik Eşiği
+                      - generic [ref=e345]: "0.55"
+                    - slider [ref=e346]: "0.55"
+                    - paragraph [ref=e347]: İki başlık arasındaki vektör benzerliği eşiği. Düşük = gevşek, Yüksek = sıkı
+                  - generic [ref=e348]:
+                    - text: Embedding Modeli
+                    - combobox [ref=e349] [cursor=pointer]:
+                      - generic: MiniLM-L6 (22MB) — Hızlı, genel amaçlı
+                      - img [ref=e350]
+                    - combobox [ref=e352]
+                    - paragraph [ref=e353]: "@huggingface/transformers ile çalışan ONNX modeli. İlk çalıştırmada indirilir."
+                  - generic [ref=e354]:
+                    - generic [ref=e355]:
+                      - text: Min Grup Boyutu
+                      - spinbutton [ref=e356]: "2"
+                      - paragraph [ref=e357]: Bir sahne oluşturmak için gereken minimum torrent sayısı
+                    - generic [ref=e358]:
+                      - text: Arama Limiti
+                      - spinbutton [ref=e359]: "100"
+                      - paragraph [ref=e360]: Arama başına maksimum sonuç sayısı
+              - button "Kaydet" [ref=e361] [cursor=pointer]

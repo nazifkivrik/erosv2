@@ -1,0 +1,121 @@
+- generic:
+  - region "Notifications alt+T"
+  - alert
+  - generic:
+    - complementary:
+      - generic:
+        - link:
+          - /url: /
+          - generic: Eros
+      - navigation:
+        - link:
+          - /url: /
+          - img
+          - text: Dashboard
+        - link:
+          - /url: /search
+          - img
+          - text: Search
+        - link:
+          - /url: /discovery
+          - img
+          - text: Discovery
+        - link:
+          - /url: /subscriptions
+          - img
+          - text: Subscriptions
+        - link:
+          - /url: /performers
+          - img
+          - text: Performers
+        - link:
+          - /url: /studios
+          - img
+          - text: Studios
+        - link:
+          - /url: /downloads
+          - img
+          - text: Downloads
+        - link:
+          - /url: /jobs
+          - img
+          - text: Jobs
+        - link:
+          - /url: /logs
+          - img
+          - text: Logs
+        - link:
+          - /url: /settings
+          - img
+          - text: Settings
+      - generic:
+        - button:
+          - img
+          - text: Logout
+    - main:
+      - generic:
+        - generic:
+          - heading [level=1]: Settings
+          - paragraph: Configure your Eros application
+        - generic:
+          - tablist:
+            - tab [selected]:
+              - img
+              - text: General
+            - tab:
+              - img
+              - text: Services
+            - tab:
+              - img
+              - text: Quality
+            - tab:
+              - img
+              - text: Download Paths
+            - tab:
+              - img
+              - text: Torrent
+            - tab:
+              - img
+              - text: Matching
+            - tab:
+              - img
+              - text: Jobs
+            - tab:
+              - img
+              - text: File Mgmt
+          - tabpanel:
+            - generic:
+              - generic:
+                - heading [level=3]: General Settings
+                - paragraph: Application-wide configuration
+              - generic:
+                - generic:
+                  - generic:
+                    - text: Application Name
+                    - textbox: Eros
+                  - generic:
+                    - text: Data Path
+                    - textbox:
+                      - /placeholder: /data
+                      - text: /data
+                    - paragraph: Where Eros stores its database, configs, and organized media
+                  - generic:
+                    - text: Temp Path
+                    - textbox:
+                      - /placeholder: /tmp
+                      - text: /tmp
+                    - paragraph: Temporary directory for downloads and processing
+                  - generic:
+                    - text: Logging Mode
+                    - combobox [expanded]:
+                      - generic: Info — Standard logging
+                      - img
+                    - combobox
+                    - paragraph: Debug mode provides detailed logs for search results, torrent selection, and filtering
+                  - button: Save Changes
+  - listbox [ref=e123]:
+    - option "Info — Standard logging" [active] [selected] [ref=e124]:
+      - img [ref=e127]
+      - generic [ref=e129]: Info — Standard logging
+    - option "Debug — Detailed logging" [ref=e130]:
+      - generic [ref=e132]: Debug — Detailed logging

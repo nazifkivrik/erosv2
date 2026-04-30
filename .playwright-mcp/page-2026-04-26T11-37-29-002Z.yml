@@ -1,0 +1,120 @@
+- generic [ref=e2]:
+  - region "Notifications alt+T":
+    - list:
+      - listitem [ref=e252]:
+        - img [ref=e254]
+        - generic [ref=e257]: Connection created
+  - alert [ref=e1]
+  - generic [ref=e27]:
+    - complementary [ref=e28]:
+      - link "Eros" [ref=e30] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e31]: Eros
+      - navigation [ref=e32]:
+        - link "Dashboard" [ref=e33] [cursor=pointer]:
+          - /url: /
+          - img [ref=e34]
+          - text: Dashboard
+        - link "Search" [ref=e39] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e40]
+          - text: Search
+        - link "Discovery" [ref=e43] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e44]
+          - text: Discovery
+        - link "Subscriptions" [ref=e47] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e48]
+          - text: Subscriptions
+        - link "Performers" [ref=e50] [cursor=pointer]:
+          - /url: /performers
+          - img [ref=e51]
+          - text: Performers
+        - link "Studios" [ref=e56] [cursor=pointer]:
+          - /url: /studios
+          - img [ref=e57]
+          - text: Studios
+        - link "Downloads" [ref=e61] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e62]
+          - text: Downloads
+        - link "Jobs" [ref=e65] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e66]
+          - text: Jobs
+        - link "Logs" [ref=e69] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e70]
+          - text: Logs
+        - link "Settings" [ref=e73] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e74]
+          - text: Settings
+      - button "Logout" [ref=e78] [cursor=pointer]:
+        - img [ref=e79]
+        - text: Logout
+    - main [ref=e82]:
+      - generic [ref=e134]:
+        - generic [ref=e135]:
+          - heading "Settings" [level=1] [ref=e136]
+          - paragraph [ref=e137]: Configure your Eros application
+        - generic [ref=e138]:
+          - tablist [ref=e139]:
+            - tab "General" [ref=e140] [cursor=pointer]:
+              - img [ref=e141]
+              - text: General
+            - tab "Services" [selected] [ref=e144] [cursor=pointer]:
+              - img [ref=e145]
+              - text: Services
+            - tab "Quality" [ref=e148] [cursor=pointer]:
+              - img [ref=e149]
+              - text: Quality
+            - tab "Download Paths" [ref=e151] [cursor=pointer]:
+              - img [ref=e152]
+              - text: Download Paths
+            - tab "Torrent" [ref=e154] [cursor=pointer]:
+              - img [ref=e155]
+              - text: Torrent
+            - tab "Matching" [ref=e158] [cursor=pointer]:
+              - img [ref=e159]
+              - text: Matching
+            - tab "Jobs" [ref=e161] [cursor=pointer]:
+              - img [ref=e162]
+              - text: Jobs
+            - tab "File Mgmt" [ref=e165] [cursor=pointer]:
+              - img [ref=e166]
+              - text: File Mgmt
+          - tabpanel "Services" [ref=e194]:
+            - generic [ref=e195]:
+              - generic [ref=e196]:
+                - generic [ref=e197]:
+                  - heading "Service Connections" [level=3] [ref=e198]
+                  - paragraph [ref=e199]: Manage external service connections
+                - button "Add Connection" [active] [ref=e200] [cursor=pointer]:
+                  - img [ref=e201]
+                  - text: Add Connection
+              - table [ref=e259]:
+                - rowgroup [ref=e260]:
+                  - row "Name Type Provider URL Status Actions" [ref=e261]:
+                    - columnheader "Name" [ref=e262]
+                    - columnheader "Type" [ref=e263]
+                    - columnheader "Provider" [ref=e264]
+                    - columnheader "URL" [ref=e265]
+                    - columnheader "Status" [ref=e266]
+                    - columnheader "Actions" [ref=e267]
+                - rowgroup [ref=e268]:
+                  - row "Prowlarr indexer Prowlarr http://prowlarr:9696 Active" [ref=e269]:
+                    - cell "Prowlarr" [ref=e270]
+                    - cell "indexer" [ref=e271]:
+                      - generic [ref=e272]: indexer
+                    - cell "Prowlarr" [ref=e273]
+                    - cell "http://prowlarr:9696" [ref=e274]
+                    - cell "Active" [ref=e275]:
+                      - generic [ref=e276]: Active
+                    - cell [ref=e277]:
+                      - generic [ref=e278]:
+                        - button [ref=e279] [cursor=pointer]:
+                          - img [ref=e280]
+                        - button [ref=e283] [cursor=pointer]:
+                          - img [ref=e284]

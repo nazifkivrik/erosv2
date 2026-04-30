@@ -1,0 +1,178 @@
+- generic [ref=e2]:
+  - region "Notifications alt+T"
+  - alert [ref=e1]
+  - generic [ref=e16]:
+    - complementary [ref=e17]:
+      - link "Eros" [ref=e19] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e20]: Eros
+      - navigation [ref=e21]:
+        - link "Dashboard" [ref=e22] [cursor=pointer]:
+          - /url: /
+          - img [ref=e23]
+          - text: Dashboard
+        - link "Search" [ref=e28] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e29]
+          - text: Search
+        - link "Subscriptions" [ref=e32] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e33]
+          - text: Subscriptions
+        - link "Downloads" [active] [ref=e35] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e36]
+          - text: Downloads
+        - link "Jobs" [ref=e39] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e40]
+          - text: Jobs
+        - link "Logs" [ref=e43] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e44]
+          - text: Logs
+        - link "Settings" [ref=e47] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e48]
+          - text: Settings
+      - button "Logout" [ref=e52] [cursor=pointer]:
+        - img [ref=e53]
+        - text: Logout
+    - main [ref=e56]:
+      - generic [ref=e695]:
+        - generic [ref=e696]:
+          - generic [ref=e697]:
+            - heading "Downloads" [level=1] [ref=e698]
+            - paragraph [ref=e699]:
+              - text: Manage your download queue
+              - generic [ref=e700]: (3 active)
+          - paragraph [ref=e701]: "Last updated: 9:04:31 PM"
+        - generic [ref=e702]:
+          - generic [ref=e703]:
+            - img [ref=e704]
+            - textbox "Filter downloads..." [ref=e707]
+          - generic [ref=e708]:
+            - button "All" [ref=e709] [cursor=pointer]
+            - button "Downloading" [ref=e710] [cursor=pointer]
+            - button "Paused" [ref=e711] [cursor=pointer]
+            - button "Completed" [ref=e712] [cursor=pointer]
+            - button "Failed" [ref=e713] [cursor=pointer]
+        - table [ref=e716]:
+          - rowgroup [ref=e717]:
+            - row "Name Progress Size Speed ETA Status Added Actions" [ref=e718]:
+              - columnheader [ref=e719]:
+                - checkbox [ref=e720]
+              - columnheader "Name" [ref=e721]
+              - columnheader "Progress" [ref=e722]
+              - columnheader "Size" [ref=e723]
+              - columnheader "Speed" [ref=e724]
+              - columnheader "ETA" [ref=e725]
+              - columnheader "Status" [ref=e726]
+              - columnheader "Added" [ref=e727]
+              - columnheader "Actions" [ref=e728]
+          - rowgroup [ref=e729]:
+            - 'row "[OnlyFans] JadeHubX Jade Harper Passionate Fuck With Alex Mack (2026)[1080p][AV1][xFans].mkv qBit state: error 0% 356.73 MB - -- failed just now" [ref=e730]':
+              - cell [ref=e731]:
+                - checkbox [ref=e732]
+              - 'cell "[OnlyFans] JadeHubX Jade Harper Passionate Fuck With Alex Mack (2026)[1080p][AV1][xFans].mkv qBit state: error" [ref=e733]':
+                - generic [ref=e734]: "[OnlyFans] JadeHubX Jade Harper Passionate Fuck With Alex Mack (2026)[1080p][AV1][xFans].mkv"
+                - generic [ref=e735]:
+                  - img [ref=e736]
+                  - text: "qBit state: error"
+              - cell "0%" [ref=e738]:
+                - generic [ref=e740]: 0%
+              - cell "356.73 MB" [ref=e741]
+              - cell "-" [ref=e742]
+              - cell "--" [ref=e743]
+              - cell "failed" [ref=e744]:
+                - generic [ref=e745]: failed
+              - cell "just now" [ref=e746]
+              - cell [ref=e747]:
+                - button [ref=e748] [cursor=pointer]:
+                  - img [ref=e749]
+            - 'row "FantasyPOV 26 01 09 Jade Harper XXX 2160p MP4-WRB [XC] qBit state: error 0% 1.75 GB - -- failed just now" [ref=e753]':
+              - cell [ref=e754]:
+                - checkbox [ref=e755]
+              - 'cell "FantasyPOV 26 01 09 Jade Harper XXX 2160p MP4-WRB [XC] qBit state: error" [ref=e756]':
+                - generic [ref=e757]: FantasyPOV 26 01 09 Jade Harper XXX 2160p MP4-WRB [XC]
+                - generic [ref=e758]:
+                  - img [ref=e759]
+                  - text: "qBit state: error"
+              - cell "0%" [ref=e761]:
+                - generic [ref=e763]: 0%
+              - cell "1.75 GB" [ref=e764]
+              - cell "-" [ref=e765]
+              - cell "--" [ref=e766]
+              - cell "failed" [ref=e767]:
+                - generic [ref=e768]: failed
+              - cell "just now" [ref=e769]
+              - cell [ref=e770]:
+                - button [ref=e771] [cursor=pointer]:
+                  - img [ref=e772]
+            - 'row "FantasyPOV 25 06 19 Jade Harper XXX 2160p MP4-WRB [XC] qBit state: error 0% 2.55 GB - -- failed just now" [ref=e776]':
+              - cell [ref=e777]:
+                - checkbox [ref=e778]
+              - 'cell "FantasyPOV 25 06 19 Jade Harper XXX 2160p MP4-WRB [XC] qBit state: error" [ref=e779]':
+                - generic [ref=e780]: FantasyPOV 25 06 19 Jade Harper XXX 2160p MP4-WRB [XC]
+                - generic [ref=e781]:
+                  - img [ref=e782]
+                  - text: "qBit state: error"
+              - cell "0%" [ref=e784]:
+                - generic [ref=e786]: 0%
+              - cell "2.55 GB" [ref=e787]
+              - cell "-" [ref=e788]
+              - cell "--" [ref=e789]
+              - cell "failed" [ref=e790]:
+                - generic [ref=e791]: failed
+              - cell "just now" [ref=e792]
+              - cell [ref=e793]:
+                - button [ref=e794] [cursor=pointer]:
+                  - img [ref=e795]
+            - row "OnlyFans 26 03 01 Jade Harper Busty Beach Vibes With Jade XXX V 0% 1.52 GB 0 B/s -- queued just now" [ref=e799]:
+              - cell [ref=e800]:
+                - checkbox [ref=e801]
+              - cell "OnlyFans 26 03 01 Jade Harper Busty Beach Vibes With Jade XXX V" [ref=e802]:
+                - generic [ref=e803]: OnlyFans 26 03 01 Jade Harper Busty Beach Vibes With Jade XXX V
+              - cell "0%" [ref=e804]:
+                - generic [ref=e807]: 0%
+              - cell "1.52 GB" [ref=e808]
+              - cell "0 B/s" [ref=e809]
+              - cell "--" [ref=e810]
+              - cell "queued" [ref=e811]:
+                - generic [ref=e812]: queued
+              - cell "just now" [ref=e813]
+              - cell [ref=e814]:
+                - button [ref=e815] [cursor=pointer]:
+                  - img [ref=e816]
+            - row "[ManyVids] ShadeOfOnyx Jade Harper Natural G Cup Stunner Jade Harpers Audition Tryouts [sdXXX].mkv 0% 191.23 MB 0 B/s -- queued just now" [ref=e820]:
+              - cell [ref=e821]:
+                - checkbox [ref=e822]
+              - cell "[ManyVids] ShadeOfOnyx Jade Harper Natural G Cup Stunner Jade Harpers Audition Tryouts [sdXXX].mkv" [ref=e823]:
+                - generic [ref=e824]: "[ManyVids] ShadeOfOnyx Jade Harper Natural G Cup Stunner Jade Harpers Audition Tryouts [sdXXX].mkv"
+              - cell "0%" [ref=e825]:
+                - generic [ref=e828]: 0%
+              - cell "191.23 MB" [ref=e829]
+              - cell "0 B/s" [ref=e830]
+              - cell "--" [ref=e831]
+              - cell "queued" [ref=e832]:
+                - generic [ref=e833]: queued
+              - cell "just now" [ref=e834]
+              - cell [ref=e835]:
+                - button [ref=e836] [cursor=pointer]:
+                  - img [ref=e837]
+            - row "Jade Harper, Violet Grey - Bisexual Aussie Roommates Share A Huge Creampie 2160p 0% 3.03 GB 0 B/s -- queued just now" [ref=e841]:
+              - cell [ref=e842]:
+                - checkbox [ref=e843]
+              - cell "Jade Harper, Violet Grey - Bisexual Aussie Roommates Share A Huge Creampie 2160p" [ref=e844]:
+                - generic [ref=e845]: Jade Harper, Violet Grey - Bisexual Aussie Roommates Share A Huge Creampie 2160p
+              - cell "0%" [ref=e846]:
+                - generic [ref=e849]: 0%
+              - cell "3.03 GB" [ref=e850]
+              - cell "0 B/s" [ref=e851]
+              - cell "--" [ref=e852]
+              - cell "queued" [ref=e853]:
+                - generic [ref=e854]: queued
+              - cell "just now" [ref=e855]
+              - cell [ref=e856]:
+                - button [ref=e857] [cursor=pointer]:
+                  - img [ref=e858]

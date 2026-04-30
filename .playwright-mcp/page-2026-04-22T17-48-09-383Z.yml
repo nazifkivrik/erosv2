@@ -1,0 +1,22 @@
+- generic [active] [ref=e1]:
+  - region "Notifications alt+T"
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - heading "Welcome back" [level=3] [ref=e6]
+      - paragraph [ref=e7]: Sign in to your Eros account
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - text: Username
+        - textbox "Username" [ref=e11]:
+          - /placeholder: Enter your username
+          - text: admin
+      - generic [ref=e12]:
+        - text: Password
+        - textbox "Password" [ref=e13]:
+          - /placeholder: Enter your password
+          - text: admin123
+      - paragraph [ref=e33]: Login failed
+      - button "Sign in" [ref=e14] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=e20] [cursor=pointer]:
+    - img [ref=e21]
+  - alert [ref=e32]

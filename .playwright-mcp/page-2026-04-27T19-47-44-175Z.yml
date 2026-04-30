@@ -1,0 +1,216 @@
+- generic:
+  - region "Notifications alt+T"
+  - alert
+  - generic:
+    - complementary:
+      - generic:
+        - link:
+          - /url: /
+          - generic: Eros
+      - navigation:
+        - link:
+          - /url: /
+          - img
+          - text: Dashboard
+        - link:
+          - /url: /search
+          - img
+          - text: Search
+        - link:
+          - /url: /subscriptions
+          - img
+          - text: Subscriptions
+        - link:
+          - /url: /downloads
+          - img
+          - text: Downloads
+        - link:
+          - /url: /jobs
+          - img
+          - text: Jobs
+        - link:
+          - /url: /logs
+          - img
+          - text: Logs
+        - link:
+          - /url: /settings
+          - img
+          - text: Settings
+      - generic:
+        - button:
+          - img
+          - text: Logout
+    - main:
+      - generic:
+        - generic:
+          - heading [level=1]: Settings
+          - paragraph: Configure your Eros application
+        - generic:
+          - tablist:
+            - tab:
+              - img
+              - text: General
+            - tab:
+              - img
+              - text: Services
+            - tab:
+              - img
+              - text: Quality
+            - tab:
+              - img
+              - text: Download Paths
+            - tab:
+              - img
+              - text: Torrent
+            - tab:
+              - img
+              - text: Matching
+            - tab [selected]:
+              - img
+              - text: Jobs
+            - tab:
+              - img
+              - text: File Mgmt
+          - tabpanel:
+            - generic:
+              - generic:
+                - generic:
+                  - heading [level=3]: Job Schedules
+                  - paragraph: Manage automated background jobs
+                - generic:
+                  - generic:
+                    - table:
+                      - rowgroup:
+                        - row:
+                          - columnheader: Enabled
+                          - columnheader: Name
+                          - columnheader: Schedule
+                          - columnheader: Status
+                          - columnheader: Last Run
+                          - columnheader: Next Run
+                      - rowgroup:
+                        - row:
+                          - cell:
+                            - switch [checked]
+                          - cell: Subscription Search
+                          - cell:
+                            - generic:
+                              - generic:
+                                - generic: Preset
+                                - generic: Custom
+                              - combobox [expanded]:
+                                - generic:
+                                  - generic:
+                                    - generic: Every minute
+                                    - generic: Runs every minute
+                                - img
+                              - generic:
+                                - generic: Every minute
+                                - code: "*/1 * * * *"
+                              - generic:
+                                - generic:
+                                  - img
+                                  - generic: "Next runs:"
+                                - generic:
+                                  - generic:
+                                    - img
+                                    - generic: Mon, Apr 27, 07:47 PM
+                                  - generic:
+                                    - img
+                                    - generic: Mon, Apr 27, 07:48 PM
+                                  - generic:
+                                    - img
+                                    - generic: Mon, Apr 27, 07:49 PM
+                              - generic:
+                                - button:
+                                  - img
+                                - button:
+                                  - img
+                          - cell: Scheduled
+                          - cell: Never
+                          - cell: —
+                        - row:
+                          - cell:
+                            - switch [checked]
+                          - cell: Torrent Monitor
+                          - cell:
+                            - generic:
+                              - generic:
+                                - generic: Every minute
+                                - code: "*/1 * * * *"
+                              - button:
+                                - img
+                          - cell: Scheduled
+                          - cell: 4m ago
+                          - cell: —
+                        - row:
+                          - cell:
+                            - switch [checked]
+                          - cell: Metadata Refresh
+                          - cell:
+                            - generic:
+                              - generic:
+                                - generic: Every minute
+                                - code: "*/1 * * * *"
+                              - button:
+                                - img
+                          - cell: Scheduled
+                          - cell: Never
+                          - cell: —
+                        - row:
+                          - cell:
+                            - switch [checked]
+                          - cell: Cleanup
+                          - cell:
+                            - generic:
+                              - generic:
+                                - generic: Every minute
+                                - code: "*/1 * * * *"
+                              - button:
+                                - img
+                          - cell: Scheduled
+                          - cell: Never
+                          - cell: —
+  - listbox [ref=e224]:
+    - option "Every minute Runs every minute" [active] [selected] [ref=e225]:
+      - img [ref=e228]
+      - generic [ref=e231]:
+        - generic [ref=e232]: Every minute
+        - generic [ref=e233]: Runs every minute
+    - option "Every 5 minutes Runs every 5 minutes" [ref=e234]:
+      - generic [ref=e237]:
+        - generic [ref=e238]: Every 5 minutes
+        - generic [ref=e239]: Runs every 5 minutes
+    - option "Every 15 minutes Runs every 15 minutes" [ref=e240]:
+      - generic [ref=e243]:
+        - generic [ref=e244]: Every 15 minutes
+        - generic [ref=e245]: Runs every 15 minutes
+    - option "Every 30 minutes Runs every 30 minutes" [ref=e246]:
+      - generic [ref=e249]:
+        - generic [ref=e250]: Every 30 minutes
+        - generic [ref=e251]: Runs every 30 minutes
+    - option "Every hour Runs at the start of every hour" [ref=e252]:
+      - generic [ref=e255]:
+        - generic [ref=e256]: Every hour
+        - generic [ref=e257]: Runs at the start of every hour
+    - option "Every 6 hours Runs every 6 hours" [ref=e258]:
+      - generic [ref=e261]:
+        - generic [ref=e262]: Every 6 hours
+        - generic [ref=e263]: Runs every 6 hours
+    - option "Every 12 hours Runs every 12 hours" [ref=e264]:
+      - generic [ref=e267]:
+        - generic [ref=e268]: Every 12 hours
+        - generic [ref=e269]: Runs every 12 hours
+    - option "Daily at midnight Runs daily at 00:00" [ref=e270]:
+      - generic [ref=e273]:
+        - generic [ref=e274]: Daily at midnight
+        - generic [ref=e275]: Runs daily at 00:00
+    - option "Daily at 3:00 AM Runs daily at 03:00" [ref=e276]:
+      - generic [ref=e279]:
+        - generic [ref=e280]: Daily at 3:00 AM
+        - generic [ref=e281]: Runs daily at 03:00
+    - option "Weekly on Sunday Runs every Sunday at midnight" [ref=e282]:
+      - generic [ref=e285]:
+        - generic [ref=e286]: Weekly on Sunday
+        - generic [ref=e287]: Runs every Sunday at midnight
+    - img [ref=e289]

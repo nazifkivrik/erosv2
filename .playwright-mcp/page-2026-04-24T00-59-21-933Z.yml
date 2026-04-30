@@ -1,0 +1,114 @@
+- generic [ref=e10]:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert [ref=e11]
+  - generic [ref=e26]:
+    - complementary [ref=e27]:
+      - link "Eros" [ref=e29] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e30]: Eros
+      - navigation [ref=e31]:
+        - link "Dashboard" [ref=e32] [cursor=pointer]:
+          - /url: /
+          - img [ref=e33]
+          - text: Dashboard
+        - link "Search" [ref=e38] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e39]
+          - text: Search
+        - link "Discovery" [ref=e42] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e43]
+          - text: Discovery
+        - link "Subscriptions" [ref=e46] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e47]
+          - text: Subscriptions
+        - link "Performers" [ref=e49] [cursor=pointer]:
+          - /url: /performers
+          - img [ref=e50]
+          - text: Performers
+        - link "Studios" [ref=e55] [cursor=pointer]:
+          - /url: /studios
+          - img [ref=e56]
+          - text: Studios
+        - link "Downloads" [ref=e60] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e61]
+          - text: Downloads
+        - link "Jobs" [ref=e64] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e65]
+          - text: Jobs
+        - link "Logs" [ref=e68] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e69]
+          - text: Logs
+        - link "Settings" [active] [ref=e72] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e73]
+          - text: Settings
+      - button "Logout" [ref=e77] [cursor=pointer]:
+        - img [ref=e78]
+        - text: Logout
+    - main [ref=e81]:
+      - generic [ref=e227]:
+        - generic [ref=e228]:
+          - heading "Settings" [level=1] [ref=e229]
+          - paragraph [ref=e230]: Configure your Eros application
+        - generic [ref=e231]:
+          - tablist [ref=e232]:
+            - tab "General" [selected] [ref=e233] [cursor=pointer]:
+              - img [ref=e234]
+              - text: General
+            - tab "Services" [ref=e237] [cursor=pointer]:
+              - img [ref=e238]
+              - text: Services
+            - tab "Quality" [ref=e241] [cursor=pointer]:
+              - img [ref=e242]
+              - text: Quality
+            - tab "Download Paths" [ref=e244] [cursor=pointer]:
+              - img [ref=e245]
+              - text: Download Paths
+            - tab "Torrent" [ref=e247] [cursor=pointer]:
+              - img [ref=e248]
+              - text: Torrent
+            - tab "Matching" [ref=e251] [cursor=pointer]:
+              - img [ref=e252]
+              - text: Matching
+            - tab "Jobs" [ref=e254] [cursor=pointer]:
+              - img [ref=e255]
+              - text: Jobs
+            - tab "File Mgmt" [ref=e258] [cursor=pointer]:
+              - img [ref=e259]
+              - text: File Mgmt
+          - tabpanel "General" [ref=e265]:
+            - generic [ref=e266]:
+              - generic [ref=e267]:
+                - heading "General Settings" [level=3] [ref=e268]
+                - paragraph [ref=e269]: Application-wide configuration
+              - generic [ref=e271]:
+                - generic [ref=e272]:
+                  - text: Application Name
+                  - textbox "Application Name" [ref=e273]: Eros
+                - generic [ref=e274]:
+                  - text: Data Path
+                  - textbox "Data Path" [ref=e275]:
+                    - /placeholder: /data
+                    - text: /data
+                  - paragraph [ref=e276]: Where Eros stores its database, configs, and organized media
+                - generic [ref=e277]:
+                  - text: Temp Path
+                  - textbox "Temp Path" [ref=e278]:
+                    - /placeholder: /tmp
+                    - text: /tmp
+                  - paragraph [ref=e279]: Temporary directory for downloads and processing
+                - generic [ref=e280]:
+                  - text: Logging Mode
+                  - combobox [ref=e281] [cursor=pointer]:
+                    - generic: Info — Standard logging
+                    - img [ref=e282]
+                  - combobox [ref=e284]
+                  - paragraph [ref=e285]: Debug mode provides detailed logs for search results, torrent selection, and filtering
+                - button "Save Changes" [ref=e286] [cursor=pointer]

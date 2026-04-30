@@ -1,0 +1,102 @@
+- generic [ref=e1]:
+  - region "Notifications alt+T"
+  - alert [ref=e15]
+  - generic [ref=e16]:
+    - complementary [ref=e17]:
+      - link "Eros" [ref=e19] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e20]: Eros
+      - navigation [ref=e21]:
+        - link "Dashboard" [ref=e22] [cursor=pointer]:
+          - /url: /
+          - img [ref=e23]
+          - text: Dashboard
+        - link "Search" [ref=e28] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e29]
+          - text: Search
+        - link "Discovery" [ref=e32] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e33]
+          - text: Discovery
+        - link "Subscriptions" [active] [ref=e36] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e37]
+          - text: Subscriptions
+        - link "Performers" [ref=e39] [cursor=pointer]:
+          - /url: /performers
+          - img [ref=e40]
+          - text: Performers
+        - link "Studios" [ref=e45] [cursor=pointer]:
+          - /url: /studios
+          - img [ref=e46]
+          - text: Studios
+        - link "Downloads" [ref=e50] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e51]
+          - text: Downloads
+        - link "Jobs" [ref=e54] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e55]
+          - text: Jobs
+        - link "Logs" [ref=e58] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e59]
+          - text: Logs
+        - link "Settings" [ref=e62] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e63]
+          - text: Settings
+      - button "Logout" [ref=e67] [cursor=pointer]:
+        - img [ref=e68]
+        - text: Logout
+    - main [ref=e71]:
+      - generic [ref=e1040]:
+        - generic [ref=e1041]:
+          - heading "Subscriptions" [level=1] [ref=e1042]
+          - paragraph [ref=e1043]: Manage your performer and studio subscriptions
+        - generic [ref=e1044]:
+          - generic [ref=e1045]:
+            - img [ref=e1046]
+            - textbox "Search subscriptions..." [ref=e1049]
+          - tablist [ref=e1051]:
+            - tab "All" [selected] [ref=e1052] [cursor=pointer]
+            - tab "Active" [ref=e1053] [cursor=pointer]
+            - tab "Paused" [ref=e1054] [cursor=pointer]
+          - tablist [ref=e1056]:
+            - tab "All Types" [selected] [ref=e1057] [cursor=pointer]
+            - tab "Performers" [ref=e1058] [cursor=pointer]
+            - tab "Studios" [ref=e1059] [cursor=pointer]
+          - generic [ref=e1060]:
+            - button [ref=e1061] [cursor=pointer]:
+              - img [ref=e1062]
+            - button [ref=e1067] [cursor=pointer]:
+              - img [ref=e1068]
+        - generic [ref=e1070] [cursor=pointer]:
+          - img "Jade" [ref=e1073]
+          - generic [ref=e1075]:
+            - generic [ref=e1076]:
+              - heading "Jade" [level=3] [ref=e1077]
+              - generic [ref=e1078]:
+                - img [ref=e1079]
+                - generic [ref=e1082]: performer
+            - generic [ref=e1083]:
+              - generic [ref=e1084]:
+                - generic [ref=e1085]:
+                  - img [ref=e1086]
+                  - text: Quality
+                - generic [ref=e1088]: Default
+              - generic [ref=e1089]:
+                - generic [ref=e1090]:
+                  - img [ref=e1091]
+                  - text: Last searched
+                - generic [ref=e1094]: Never
+            - generic [ref=e1095]:
+              - button "Pause" [ref=e1096]:
+                - img [ref=e1097]
+                - text: Pause
+              - button [ref=e1100]:
+                - img [ref=e1101]
+              - button "Details" [ref=e1104]:
+                - text: Details
+                - img [ref=e1105]

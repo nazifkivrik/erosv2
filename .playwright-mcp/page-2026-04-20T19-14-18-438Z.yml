@@ -1,0 +1,120 @@
+- generic [ref=e10]:
+  - generic [active]:
+    - generic [ref=e195]:
+      - generic [ref=e196]:
+        - generic [ref=e197]:
+          - navigation [ref=e198]:
+            - button "previous" [disabled] [ref=e199]:
+              - img "previous" [ref=e200]
+            - generic [ref=e202]:
+              - generic [ref=e203]: 1/
+              - text: "1"
+            - button "next" [disabled] [ref=e204]:
+              - img "next" [ref=e205]
+          - img
+        - generic [ref=e207]:
+          - generic [ref=e208]:
+            - img [ref=e209]
+            - generic "Latest available version is detected (16.2.4)." [ref=e211]: Next.js 16.2.4
+            - generic [ref=e212]: Webpack
+          - img
+      - generic [ref=e213]:
+        - dialog "Runtime Error" [ref=e214]:
+          - generic [ref=e217]:
+            - generic [ref=e218]:
+              - generic [ref=e219]:
+                - generic [ref=e221]: Runtime Error
+                - generic [ref=e222]:
+                  - button "Copy Error Info" [ref=e223] [cursor=pointer]:
+                    - img [ref=e224]
+                  - link "Go to related documentation" [ref=e226] [cursor=pointer]:
+                    - /url: https://nextjs.org/docs/messages/next-image-unconfigured-host
+                    - img [ref=e227]
+                  - button "Attach Node.js inspector" [ref=e229] [cursor=pointer]:
+                    - img [ref=e230]
+              - generic [ref=e239]:
+                - text: Invalid src prop (
+                - link "https://cdn.theporndb.net/performer/0f/a7/dc/178d6e6b7abdeae82d39de77350da1d/poster/jade-from-stashdb.jpg" [ref=e240] [cursor=pointer]:
+                  - /url: https://cdn.theporndb.net/performer/0f/a7/dc/178d6e6b7abdeae82d39de77350da1d/poster/jade-from-stashdb.jpg
+                - text: ") on `next/image`, hostname \"cdn.theporndb.net\" is not configured under images in your `next.config.js` See more info:"
+                - link "https://nextjs.org/docs/messages/next-image-unconfigured-host" [ref=e241] [cursor=pointer]:
+                  - /url: https://nextjs.org/docs/messages/next-image-unconfigured-host
+            - generic [ref=e242]:
+              - generic [ref=e243]:
+                - paragraph [ref=e245]:
+                  - img [ref=e247]
+                  - generic [ref=e250]: src/features/search/components/search-view.tsx (87:11) @ TPDBPerformerCard
+                  - button "Open in editor" [ref=e251] [cursor=pointer]:
+                    - img [ref=e253]
+                - generic [ref=e256]:
+                  - generic [ref=e257]: 85 | <div className="aspect-square relative bg-muted">
+                  - generic [ref=e258]: "86 | {performer.image ? ("
+                  - generic [ref=e259]: "> 87 | <Image"
+                  - generic [ref=e260]: "| ^"
+                  - generic [ref=e261]: "88 | src={performer.image}"
+                  - generic [ref=e262]: "89 | alt={performer.name}"
+                  - generic [ref=e263]: 90 | fill
+              - generic [ref=e264]:
+                - generic [ref=e265]:
+                  - paragraph [ref=e266]:
+                    - text: Call Stack
+                    - generic [ref=e267]: "24"
+                  - button "Show 19 ignore-listed frame(s)" [ref=e268] [cursor=pointer]:
+                    - text: Show 19 ignore-listed frame(s)
+                    - img [ref=e269]
+                - generic [ref=e271]:
+                  - generic [ref=e272]:
+                    - text: TPDBPerformerCard
+                    - button "Open TPDBPerformerCard in editor" [ref=e273] [cursor=pointer]:
+                      - img [ref=e274]
+                  - text: src/features/search/components/search-view.tsx (87:11)
+                - generic [ref=e276]:
+                  - generic [ref=e277]:
+                    - text: eval
+                    - button "Open eval in editor" [ref=e278] [cursor=pointer]:
+                      - img [ref=e279]
+                  - text: src/features/search/components/search-view.tsx (472:21)
+                - generic [ref=e281]:
+                  - generic [ref=e282]: Array.map
+                  - text: <anonymous>
+                - generic [ref=e283]:
+                  - generic [ref=e284]:
+                    - text: SearchView
+                    - button "Open SearchView in editor" [ref=e285] [cursor=pointer]:
+                      - img [ref=e286]
+                  - text: src/features/search/components/search-view.tsx (471:44)
+                - generic [ref=e288]:
+                  - generic [ref=e289]:
+                    - text: SearchPage
+                    - button "Open SearchPage in editor" [ref=e290] [cursor=pointer]:
+                      - img [ref=e291]
+                  - text: src/app/(dashboard)/search/page.tsx (4:10)
+          - generic [ref=e293]: "1"
+          - generic [ref=e294]: "2"
+        - contentinfo [ref=e295]:
+          - region "Error feedback" [ref=e296]:
+            - paragraph [ref=e297]:
+              - link "Was this helpful?" [ref=e298] [cursor=pointer]:
+                - /url: https://nextjs.org/telemetry#error-feedback
+            - button "Mark as helpful" [ref=e299] [cursor=pointer]:
+              - img [ref=e300]
+            - button "Mark as not helpful" [ref=e303] [cursor=pointer]:
+              - img [ref=e304]
+    - generic [ref=e5] [cursor=pointer]:
+      - button "Open Next.js Dev Tools" [ref=e6]:
+        - img [ref=e7]
+      - generic [ref=e306]:
+        - button "Open issues overlay" [ref=e307]:
+          - generic [ref=e308]:
+            - generic [ref=e309]: "0"
+            - generic [ref=e310]: "1"
+          - generic [ref=e311]: Issue
+        - button "Collapse issues badge" [ref=e312]:
+          - img [ref=e313]
+  - generic [ref=e316]:
+    - img [ref=e317]
+    - heading "This page couldn’t load" [level=1] [ref=e319]
+    - paragraph [ref=e320]: Reload to try again, or go back.
+    - generic [ref=e321]:
+      - button "Reload" [ref=e323] [cursor=pointer]
+      - button "Back" [ref=e324] [cursor=pointer]

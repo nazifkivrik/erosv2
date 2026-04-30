@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1776627776495,
+      "tag": "0000_flashy_fixer",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1776628000000,
+      "tag": "0001_add_torrent_blacklist",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1745702400000,
+      "tag": "0002_add_performer_metadata",
+      "breakpoints": true
+    }
+  ]
+}

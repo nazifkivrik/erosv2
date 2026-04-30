@@ -1,0 +1,106 @@
+- generic:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert
+  - generic:
+    - complementary:
+      - generic:
+        - link:
+          - /url: /
+          - generic: Eros
+      - navigation:
+        - link:
+          - /url: /
+          - img
+          - text: Dashboard
+        - link:
+          - /url: /search
+          - img
+          - text: Search
+        - link:
+          - /url: /discovery
+          - img
+          - text: Discovery
+        - link:
+          - /url: /subscriptions
+          - img
+          - text: Subscriptions
+        - link:
+          - /url: /downloads
+          - img
+          - text: Downloads
+        - link:
+          - /url: /jobs
+          - img
+          - text: Jobs
+        - link:
+          - /url: /logs
+          - img
+          - text: Logs
+        - link:
+          - /url: /settings
+          - img
+          - text: Settings
+      - generic:
+        - button:
+          - img
+          - text: Logout
+    - main:
+      - generic:
+        - generic:
+          - generic:
+            - heading [level=1]: Quality Profiles
+            - paragraph: Configure download quality preferences
+          - button [expanded]:
+            - img
+            - text: Add Profile
+        - generic:
+          - generic:
+            - img
+            - paragraph: No quality profiles configured
+            - paragraph: Create a profile to define download quality preferences
+  - dialog "Create Quality Profile" [ref=e71]:
+    - generic [ref=e72]:
+      - heading "Create Quality Profile" [level=2] [ref=e73]
+      - paragraph [ref=e74]: Configure quality preferences for downloads
+    - generic [ref=e75]:
+      - generic [ref=e77]:
+        - text: Profile Name
+        - textbox "Profile Name" [active] [ref=e78]:
+          - /placeholder: e.g., HD Preferred
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - generic [ref=e81]: Preferences (in priority order)
+          - button "Add Preference" [ref=e82] [cursor=pointer]:
+            - img [ref=e83]
+            - text: Add Preference
+        - generic [ref=e85]:
+          - generic [ref=e86]:
+            - button [disabled]:
+              - img
+            - button [disabled]:
+              - img
+          - generic [ref=e87]: "#1"
+          - combobox [ref=e88] [cursor=pointer]:
+            - generic: 1080p
+            - img [ref=e89]
+          - combobox [ref=e91]
+          - combobox [ref=e92] [cursor=pointer]:
+            - generic: webdl
+            - img [ref=e93]
+          - combobox [ref=e95]
+          - generic [ref=e96]:
+            - generic [ref=e97]: "Min seeds:"
+            - spinbutton [ref=e98]: "1"
+          - generic [ref=e99]:
+            - generic [ref=e100]: "Max GB:"
+            - spinbutton [ref=e101]: "20"
+          - button [ref=e102] [cursor=pointer]:
+            - img [ref=e103]
+      - generic [ref=e106]:
+        - button "Cancel" [ref=e107] [cursor=pointer]
+        - button "Create" [ref=e108] [cursor=pointer]
+    - button "Close" [ref=e109] [cursor=pointer]:
+      - img [ref=e110]
+      - generic [ref=e113]: Close

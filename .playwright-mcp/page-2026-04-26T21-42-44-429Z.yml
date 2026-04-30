@@ -1,0 +1,130 @@
+- generic [ref=e1]:
+  - region "Notifications alt+T"
+  - alert [ref=e2]
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - link "Eros" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]: Eros
+      - navigation [ref=e8]:
+        - link "Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /
+          - img [ref=e10]
+          - text: Dashboard
+        - link "Search" [ref=e15] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e16]
+          - text: Search
+        - link "Subscriptions" [ref=e19] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e20]
+          - text: Subscriptions
+        - link "Downloads" [ref=e22] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e23]
+          - text: Downloads
+        - link "Jobs" [ref=e26] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e27]
+          - text: Jobs
+        - link "Logs" [ref=e30] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e31]
+          - text: Logs
+        - link "Settings" [ref=e34] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e35]
+          - text: Settings
+      - button "Logout" [ref=e39] [cursor=pointer]:
+        - img [ref=e40]
+        - text: Logout
+    - main [ref=e43]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - heading "Settings" [level=1] [ref=e46]
+          - paragraph [ref=e47]: Configure your Eros application
+        - generic [ref=e48]:
+          - tablist [ref=e49]:
+            - tab "General" [ref=e50] [cursor=pointer]:
+              - img [ref=e51]
+              - text: General
+            - tab "Services" [ref=e54] [cursor=pointer]:
+              - img [ref=e55]
+              - text: Services
+            - tab "Quality" [ref=e58] [cursor=pointer]:
+              - img [ref=e59]
+              - text: Quality
+            - tab "Download Paths" [ref=e61] [cursor=pointer]:
+              - img [ref=e62]
+              - text: Download Paths
+            - tab "Torrent" [ref=e64] [cursor=pointer]:
+              - img [ref=e65]
+              - text: Torrent
+            - tab "Matching" [active] [selected] [ref=e68] [cursor=pointer]:
+              - img [ref=e69]
+              - text: Matching
+            - tab "Jobs" [ref=e71] [cursor=pointer]:
+              - img [ref=e72]
+              - text: Jobs
+            - tab "File Mgmt" [ref=e75] [cursor=pointer]:
+              - img [ref=e76]
+              - text: File Mgmt
+          - tabpanel "Matching" [ref=e108]:
+            - generic [ref=e109]:
+              - generic [ref=e112] [cursor=pointer]:
+                - generic [ref=e113]:
+                  - img [ref=e114]
+                  - generic [ref=e117]:
+                    - heading "Eşleştirme Rehberi" [level=3] [ref=e118]
+                    - paragraph [ref=e119]: Hangi yöntemi ne zaman seçmelisiniz?
+                - img [ref=e120]
+              - generic [ref=e122]:
+                - generic [ref=e123]:
+                  - heading "Eşleştirme Yöntemi" [level=3] [ref=e124]
+                  - paragraph [ref=e125]: Torrent eşleştirme ve seçim yöntemini belirleyin
+                - generic [ref=e127]:
+                  - button "Metin Tabanlı Jaccard benzerliği ile gruplama. AI gerekmez." [ref=e128] [cursor=pointer]:
+                    - img [ref=e129]
+                    - generic [ref=e131]:
+                      - paragraph [ref=e132]: Metin Tabanlı
+                      - paragraph [ref=e133]: Jaccard benzerliği ile gruplama. AI gerekmez.
+                  - button "Semantic Embedding ile akıllı gruplama. Daha doğru sonuçlar." [ref=e134] [cursor=pointer]:
+                    - img [ref=e135]
+                    - generic [ref=e145]:
+                      - paragraph [ref=e146]: Semantic
+                      - paragraph [ref=e147]: Embedding ile akıllı gruplama. Daha doğru sonuçlar.
+                  - button "LLM Seçimi AI ile en iyi torrenti seçer. Gruplama yapılmaz." [ref=e148] [cursor=pointer]:
+                    - img [ref=e149]
+                    - generic [ref=e151]:
+                      - paragraph [ref=e152]: LLM Seçimi
+                      - paragraph [ref=e153]: AI ile en iyi torrenti seçer. Gruplama yapılmaz.
+              - generic [ref=e154]:
+                - generic [ref=e155]:
+                  - img [ref=e156]
+                  - generic [ref=e159]:
+                    - heading "Gruplama Ayarları" [level=3] [ref=e160]
+                    - paragraph [ref=e161]: Embedding benzerliği ve model parametreleri
+                - generic [ref=e162]:
+                  - generic [ref=e163]:
+                    - generic [ref=e164]:
+                      - generic [ref=e165]: Embedding Benzerlik Eşiği
+                      - generic [ref=e166]: "0.55"
+                    - slider [ref=e167]: "0.55"
+                    - paragraph [ref=e168]: İki başlık arasındaki vektör benzerliği eşiği. Düşük = gevşek, Yüksek = sıkı
+                  - generic [ref=e169]:
+                    - text: Embedding Modeli
+                    - combobox [ref=e170] [cursor=pointer]:
+                      - generic: MiniLM-L6 (22MB) — Hızlı, genel amaçlı
+                      - img [ref=e171]
+                    - combobox [ref=e173]
+                    - paragraph [ref=e174]: "@huggingface/transformers ile çalışan ONNX modeli. İlk çalıştırmada indirilir."
+                  - generic [ref=e175]:
+                    - generic [ref=e176]:
+                      - text: Min Grup Boyutu
+                      - spinbutton [ref=e177]: "2"
+                      - paragraph [ref=e178]: Bir sahne oluşturmak için gereken minimum torrent sayısı
+                    - generic [ref=e179]:
+                      - text: Arama Limiti
+                      - spinbutton [ref=e180]: "0"
+                      - paragraph [ref=e181]: Arama başına maksimum sonuç sayısı (0 = sınırsız)
+              - button "Kaydet" [ref=e182] [cursor=pointer]

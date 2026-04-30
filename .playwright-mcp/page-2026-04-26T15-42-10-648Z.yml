@@ -1,0 +1,142 @@
+- generic [ref=e1]:
+  - region "Notifications alt+T"
+  - alert [ref=e2]
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - link "Eros" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]: Eros
+      - navigation [ref=e8]:
+        - link "Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /
+          - img [ref=e10]
+          - text: Dashboard
+        - link "Search" [ref=e15] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e16]
+          - text: Search
+        - link "Subscriptions" [ref=e19] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e20]
+          - text: Subscriptions
+        - link "Downloads" [ref=e22] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e23]
+          - text: Downloads
+        - link "Jobs" [ref=e26] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e27]
+          - text: Jobs
+        - link "Logs" [ref=e30] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e31]
+          - text: Logs
+        - link "Settings" [ref=e34] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e35]
+          - text: Settings
+      - button "Logout" [ref=e39] [cursor=pointer]:
+        - img [ref=e40]
+        - text: Logout
+    - main [ref=e43]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - heading "Settings" [level=1] [ref=e46]
+          - paragraph [ref=e47]: Configure your Eros application
+        - generic [ref=e48]:
+          - tablist [ref=e49]:
+            - tab "General" [ref=e50] [cursor=pointer]:
+              - img [ref=e51]
+              - text: General
+            - tab "Services" [ref=e54] [cursor=pointer]:
+              - img [ref=e55]
+              - text: Services
+            - tab "Quality" [ref=e58] [cursor=pointer]:
+              - img [ref=e59]
+              - text: Quality
+            - tab "Download Paths" [ref=e61] [cursor=pointer]:
+              - img [ref=e62]
+              - text: Download Paths
+            - tab "Torrent" [ref=e64] [cursor=pointer]:
+              - img [ref=e65]
+              - text: Torrent
+            - tab "Matching" [ref=e68] [cursor=pointer]:
+              - img [ref=e69]
+              - text: Matching
+            - tab "Jobs" [active] [selected] [ref=e71] [cursor=pointer]:
+              - img [ref=e72]
+              - text: Jobs
+            - tab "File Mgmt" [ref=e75] [cursor=pointer]:
+              - img [ref=e76]
+              - text: File Mgmt
+          - tabpanel "Jobs" [ref=e104]:
+            - generic [ref=e106]:
+              - generic [ref=e107]:
+                - heading "Job Schedules" [level=3] [ref=e108]
+                - paragraph [ref=e109]: Manage automated background jobs
+              - table [ref=e112]:
+                - rowgroup [ref=e113]:
+                  - row "Enabled Name Schedule Status Last Run Next Run" [ref=e114]:
+                    - columnheader "Enabled" [ref=e115]
+                    - columnheader "Name" [ref=e116]
+                    - columnheader "Schedule" [ref=e117]
+                    - columnheader "Status" [ref=e118]
+                    - columnheader "Last Run" [ref=e119]
+                    - columnheader "Next Run" [ref=e120]
+                - rowgroup [ref=e121]:
+                  - row "Subscription Search Every minute */1 * * * * Scheduled Never —" [ref=e122]:
+                    - cell [ref=e123]:
+                      - switch [checked] [ref=e124] [cursor=pointer]
+                    - cell "Subscription Search" [ref=e125]
+                    - cell "Every minute */1 * * * *" [ref=e126]:
+                      - generic [ref=e127]:
+                        - generic [ref=e128]:
+                          - generic [ref=e129]: Every minute
+                          - code [ref=e130]: "*/1 * * * *"
+                        - button "Edit schedule" [ref=e131] [cursor=pointer]:
+                          - img [ref=e132]
+                    - cell "Scheduled" [ref=e135]
+                    - cell "Never" [ref=e136]
+                    - cell "—" [ref=e137]
+                  - row "Torrent Monitor Every minute */1 * * * * Scheduled 1m ago —" [ref=e138]:
+                    - cell [ref=e139]:
+                      - switch [checked] [ref=e140] [cursor=pointer]
+                    - cell "Torrent Monitor" [ref=e141]
+                    - cell "Every minute */1 * * * *" [ref=e142]:
+                      - generic [ref=e143]:
+                        - generic [ref=e144]:
+                          - generic [ref=e145]: Every minute
+                          - code [ref=e146]: "*/1 * * * *"
+                        - button "Edit schedule" [ref=e147] [cursor=pointer]:
+                          - img [ref=e148]
+                    - cell "Scheduled" [ref=e151]
+                    - cell "1m ago" [ref=e152]
+                    - cell "—" [ref=e153]
+                  - row "Metadata Refresh Every minute */1 * * * * Scheduled Never —" [ref=e154]:
+                    - cell [ref=e155]:
+                      - switch [checked] [ref=e156] [cursor=pointer]
+                    - cell "Metadata Refresh" [ref=e157]
+                    - cell "Every minute */1 * * * *" [ref=e158]:
+                      - generic [ref=e159]:
+                        - generic [ref=e160]:
+                          - generic [ref=e161]: Every minute
+                          - code [ref=e162]: "*/1 * * * *"
+                        - button "Edit schedule" [ref=e163] [cursor=pointer]:
+                          - img [ref=e164]
+                    - cell "Scheduled" [ref=e167]
+                    - cell "Never" [ref=e168]
+                    - cell "—" [ref=e169]
+                  - row "Cleanup Every minute */1 * * * * Scheduled Never —" [ref=e170]:
+                    - cell [ref=e171]:
+                      - switch [checked] [ref=e172] [cursor=pointer]
+                    - cell "Cleanup" [ref=e173]
+                    - cell "Every minute */1 * * * *" [ref=e174]:
+                      - generic [ref=e175]:
+                        - generic [ref=e176]:
+                          - generic [ref=e177]: Every minute
+                          - code [ref=e178]: "*/1 * * * *"
+                        - button "Edit schedule" [ref=e179] [cursor=pointer]:
+                          - img [ref=e180]
+                    - cell "Scheduled" [ref=e183]
+                    - cell "Never" [ref=e184]
+                    - cell "—" [ref=e185]

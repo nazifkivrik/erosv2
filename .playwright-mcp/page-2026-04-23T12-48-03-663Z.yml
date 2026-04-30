@@ -1,0 +1,83 @@
+- generic [active] [ref=e10]:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary [ref=e13]:
+      - link "Eros" [ref=e15] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e16]: Eros
+      - navigation [ref=e17]:
+        - link "Dashboard" [ref=e18] [cursor=pointer]:
+          - /url: /
+          - img [ref=e19]
+          - text: Dashboard
+        - link "Search" [ref=e24] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e25]
+          - text: Search
+        - link "Discovery" [ref=e28] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e29]
+          - text: Discovery
+        - link "Subscriptions" [ref=e32] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e33]
+          - text: Subscriptions
+        - link "Downloads" [ref=e35] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e36]
+          - text: Downloads
+        - link "Jobs" [ref=e39] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e40]
+          - text: Jobs
+        - link "Logs" [ref=e43] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e44]
+          - text: Logs
+        - link "Settings" [ref=e47] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e48]
+          - text: Settings
+      - button "Logout" [ref=e52] [cursor=pointer]:
+        - img [ref=e53]
+        - text: Logout
+    - main [ref=e56]:
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - link [ref=e59] [cursor=pointer]:
+            - /url: /subscriptions
+            - img [ref=e60]
+          - generic [ref=e63]:
+            - heading "Jade Harper" [level=1] [ref=e64]
+            - generic [ref=e65]:
+              - img [ref=e66]
+              - text: performer
+            - generic [ref=e69]: active
+          - img "Jade Harper" [ref=e71]
+          - button "Pause" [ref=e73] [cursor=pointer]:
+            - img [ref=e74]
+            - text: Pause
+        - generic [ref=e77]:
+          - heading "Performer Information" [level=3] [ref=e79]
+          - paragraph [ref=e81]: No additional information
+        - generic [ref=e82]:
+          - generic [ref=e83]: Quality Profile
+          - combobox "Quality Profile" [ref=e84] [cursor=pointer]:
+            - generic: Select quality profile
+            - img [ref=e85]
+        - separator [ref=e87]
+        - generic [ref=e88]:
+          - heading "Scenes & Blacklisted" [level=2] [ref=e89]
+          - generic [ref=e91]:
+            - img [ref=e92]
+            - paragraph [ref=e94]: No scenes found
+        - separator [ref=e95]
+        - generic [ref=e96]:
+          - button "Download History 0" [ref=e97] [cursor=pointer]:
+            - heading "Download History" [level=2] [ref=e98]
+            - img [ref=e100]
+            - generic [ref=e102]: "0"
+          - paragraph [ref=e105]: No downloads yet

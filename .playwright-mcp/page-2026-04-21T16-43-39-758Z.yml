@@ -1,0 +1,70 @@
+- generic [active] [ref=e1]:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e7] [cursor=pointer]:
+    - img [ref=e8]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary [ref=e13]:
+      - link "Eros" [ref=e15] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e16]: Eros
+      - navigation [ref=e17]:
+        - link "Dashboard" [ref=e18] [cursor=pointer]:
+          - /url: /
+          - img [ref=e19]
+          - text: Dashboard
+        - link "Search" [ref=e24] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e25]
+          - text: Search
+        - link "Discovery" [ref=e28] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e29]
+          - text: Discovery
+        - link "Subscriptions" [ref=e32] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e33]
+          - text: Subscriptions
+        - link "Downloads" [ref=e35] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e36]
+          - text: Downloads
+        - link "Jobs" [ref=e39] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e40]
+          - text: Jobs
+        - link "Logs" [ref=e43] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e44]
+          - text: Logs
+        - link "Settings" [ref=e47] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e48]
+          - text: Settings
+      - button "Logout" [ref=e52] [cursor=pointer]:
+        - img [ref=e53]
+        - text: Logout
+    - main [ref=e56]:
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - heading "Logs" [level=1] [ref=e60]
+            - paragraph [ref=e61]: Job execution history
+          - generic [ref=e62]:
+            - button [ref=e63] [cursor=pointer]:
+              - img [ref=e64]
+            - button "Export" [ref=e69] [cursor=pointer]:
+              - img [ref=e70]
+              - text: Export
+        - generic [ref=e73]:
+          - generic [ref=e74]:
+            - img [ref=e75]
+            - textbox "Search logs..." [ref=e78]
+          - generic [ref=e79]:
+            - button "All (50)" [ref=e80] [cursor=pointer]
+            - button "Torrent Monitor 50" [ref=e81] [cursor=pointer]:
+              - text: Torrent Monitor
+              - generic [ref=e82]: "50"
+        - generic [ref=e83]:
+          - img [ref=e84]
+          - paragraph [ref=e87]: No logs found

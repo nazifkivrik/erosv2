@@ -1,0 +1,136 @@
+- generic [ref=e1]:
+  - region "Notifications alt+T":
+    - list:
+      - listitem [ref=e426]:
+        - img [ref=e428]
+        - generic [ref=e431]: Connection created
+  - button "Open Next.js Dev Tools" [ref=e20] [cursor=pointer]:
+    - img [ref=e21]
+  - alert [ref=e24]
+  - generic [ref=e25]:
+    - complementary [ref=e26]:
+      - link "Eros" [ref=e28] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e29]: Eros
+      - navigation [ref=e30]:
+        - link "Dashboard" [active] [ref=e31] [cursor=pointer]:
+          - /url: /
+          - img [ref=e32]
+          - text: Dashboard
+        - link "Search" [ref=e37] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e38]
+          - text: Search
+        - link "Discovery" [ref=e41] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e42]
+          - text: Discovery
+        - link "Subscriptions" [ref=e45] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e46]
+          - text: Subscriptions
+        - link "Downloads" [ref=e48] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e49]
+          - text: Downloads
+        - link "Jobs" [ref=e52] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e53]
+          - text: Jobs
+        - link "Logs" [ref=e56] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e57]
+          - text: Logs
+        - link "Settings" [ref=e60] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e61]
+          - text: Settings
+      - button "Logout" [ref=e65] [cursor=pointer]:
+        - img [ref=e66]
+        - text: Logout
+    - main [ref=e69]:
+      - generic [ref=e450]:
+        - generic [ref=e451]:
+          - heading "Dashboard" [level=1] [ref=e452]
+          - paragraph [ref=e453]: Overview of your Eros system
+        - generic [ref=e454]:
+          - generic [ref=e455]:
+            - generic [ref=e456]:
+              - heading "Total Scenes" [level=3] [ref=e457]
+              - img [ref=e458]
+            - generic [ref=e461]: "0"
+          - generic [ref=e462]:
+            - generic [ref=e463]:
+              - heading "Active Subscriptions" [level=3] [ref=e464]
+              - img [ref=e465]
+            - generic [ref=e468]: "0"
+          - generic [ref=e469]:
+            - generic [ref=e470]:
+              - heading "Active Downloads" [level=3] [ref=e471]
+              - img [ref=e472]
+            - generic [ref=e476]: "0"
+          - generic [ref=e477]:
+            - generic [ref=e478]:
+              - heading "System Status" [level=3] [ref=e479]
+              - img [ref=e480]
+            - generic [ref=e483]: healthy
+        - generic [ref=e484]:
+          - generic [ref=e485]:
+            - heading "Active Downloads" [level=3] [ref=e487]
+            - paragraph [ref=e489]: No active downloads
+          - generic [ref=e490]:
+            - generic [ref=e491]:
+              - heading "Recent Activity" [level=3] [ref=e492]
+              - link "View all" [ref=e493] [cursor=pointer]:
+                - /url: /logs
+            - generic [ref=e494]:
+              - generic [ref=e495]:
+                - img [ref=e496]
+                - generic [ref=e498]:
+                  - paragraph [ref=e499]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e500]: 3m ago
+              - generic [ref=e501]:
+                - img [ref=e502]
+                - generic [ref=e504]:
+                  - paragraph [ref=e505]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e506]: 8m ago
+              - generic [ref=e507]:
+                - img [ref=e508]
+                - generic [ref=e510]:
+                  - paragraph [ref=e511]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e512]: 13m ago
+              - generic [ref=e513]:
+                - img [ref=e514]
+                - generic [ref=e516]:
+                  - paragraph [ref=e517]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e518]: 18m ago
+              - generic [ref=e519]:
+                - img [ref=e520]
+                - generic [ref=e522]:
+                  - paragraph [ref=e523]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e524]: 23m ago
+              - generic [ref=e525]:
+                - img [ref=e526]
+                - generic [ref=e528]:
+                  - paragraph [ref=e529]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e530]: 28m ago
+              - generic [ref=e531]:
+                - img [ref=e532]
+                - generic [ref=e534]:
+                  - paragraph [ref=e535]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e536]: 33m ago
+              - generic [ref=e537]:
+                - img [ref=e538]
+                - generic [ref=e540]:
+                  - paragraph [ref=e541]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e542]: 38m ago
+              - generic [ref=e543]:
+                - img [ref=e544]
+                - generic [ref=e546]:
+                  - paragraph [ref=e547]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e548]: 43m ago
+              - generic [ref=e549]:
+                - img [ref=e550]
+                - generic [ref=e552]:
+                  - paragraph [ref=e553]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e554]: 1h ago

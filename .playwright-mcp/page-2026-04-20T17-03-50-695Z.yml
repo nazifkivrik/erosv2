@@ -1,0 +1,102 @@
+- generic [ref=e1]:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e20] [cursor=pointer]:
+    - img [ref=e21]
+  - alert [ref=e24]
+  - generic [ref=e25]:
+    - complementary [ref=e26]:
+      - link "Eros" [ref=e28] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e29]: Eros
+      - navigation [ref=e30]:
+        - link "Dashboard" [ref=e31] [cursor=pointer]:
+          - /url: /
+          - img [ref=e32]
+          - text: Dashboard
+        - link "Search" [ref=e37] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e38]
+          - text: Search
+        - link "Discovery" [ref=e41] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e42]
+          - text: Discovery
+        - link "Subscriptions" [ref=e45] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e46]
+          - text: Subscriptions
+        - link "Downloads" [ref=e48] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e49]
+          - text: Downloads
+        - link "Jobs" [ref=e52] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e53]
+          - text: Jobs
+        - link "Logs" [ref=e56] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e57]
+          - text: Logs
+        - link "Settings" [active] [ref=e60] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e61]
+          - text: Settings
+      - button "Logout" [ref=e65] [cursor=pointer]:
+        - img [ref=e66]
+        - text: Logout
+    - main [ref=e69]:
+      - generic [ref=e175]:
+        - generic [ref=e176]:
+          - heading "Settings" [level=1] [ref=e177]
+          - paragraph [ref=e178]: Configure your Eros application
+        - generic [ref=e179]:
+          - tablist [ref=e180]:
+            - tab "General" [selected] [ref=e181] [cursor=pointer]:
+              - img [ref=e182]
+              - text: General
+            - tab "Services" [ref=e185] [cursor=pointer]:
+              - img [ref=e186]
+              - text: Services
+            - tab "Download Paths" [ref=e189] [cursor=pointer]:
+              - img [ref=e190]
+              - text: Download Paths
+            - tab "Torrent" [ref=e192] [cursor=pointer]:
+              - img [ref=e193]
+              - text: Torrent
+            - tab "AI Config" [ref=e196] [cursor=pointer]:
+              - img [ref=e197]
+              - text: AI Config
+            - tab "Jobs" [ref=e207] [cursor=pointer]:
+              - img [ref=e208]
+              - text: Jobs
+            - tab "File Mgmt" [ref=e211] [cursor=pointer]:
+              - img [ref=e212]
+              - text: File Mgmt
+          - tabpanel "General" [ref=e218]:
+            - generic [ref=e219]:
+              - generic [ref=e220]:
+                - heading "General Settings" [level=3] [ref=e221]
+                - paragraph [ref=e222]: Application-wide configuration
+              - generic [ref=e224]:
+                - generic [ref=e225]:
+                  - text: Application Name
+                  - textbox "Application Name" [ref=e226]: Eros
+                - generic [ref=e227]:
+                  - text: Data Path
+                  - textbox "Data Path" [ref=e228]:
+                    - /placeholder: /data
+                    - text: /data
+                  - paragraph [ref=e229]: Where Eros stores its database, configs, and organized media
+                - generic [ref=e230]:
+                  - text: Temp Path
+                  - textbox "Temp Path" [ref=e231]:
+                    - /placeholder: /tmp
+                    - text: /tmp
+                  - paragraph [ref=e232]: Temporary directory for downloads and processing
+                - generic [ref=e233]:
+                  - text: Log Level
+                  - combobox [ref=e234] [cursor=pointer]:
+                    - generic: Info
+                    - img [ref=e235]
+                  - combobox [ref=e237]
+                - button "Save Changes" [ref=e238] [cursor=pointer]

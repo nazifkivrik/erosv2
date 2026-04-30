@@ -1,0 +1,705 @@
+- generic [active] [ref=e10]:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary [ref=e13]:
+      - link "Eros" [ref=e15] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e16]: Eros
+      - navigation [ref=e17]:
+        - link "Dashboard" [ref=e18] [cursor=pointer]:
+          - /url: /
+          - img [ref=e19]
+          - text: Dashboard
+        - link "Search" [ref=e24] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e25]
+          - text: Search
+        - link "Discovery" [ref=e28] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e29]
+          - text: Discovery
+        - link "Subscriptions" [ref=e32] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e33]
+          - text: Subscriptions
+        - link "Performers" [ref=e35] [cursor=pointer]:
+          - /url: /performers
+          - img [ref=e36]
+          - text: Performers
+        - link "Studios" [ref=e41] [cursor=pointer]:
+          - /url: /studios
+          - img [ref=e42]
+          - text: Studios
+        - link "Downloads" [ref=e46] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e47]
+          - text: Downloads
+        - link "Jobs" [ref=e50] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e51]
+          - text: Jobs
+        - link "Logs" [ref=e54] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e55]
+          - text: Logs
+        - link "Settings" [ref=e58] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e59]
+          - text: Settings
+      - button "Logout" [ref=e63] [cursor=pointer]:
+        - img [ref=e64]
+        - text: Logout
+    - main [ref=e67]:
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - generic [ref=e70]:
+            - heading "Logs" [level=1] [ref=e71]
+            - paragraph [ref=e72]: Job execution history
+          - generic [ref=e73]:
+            - button [ref=e74] [cursor=pointer]:
+              - img [ref=e75]
+            - button "Export" [ref=e80] [cursor=pointer]:
+              - img [ref=e81]
+              - text: Export
+        - generic [ref=e84]:
+          - generic [ref=e85]:
+            - generic [ref=e86]:
+              - img [ref=e87]
+              - textbox "Search logs..." [ref=e90]
+            - combobox [ref=e91] [cursor=pointer]:
+              - generic: All Sources (41)
+              - img [ref=e92]
+            - combobox [ref=e94] [cursor=pointer]:
+              - generic: All Levels
+              - img [ref=e95]
+          - generic [ref=e97]:
+            - textbox [ref=e98]:
+              - /placeholder: From
+            - generic [ref=e99]: —
+            - textbox [ref=e100]:
+              - /placeholder: To
+        - table [ref=e103]:
+          - rowgroup [ref=e104]:
+            - row "Status Level Source Message Duration Time" [ref=e105]:
+              - columnheader "Status" [ref=e106]
+              - columnheader "Level" [ref=e107]
+              - columnheader "Source" [ref=e108]
+              - columnheader "Message" [ref=e109]
+              - columnheader "Duration" [ref=e110]
+              - columnheader "Time" [ref=e111]
+          - rowgroup [ref=e112]:
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s just now" [ref=e113] [cursor=pointer]:
+              - cell [ref=e114]:
+                - generic "Completed" [ref=e115]:
+                  - img [ref=e117]
+              - cell "info" [ref=e119]:
+                - generic [ref=e120]: info
+              - cell "Torrent Monitor" [ref=e121]:
+                - generic [ref=e122]:
+                  - img [ref=e123]
+                  - generic [ref=e125]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e126]:
+                - paragraph [ref=e127]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e128]
+              - cell "just now" [ref=e129]
+            - row "debug Subscription Search Subscription Search (unknown) — 0 groups found, 0 added 43s 1m ago" [ref=e130] [cursor=pointer]:
+              - cell [ref=e131]:
+                - generic "Completed" [ref=e132]:
+                  - img [ref=e134]
+              - cell "debug" [ref=e136]:
+                - generic [ref=e137]: debug
+              - cell "Subscription Search" [ref=e138]:
+                - generic [ref=e139]:
+                  - img [ref=e140]
+                  - generic [ref=e143]: Subscription Search
+              - cell "Subscription Search (unknown) — 0 groups found, 0 added" [ref=e144]:
+                - paragraph [ref=e145]: Subscription Search (unknown) — 0 groups found, 0 added
+              - cell "43s" [ref=e146]
+              - cell "1m ago" [ref=e147]
+            - 'row "Duration: 43s Items: 0 / 0 4/24/2026, 11:43:13 PM → 4/24/2026, 11:43:56 PM Prowlarr Results: 0 After Relevance Filter: 0 Groups Formed: 0 Groups Added: 0 Query: \"Jade Harper\" Relevance names: [] Per-Subscription Breakdown #1 0 found → 0 added Total found: 0 Total added: 0" [ref=e836]':
+              - 'cell "Duration: 43s Items: 0 / 0 4/24/2026, 11:43:13 PM → 4/24/2026, 11:43:56 PM Prowlarr Results: 0 After Relevance Filter: 0 Groups Formed: 0 Groups Added: 0 Query: \"Jade Harper\" Relevance names: [] Per-Subscription Breakdown #1 0 found → 0 added Total found: 0 Total added: 0" [ref=e837]':
+                - generic [ref=e838]:
+                  - generic [ref=e839]:
+                    - generic [ref=e840]: "Duration: 43s"
+                    - generic [ref=e841]:
+                      - text: "Items:"
+                      - generic [ref=e842]: 0 / 0
+                    - generic [ref=e843]: 4/24/2026, 11:43:13 PM → 4/24/2026, 11:43:56 PM
+                  - generic [ref=e844]:
+                    - generic [ref=e845]:
+                      - generic [ref=e846]: "Prowlarr Results: 0"
+                      - generic [ref=e847]: "After Relevance Filter: 0"
+                      - generic [ref=e848]: "Groups Formed: 0"
+                      - generic [ref=e849]: "Groups Added: 0"
+                    - generic [ref=e850]:
+                      - generic [ref=e851]:
+                        - text: "Query:"
+                        - generic [ref=e852]: "\"Jade Harper\""
+                      - generic [ref=e853]:
+                        - text: "Relevance names:"
+                        - generic [ref=e854]: "[]"
+                    - generic [ref=e855]:
+                      - paragraph [ref=e856]: Per-Subscription Breakdown
+                      - generic [ref=e858]:
+                        - generic [ref=e859]: "#1"
+                        - generic [ref=e860]:
+                          - generic [ref=e861]: 0 found
+                          - text: →
+                          - generic [ref=e862]: 0 added
+                      - generic [ref=e863]:
+                        - generic [ref=e864]: "Total found: 0"
+                        - generic [ref=e865]: "Total added: 0"
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 1m ago" [ref=e148] [cursor=pointer]:
+              - cell [ref=e149]:
+                - generic "Completed" [ref=e150]:
+                  - img [ref=e152]
+              - cell "info" [ref=e154]:
+                - generic [ref=e155]: info
+              - cell "Torrent Monitor" [ref=e156]:
+                - generic [ref=e157]:
+                  - img [ref=e158]
+                  - generic [ref=e160]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e161]:
+                - paragraph [ref=e162]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e163]
+              - cell "1m ago" [ref=e164]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 2m ago" [ref=e165] [cursor=pointer]:
+              - cell [ref=e166]:
+                - generic "Completed" [ref=e167]:
+                  - img [ref=e169]
+              - cell "info" [ref=e171]:
+                - generic [ref=e172]: info
+              - cell "Torrent Monitor" [ref=e173]:
+                - generic [ref=e174]:
+                  - img [ref=e175]
+                  - generic [ref=e177]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e178]:
+                - paragraph [ref=e179]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e180]
+              - cell "2m ago" [ref=e181]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 3m ago" [ref=e182] [cursor=pointer]:
+              - cell [ref=e183]:
+                - generic "Completed" [ref=e184]:
+                  - img [ref=e186]
+              - cell "info" [ref=e188]:
+                - generic [ref=e189]: info
+              - cell "Torrent Monitor" [ref=e190]:
+                - generic [ref=e191]:
+                  - img [ref=e192]
+                  - generic [ref=e194]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e195]:
+                - paragraph [ref=e196]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e197]
+              - cell "3m ago" [ref=e198]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 6m ago" [ref=e199] [cursor=pointer]:
+              - cell [ref=e200]:
+                - generic "Completed" [ref=e201]:
+                  - img [ref=e203]
+              - cell "info" [ref=e205]:
+                - generic [ref=e206]: info
+              - cell "Torrent Monitor" [ref=e207]:
+                - generic [ref=e208]:
+                  - img [ref=e209]
+                  - generic [ref=e211]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e212]:
+                - paragraph [ref=e213]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e214]
+              - cell "6m ago" [ref=e215]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 7m ago" [ref=e216] [cursor=pointer]:
+              - cell [ref=e217]:
+                - generic "Completed" [ref=e218]:
+                  - img [ref=e220]
+              - cell "info" [ref=e222]:
+                - generic [ref=e223]: info
+              - cell "Torrent Monitor" [ref=e224]:
+                - generic [ref=e225]:
+                  - img [ref=e226]
+                  - generic [ref=e228]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e229]:
+                - paragraph [ref=e230]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e231]
+              - cell "7m ago" [ref=e232]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 8m ago" [ref=e233] [cursor=pointer]:
+              - cell [ref=e234]:
+                - generic "Completed" [ref=e235]:
+                  - img [ref=e237]
+              - cell "info" [ref=e239]:
+                - generic [ref=e240]: info
+              - cell "Torrent Monitor" [ref=e241]:
+                - generic [ref=e242]:
+                  - img [ref=e243]
+                  - generic [ref=e245]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e246]:
+                - paragraph [ref=e247]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e248]
+              - cell "8m ago" [ref=e249]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 9m ago" [ref=e250] [cursor=pointer]:
+              - cell [ref=e251]:
+                - generic "Completed" [ref=e252]:
+                  - img [ref=e254]
+              - cell "info" [ref=e256]:
+                - generic [ref=e257]: info
+              - cell "Torrent Monitor" [ref=e258]:
+                - generic [ref=e259]:
+                  - img [ref=e260]
+                  - generic [ref=e262]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e263]:
+                - paragraph [ref=e264]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e265]
+              - cell "9m ago" [ref=e266]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 10m ago" [ref=e267] [cursor=pointer]:
+              - cell [ref=e268]:
+                - generic "Completed" [ref=e269]:
+                  - img [ref=e271]
+              - cell "info" [ref=e273]:
+                - generic [ref=e274]: info
+              - cell "Torrent Monitor" [ref=e275]:
+                - generic [ref=e276]:
+                  - img [ref=e277]
+                  - generic [ref=e279]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e280]:
+                - paragraph [ref=e281]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e282]
+              - cell "10m ago" [ref=e283]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 11m ago" [ref=e284] [cursor=pointer]:
+              - cell [ref=e285]:
+                - generic "Completed" [ref=e286]:
+                  - img [ref=e288]
+              - cell "info" [ref=e290]:
+                - generic [ref=e291]: info
+              - cell "Torrent Monitor" [ref=e292]:
+                - generic [ref=e293]:
+                  - img [ref=e294]
+                  - generic [ref=e296]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e297]:
+                - paragraph [ref=e298]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e299]
+              - cell "11m ago" [ref=e300]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 12m ago" [ref=e301] [cursor=pointer]:
+              - cell [ref=e302]:
+                - generic "Completed" [ref=e303]:
+                  - img [ref=e305]
+              - cell "info" [ref=e307]:
+                - generic [ref=e308]: info
+              - cell "Torrent Monitor" [ref=e309]:
+                - generic [ref=e310]:
+                  - img [ref=e311]
+                  - generic [ref=e313]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e314]:
+                - paragraph [ref=e315]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e316]
+              - cell "12m ago" [ref=e317]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 13m ago" [ref=e318] [cursor=pointer]:
+              - cell [ref=e319]:
+                - generic "Completed" [ref=e320]:
+                  - img [ref=e322]
+              - cell "info" [ref=e324]:
+                - generic [ref=e325]: info
+              - cell "Torrent Monitor" [ref=e326]:
+                - generic [ref=e327]:
+                  - img [ref=e328]
+                  - generic [ref=e330]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e331]:
+                - paragraph [ref=e332]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e333]
+              - cell "13m ago" [ref=e334]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 14m ago" [ref=e335] [cursor=pointer]:
+              - cell [ref=e336]:
+                - generic "Completed" [ref=e337]:
+                  - img [ref=e339]
+              - cell "info" [ref=e341]:
+                - generic [ref=e342]: info
+              - cell "Torrent Monitor" [ref=e343]:
+                - generic [ref=e344]:
+                  - img [ref=e345]
+                  - generic [ref=e347]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e348]:
+                - paragraph [ref=e349]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e350]
+              - cell "14m ago" [ref=e351]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 15m ago" [ref=e352] [cursor=pointer]:
+              - cell [ref=e353]:
+                - generic "Completed" [ref=e354]:
+                  - img [ref=e356]
+              - cell "info" [ref=e358]:
+                - generic [ref=e359]: info
+              - cell "Torrent Monitor" [ref=e360]:
+                - generic [ref=e361]:
+                  - img [ref=e362]
+                  - generic [ref=e364]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e365]:
+                - paragraph [ref=e366]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e367]
+              - cell "15m ago" [ref=e368]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 16m ago" [ref=e369] [cursor=pointer]:
+              - cell [ref=e370]:
+                - generic "Completed" [ref=e371]:
+                  - img [ref=e373]
+              - cell "info" [ref=e375]:
+                - generic [ref=e376]: info
+              - cell "Torrent Monitor" [ref=e377]:
+                - generic [ref=e378]:
+                  - img [ref=e379]
+                  - generic [ref=e381]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e382]:
+                - paragraph [ref=e383]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e384]
+              - cell "16m ago" [ref=e385]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 17m ago" [ref=e386] [cursor=pointer]:
+              - cell [ref=e387]:
+                - generic "Completed" [ref=e388]:
+                  - img [ref=e390]
+              - cell "info" [ref=e392]:
+                - generic [ref=e393]: info
+              - cell "Torrent Monitor" [ref=e394]:
+                - generic [ref=e395]:
+                  - img [ref=e396]
+                  - generic [ref=e398]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e399]:
+                - paragraph [ref=e400]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e401]
+              - cell "17m ago" [ref=e402]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 18m ago" [ref=e403] [cursor=pointer]:
+              - cell [ref=e404]:
+                - generic "Completed" [ref=e405]:
+                  - img [ref=e407]
+              - cell "info" [ref=e409]:
+                - generic [ref=e410]: info
+              - cell "Torrent Monitor" [ref=e411]:
+                - generic [ref=e412]:
+                  - img [ref=e413]
+                  - generic [ref=e415]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e416]:
+                - paragraph [ref=e417]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e418]
+              - cell "18m ago" [ref=e419]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 19m ago" [ref=e420] [cursor=pointer]:
+              - cell [ref=e421]:
+                - generic "Completed" [ref=e422]:
+                  - img [ref=e424]
+              - cell "info" [ref=e426]:
+                - generic [ref=e427]: info
+              - cell "Torrent Monitor" [ref=e428]:
+                - generic [ref=e429]:
+                  - img [ref=e430]
+                  - generic [ref=e432]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e433]:
+                - paragraph [ref=e434]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e435]
+              - cell "19m ago" [ref=e436]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 20m ago" [ref=e437] [cursor=pointer]:
+              - cell [ref=e438]:
+                - generic "Completed" [ref=e439]:
+                  - img [ref=e441]
+              - cell "info" [ref=e443]:
+                - generic [ref=e444]: info
+              - cell "Torrent Monitor" [ref=e445]:
+                - generic [ref=e446]:
+                  - img [ref=e447]
+                  - generic [ref=e449]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e450]:
+                - paragraph [ref=e451]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e452]
+              - cell "20m ago" [ref=e453]
+            - row "info Torrent Monitor Torrent Monitor check — 1 active 0s 21m ago" [ref=e454] [cursor=pointer]:
+              - cell [ref=e455]:
+                - generic "Completed" [ref=e456]:
+                  - img [ref=e458]
+              - cell "info" [ref=e460]:
+                - generic [ref=e461]: info
+              - cell "Torrent Monitor" [ref=e462]:
+                - generic [ref=e463]:
+                  - img [ref=e464]
+                  - generic [ref=e466]: Torrent Monitor
+              - cell "Torrent Monitor check — 1 active" [ref=e467]:
+                - paragraph [ref=e468]: Torrent Monitor check — 1 active
+              - cell "0s" [ref=e469]
+              - cell "21m ago" [ref=e470]
+            - row "debug Subscription Search Subscription Search (unknown) — 0 groups found, 0 added 44s 49m ago" [ref=e866] [cursor=pointer]:
+              - cell [ref=e472]:
+                - generic "Completed" [ref=e473]:
+                  - img [ref=e475]
+              - cell "debug" [ref=e477]:
+                - generic [ref=e478]: debug
+              - cell "Subscription Search" [ref=e479]:
+                - generic [ref=e480]:
+                  - img [ref=e481]
+                  - generic [ref=e484]: Subscription Search
+              - cell "Subscription Search (unknown) — 0 groups found, 0 added" [ref=e485]:
+                - paragraph [ref=e486]: Subscription Search (unknown) — 0 groups found, 0 added
+              - cell "44s" [ref=e487]
+              - cell "49m ago" [ref=e867]
+            - row "info Subscription Search Subscription Search (0/0) 2m 0s 1h ago" [ref=e489] [cursor=pointer]:
+              - cell [ref=e490]:
+                - generic "Completed with Errors" [ref=e491]:
+                  - img [ref=e493]
+              - cell "info" [ref=e495]:
+                - generic [ref=e496]: info
+              - cell "Subscription Search" [ref=e497]:
+                - generic [ref=e498]:
+                  - img [ref=e499]
+                  - generic [ref=e502]: Subscription Search
+              - cell "Subscription Search (0/0)" [ref=e503]:
+                - paragraph [ref=e504]: Subscription Search (0/0)
+              - cell "2m 0s" [ref=e505]
+              - cell "1h ago" [ref=e506]
+            - row "debug Subscription Search Subscription Search (LLM) — 1 candidate evaluated, 0 selected 1m 43s 10h ago" [ref=e507] [cursor=pointer]:
+              - cell [ref=e508]:
+                - generic "Completed" [ref=e509]:
+                  - img [ref=e511]
+              - cell "debug" [ref=e513]:
+                - generic [ref=e514]: debug
+              - cell "Subscription Search" [ref=e515]:
+                - generic [ref=e516]:
+                  - img [ref=e517]
+                  - generic [ref=e520]: Subscription Search
+              - cell "Subscription Search (LLM) — 1 candidate evaluated, 0 selected" [ref=e521]:
+                - paragraph [ref=e522]: Subscription Search (LLM) — 1 candidate evaluated, 0 selected
+              - cell "1m 43s" [ref=e523]
+              - cell "10h ago" [ref=e524]
+            - row "debug Subscription Search Subscription Search (LLM) — 1 candidate evaluated, 1 selected 23s 10h ago" [ref=e525] [cursor=pointer]:
+              - cell [ref=e526]:
+                - generic "Completed" [ref=e527]:
+                  - img [ref=e529]
+              - cell "debug" [ref=e531]:
+                - generic [ref=e532]: debug
+              - cell "Subscription Search" [ref=e533]:
+                - generic [ref=e534]:
+                  - img [ref=e535]
+                  - generic [ref=e538]: Subscription Search
+              - cell "Subscription Search (LLM) — 1 candidate evaluated, 1 selected" [ref=e539]:
+                - paragraph [ref=e540]: Subscription Search (LLM) — 1 candidate evaluated, 1 selected
+              - cell "23s" [ref=e541]
+              - cell "10h ago" [ref=e542]
+            - row "debug Subscription Search Subscription Search (LLM) — 1 candidate evaluated, 1 selected 8m 38s 11h ago" [ref=e543] [cursor=pointer]:
+              - cell [ref=e544]:
+                - generic "Completed" [ref=e545]:
+                  - img [ref=e547]
+              - cell "debug" [ref=e549]:
+                - generic [ref=e550]: debug
+              - cell "Subscription Search" [ref=e551]:
+                - generic [ref=e552]:
+                  - img [ref=e553]
+                  - generic [ref=e556]: Subscription Search
+              - cell "Subscription Search (LLM) — 1 candidate evaluated, 1 selected" [ref=e557]:
+                - paragraph [ref=e558]: Subscription Search (LLM) — 1 candidate evaluated, 1 selected
+              - cell "8m 38s" [ref=e559]
+              - cell "11h ago" [ref=e560]
+            - row "debug Subscription Search Subscription Search (LLM) — 1 candidate evaluated, 0 selected 1m 7s 11h ago" [ref=e561] [cursor=pointer]:
+              - cell [ref=e562]:
+                - generic "Completed" [ref=e563]:
+                  - img [ref=e565]
+              - cell "debug" [ref=e567]:
+                - generic [ref=e568]: debug
+              - cell "Subscription Search" [ref=e569]:
+                - generic [ref=e570]:
+                  - img [ref=e571]
+                  - generic [ref=e574]: Subscription Search
+              - cell "Subscription Search (LLM) — 1 candidate evaluated, 0 selected" [ref=e575]:
+                - paragraph [ref=e576]: Subscription Search (LLM) — 1 candidate evaluated, 0 selected
+              - cell "1m 7s" [ref=e577]
+              - cell "11h ago" [ref=e578]
+            - row "debug Subscription Search Subscription Search (LLM) — 1 candidate evaluated, 1 selected 1m 21s 11h ago" [ref=e579] [cursor=pointer]:
+              - cell [ref=e580]:
+                - generic "Completed" [ref=e581]:
+                  - img [ref=e583]
+              - cell "debug" [ref=e585]:
+                - generic [ref=e586]: debug
+              - cell "Subscription Search" [ref=e587]:
+                - generic [ref=e588]:
+                  - img [ref=e589]
+                  - generic [ref=e592]: Subscription Search
+              - cell "Subscription Search (LLM) — 1 candidate evaluated, 1 selected" [ref=e593]:
+                - paragraph [ref=e594]: Subscription Search (LLM) — 1 candidate evaluated, 1 selected
+              - cell "1m 21s" [ref=e595]
+              - cell "11h ago" [ref=e596]
+            - row "debug Subscription Search Subscription Search (LLM) — 1 candidate evaluated, 0 selected 1m 3s 11h ago" [ref=e597] [cursor=pointer]:
+              - cell [ref=e598]:
+                - generic "Completed" [ref=e599]:
+                  - img [ref=e601]
+              - cell "debug" [ref=e603]:
+                - generic [ref=e604]: debug
+              - cell "Subscription Search" [ref=e605]:
+                - generic [ref=e606]:
+                  - img [ref=e607]
+                  - generic [ref=e610]: Subscription Search
+              - cell "Subscription Search (LLM) — 1 candidate evaluated, 0 selected" [ref=e611]:
+                - paragraph [ref=e612]: Subscription Search (LLM) — 1 candidate evaluated, 0 selected
+              - cell "1m 3s" [ref=e613]
+              - cell "11h ago" [ref=e614]
+            - row "debug Subscription Search Subscription Search (LLM) — 1 candidate evaluated, 0 selected 1m 8s 11h ago" [ref=e615] [cursor=pointer]:
+              - cell [ref=e616]:
+                - generic "Completed" [ref=e617]:
+                  - img [ref=e619]
+              - cell "debug" [ref=e621]:
+                - generic [ref=e622]: debug
+              - cell "Subscription Search" [ref=e623]:
+                - generic [ref=e624]:
+                  - img [ref=e625]
+                  - generic [ref=e628]: Subscription Search
+              - cell "Subscription Search (LLM) — 1 candidate evaluated, 0 selected" [ref=e629]:
+                - paragraph [ref=e630]: Subscription Search (LLM) — 1 candidate evaluated, 0 selected
+              - cell "1m 8s" [ref=e631]
+              - cell "11h ago" [ref=e632]
+            - row "debug Subscription Search Subscription Search (unknown) — 1 groups found, 0 added 4s 12h ago" [ref=e633] [cursor=pointer]:
+              - cell [ref=e634]:
+                - generic "Completed" [ref=e635]:
+                  - img [ref=e637]
+              - cell "debug" [ref=e639]:
+                - generic [ref=e640]: debug
+              - cell "Subscription Search" [ref=e641]:
+                - generic [ref=e642]:
+                  - img [ref=e643]
+                  - generic [ref=e646]: Subscription Search
+              - cell "Subscription Search (unknown) — 1 groups found, 0 added" [ref=e647]:
+                - paragraph [ref=e648]: Subscription Search (unknown) — 1 groups found, 0 added
+              - cell "4s" [ref=e649]
+              - cell "12h ago" [ref=e650]
+            - row "debug Subscription Search Subscription Search (unknown) — 1 groups found, 0 added 1m 7s 12h ago" [ref=e651] [cursor=pointer]:
+              - cell [ref=e652]:
+                - generic "Completed" [ref=e653]:
+                  - img [ref=e655]
+              - cell "debug" [ref=e657]:
+                - generic [ref=e658]: debug
+              - cell "Subscription Search" [ref=e659]:
+                - generic [ref=e660]:
+                  - img [ref=e661]
+                  - generic [ref=e664]: Subscription Search
+              - cell "Subscription Search (unknown) — 1 groups found, 0 added" [ref=e665]:
+                - paragraph [ref=e666]: Subscription Search (unknown) — 1 groups found, 0 added
+              - cell "1m 7s" [ref=e667]
+              - cell "12h ago" [ref=e668]
+            - row "error Subscription Search Subscription Search failed — Job interrupted — server restarted while running 17h 40m 17h ago" [ref=e669] [cursor=pointer]:
+              - cell [ref=e670]:
+                - generic "Failed" [ref=e671]:
+                  - img [ref=e673]
+              - cell "error" [ref=e677]:
+                - generic [ref=e678]: error
+              - cell "Subscription Search" [ref=e679]:
+                - generic [ref=e680]:
+                  - img [ref=e681]
+                  - generic [ref=e684]: Subscription Search
+              - cell "Subscription Search failed — Job interrupted — server restarted while running" [ref=e685]:
+                - paragraph [ref=e686]: Subscription Search failed — Job interrupted — server restarted while running
+              - cell "17h 40m" [ref=e687]
+              - cell "17h ago" [ref=e688]
+            - row "info Metadata Refresh metadata refresh completed (15/15) 4s 20h ago" [ref=e689] [cursor=pointer]:
+              - cell [ref=e690]:
+                - generic "Completed" [ref=e691]:
+                  - img [ref=e693]
+              - cell "info" [ref=e695]:
+                - generic [ref=e696]: info
+              - cell "Metadata Refresh" [ref=e697]:
+                - generic [ref=e698]:
+                  - img [ref=e699]
+                  - generic [ref=e701]: Metadata Refresh
+              - cell "metadata refresh completed (15/15)" [ref=e702]:
+                - paragraph [ref=e703]: metadata refresh completed (15/15)
+              - cell "4s" [ref=e704]
+              - cell "20h ago" [ref=e705]
+            - row "debug Subscription Search Subscription Search (unknown) — 1 groups found, 0 added 8s 22h ago" [ref=e706] [cursor=pointer]:
+              - cell [ref=e707]:
+                - generic "Completed" [ref=e708]:
+                  - img [ref=e710]
+              - cell "debug" [ref=e712]:
+                - generic [ref=e713]: debug
+              - cell "Subscription Search" [ref=e714]:
+                - generic [ref=e715]:
+                  - img [ref=e716]
+                  - generic [ref=e719]: Subscription Search
+              - cell "Subscription Search (unknown) — 1 groups found, 0 added" [ref=e720]:
+                - paragraph [ref=e721]: Subscription Search (unknown) — 1 groups found, 0 added
+              - cell "8s" [ref=e722]
+              - cell "22h ago" [ref=e723]
+            - row "debug Subscription Search Subscription Search (unknown) — 19 groups found, 3 added 1m 10s 22h ago" [ref=e724] [cursor=pointer]:
+              - cell [ref=e725]:
+                - generic "Completed" [ref=e726]:
+                  - img [ref=e728]
+              - cell "debug" [ref=e730]:
+                - generic [ref=e731]: debug
+              - cell "Subscription Search" [ref=e732]:
+                - generic [ref=e733]:
+                  - img [ref=e734]
+                  - generic [ref=e737]: Subscription Search
+              - cell "Subscription Search (unknown) — 19 groups found, 3 added" [ref=e738]:
+                - paragraph [ref=e739]: Subscription Search (unknown) — 19 groups found, 3 added
+              - cell "1m 10s" [ref=e740]
+              - cell "22h ago" [ref=e741]
+            - row "debug Subscription Search Subscription Search (unknown) — 20 groups found, 14 added 1m 35s 22h ago" [ref=e742] [cursor=pointer]:
+              - cell [ref=e743]:
+                - generic "Completed" [ref=e744]:
+                  - img [ref=e746]
+              - cell "debug" [ref=e748]:
+                - generic [ref=e749]: debug
+              - cell "Subscription Search" [ref=e750]:
+                - generic [ref=e751]:
+                  - img [ref=e752]
+                  - generic [ref=e755]: Subscription Search
+              - cell "Subscription Search (unknown) — 20 groups found, 14 added" [ref=e756]:
+                - paragraph [ref=e757]: Subscription Search (unknown) — 20 groups found, 14 added
+              - cell "1m 35s" [ref=e758]
+              - cell "22h ago" [ref=e759]
+            - row "debug Subscription Search Subscription Search (unknown) — 7 groups found, 2 added 59s 23h ago" [ref=e760] [cursor=pointer]:
+              - cell [ref=e761]:
+                - generic "Completed" [ref=e762]:
+                  - img [ref=e764]
+              - cell "debug" [ref=e766]:
+                - generic [ref=e767]: debug
+              - cell "Subscription Search" [ref=e768]:
+                - generic [ref=e769]:
+                  - img [ref=e770]
+                  - generic [ref=e773]: Subscription Search
+              - cell "Subscription Search (unknown) — 7 groups found, 2 added" [ref=e774]:
+                - paragraph [ref=e775]: Subscription Search (unknown) — 7 groups found, 2 added
+              - cell "59s" [ref=e776]
+              - cell "23h ago" [ref=e777]
+            - row "debug Subscription Search Subscription Search (unknown) — 5 groups found, 0 added 1m 21s 23h ago" [ref=e778] [cursor=pointer]:
+              - cell [ref=e779]:
+                - generic "Completed" [ref=e780]:
+                  - img [ref=e782]
+              - cell "debug" [ref=e784]:
+                - generic [ref=e785]: debug
+              - cell "Subscription Search" [ref=e786]:
+                - generic [ref=e787]:
+                  - img [ref=e788]
+                  - generic [ref=e791]: Subscription Search
+              - cell "Subscription Search (unknown) — 5 groups found, 0 added" [ref=e792]:
+                - paragraph [ref=e793]: Subscription Search (unknown) — 5 groups found, 0 added
+              - cell "1m 21s" [ref=e794]
+              - cell "23h ago" [ref=e795]
+            - row "debug Subscription Search Subscription Search (unknown) — 5 groups found, 0 added 2m 7s 1d ago" [ref=e796] [cursor=pointer]:
+              - cell [ref=e797]:
+                - generic "Completed" [ref=e798]:
+                  - img [ref=e800]
+              - cell "debug" [ref=e802]:
+                - generic [ref=e803]: debug
+              - cell "Subscription Search" [ref=e804]:
+                - generic [ref=e805]:
+                  - img [ref=e806]
+                  - generic [ref=e809]: Subscription Search
+              - cell "Subscription Search (unknown) — 5 groups found, 0 added" [ref=e810]:
+                - paragraph [ref=e811]: Subscription Search (unknown) — 5 groups found, 0 added
+              - cell "2m 7s" [ref=e812]
+              - cell "1d ago" [ref=e813]
+            - row "debug Subscription Search Subscription Search (unknown) — 5 groups found, 5 added 1m 25s 1d ago" [ref=e814] [cursor=pointer]:
+              - cell [ref=e815]:
+                - generic "Completed" [ref=e816]:
+                  - img [ref=e818]
+              - cell "debug" [ref=e820]:
+                - generic [ref=e821]: debug
+              - cell "Subscription Search" [ref=e822]:
+                - generic [ref=e823]:
+                  - img [ref=e824]
+                  - generic [ref=e827]: Subscription Search
+              - cell "Subscription Search (unknown) — 5 groups found, 5 added" [ref=e828]:
+                - paragraph [ref=e829]: Subscription Search (unknown) — 5 groups found, 5 added
+              - cell "1m 25s" [ref=e830]
+              - cell "1d ago" [ref=e831]
+        - generic [ref=e832]:
+          - paragraph [ref=e833]: Showing 41 entries (auto-refresh every 10s)
+          - generic [ref=e834]:
+            - button "Previous" [disabled]
+            - button "Next" [ref=e835] [cursor=pointer]

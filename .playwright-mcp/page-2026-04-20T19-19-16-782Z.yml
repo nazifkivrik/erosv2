@@ -1,0 +1,158 @@
+- generic [ref=e10]:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary [ref=e13]:
+      - link "Eros" [ref=e15] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e16]: Eros
+      - navigation [ref=e17]:
+        - link "Dashboard" [ref=e18] [cursor=pointer]:
+          - /url: /
+          - img [ref=e19]
+          - text: Dashboard
+        - link "Search" [ref=e24] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e25]
+          - text: Search
+        - link "Discovery" [ref=e28] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e29]
+          - text: Discovery
+        - link "Subscriptions" [ref=e32] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e33]
+          - text: Subscriptions
+        - link "Downloads" [ref=e35] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e36]
+          - text: Downloads
+        - link "Jobs" [ref=e39] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e40]
+          - text: Jobs
+        - link "Logs" [ref=e43] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e44]
+          - text: Logs
+        - link "Settings" [ref=e47] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e48]
+          - text: Settings
+      - button "Logout" [ref=e52] [cursor=pointer]:
+        - img [ref=e53]
+        - text: Logout
+    - main [ref=e56]:
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - heading "Search" [level=1] [ref=e59]
+          - paragraph [ref=e60]: Search for performers and studios to subscribe
+        - generic [ref=e61]:
+          - img [ref=e62]
+          - textbox "Search performers or studios..." [ref=e65]: Jade
+        - generic [ref=e66]:
+          - tablist [ref=e67]:
+            - tab "All" [selected] [ref=e68] [cursor=pointer]
+            - tab "Performers" [ref=e69] [cursor=pointer]
+            - tab "Studios" [ref=e70] [cursor=pointer]
+          - tabpanel "All" [ref=e71]:
+            - generic [ref=e72]:
+              - generic [ref=e273]:
+                - heading "Performers" [level=3] [ref=e274]:
+                  - img [ref=e275]
+                  - text: Performers
+                - generic [ref=e278]:
+                  - img "Jade" [ref=e280]
+                  - heading "Jade" [level=3] [ref=e282]
+                  - button "Subscribe" [ref=e284] [cursor=pointer]: Subscribe
+              - generic [ref=e77]:
+                - heading "Results from TPDB" [level=3] [ref=e78]:
+                  - img [ref=e79]
+                  - text: Results from TPDB
+                - generic [ref=e82]:
+                  - generic [ref=e83]:
+                    - img "Jade" [ref=e85]
+                    - heading "Jade" [level=3] [ref=e87]
+                    - button "Subscribe" [ref=e90] [cursor=pointer]: Subscribe
+                  - generic [ref=e92]:
+                    - img "Jade" [ref=e94]
+                    - heading "Jade" [level=3] [ref=e96]
+                    - button "Subscribe" [ref=e99] [cursor=pointer]: Subscribe
+                  - generic [ref=e101]:
+                    - img "Jade" [ref=e103]
+                    - heading "Jade" [level=3] [ref=e105]
+                    - button "Subscribe" [ref=e108] [cursor=pointer]: Subscribe
+                  - generic [ref=e110]:
+                    - img "Jade" [ref=e112]
+                    - heading "Jade" [level=3] [ref=e114]
+                    - button "Subscribe" [ref=e117] [cursor=pointer]: Subscribe
+                  - generic [ref=e119]:
+                    - img "Jade" [ref=e121]
+                    - heading "Jade" [level=3] [ref=e123]
+                    - button "Subscribe" [ref=e126] [cursor=pointer]: Subscribe
+                  - generic [ref=e128]:
+                    - img "Jade" [ref=e130]
+                    - heading "Jade" [level=3] [ref=e132]
+                    - button "Subscribe" [ref=e135] [cursor=pointer]: Subscribe
+                  - generic [ref=e137]:
+                    - img "Jade" [ref=e139]
+                    - heading "Jade" [level=3] [ref=e141]
+                    - button "Subscribe" [ref=e144] [cursor=pointer]: Subscribe
+                  - generic [ref=e146]:
+                    - img "Jade" [ref=e148]
+                    - heading "Jade" [level=3] [ref=e150]
+                    - button "Subscribe" [ref=e153] [cursor=pointer]: Subscribe
+                  - generic [ref=e155]:
+                    - img "Jade" [ref=e157]
+                    - heading "Jade" [level=3] [ref=e159]
+                    - button "Subscribe" [ref=e162] [cursor=pointer]: Subscribe
+                  - generic [ref=e164]:
+                    - img "Jade" [ref=e166]
+                    - heading "Jade" [level=3] [ref=e168]
+                    - button "Subscribe" [ref=e171] [cursor=pointer]: Subscribe
+                  - generic [ref=e173]:
+                    - img "Jade" [ref=e175]
+                    - heading "Jade" [level=3] [ref=e177]
+                    - paragraph [ref=e179]: Czech Model Jade, from Vyskov, CZ. Jade was born 27th January 1986.
+                    - button "Subscribe" [active] [ref=e181] [cursor=pointer]: Subscribe
+                  - generic [ref=e183]:
+                    - img "Jade Solitaire" [ref=e185]
+                    - heading "Jade Solitaire" [level=3] [ref=e187]
+                    - button "Subscribe" [ref=e190] [cursor=pointer]: Subscribe
+                  - generic [ref=e192]:
+                    - img "Jade Jamison" [ref=e194]
+                    - heading "Jade Jamison" [level=3] [ref=e196]
+                    - paragraph [ref=e198]: Jade Jamison.
+                    - button "Subscribe" [ref=e200] [cursor=pointer]: Subscribe
+                  - generic [ref=e202]:
+                    - img "Jade Saratoga" [ref=e204]
+                    - heading "Jade Saratoga" [level=3] [ref=e206]
+                    - button "Subscribe" [ref=e209] [cursor=pointer]: Subscribe
+                  - generic [ref=e211]:
+                    - img "Jade Jadore" [ref=e213]
+                    - heading "Jade Jadore" [level=3] [ref=e215]
+                    - paragraph [ref=e217]: Jade Jadore or Jade Jadoree is a French porn actress.
+                    - button "Subscribe" [ref=e219] [cursor=pointer]: Subscribe
+                  - generic [ref=e221]:
+                    - img "Jade Bunot" [ref=e223]
+                    - heading "Jade Bunot" [level=3] [ref=e225]
+                    - button "Subscribe" [ref=e228] [cursor=pointer]: Subscribe
+                  - generic [ref=e230]:
+                    - img "Jade Jardelli" [ref=e232]
+                    - heading "Jade Jardelli" [level=3] [ref=e234]
+                    - paragraph [ref=e236]: Jade Jardelli.
+                    - button "Subscribe" [ref=e238] [cursor=pointer]: Subscribe
+                  - generic [ref=e240]:
+                    - img "Samantha Jade" [ref=e242]
+                    - heading "Samantha Jade" [level=3] [ref=e244]
+                    - button "Subscribe" [ref=e247] [cursor=pointer]: Subscribe
+                  - generic [ref=e249]:
+                    - img "Jade Sweet" [ref=e251]
+                    - heading "Jade Sweet" [level=3] [ref=e253]
+                    - button "Subscribe" [ref=e256] [cursor=pointer]: Subscribe
+                  - generic [ref=e258]:
+                    - img "Jade Wilde" [ref=e260]
+                    - heading "Jade Wilde" [level=3] [ref=e262]
+                    - button "Subscribe" [ref=e265] [cursor=pointer]: Subscribe

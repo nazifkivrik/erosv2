@@ -1,0 +1,61 @@
+- generic [ref=e2]:
+  - region "Notifications alt+T"
+  - alert [ref=e1]
+  - generic [ref=e27]:
+    - complementary [ref=e28]:
+      - link "Eros" [ref=e30] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e31]: Eros
+      - navigation [ref=e32]:
+        - link "Dashboard" [ref=e33] [cursor=pointer]:
+          - /url: /
+          - img [ref=e34]
+          - text: Dashboard
+        - link "Search" [ref=e39] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e40]
+          - text: Search
+        - link "Subscriptions" [ref=e43] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e44]
+          - text: Subscriptions
+        - link "Downloads" [ref=e46] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e47]
+          - text: Downloads
+        - link "Jobs" [ref=e50] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e51]
+          - text: Jobs
+        - link "Logs" [ref=e54] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e55]
+          - text: Logs
+        - link "Settings" [ref=e58] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e59]
+          - text: Settings
+      - button "Logout" [ref=e63] [cursor=pointer]:
+        - img [ref=e64]
+        - text: Logout
+    - main [ref=e67]:
+      - generic [ref=e125]:
+        - tablist [ref=e126]:
+          - tab "Metadata" [ref=e127] [cursor=pointer]:
+            - img [ref=e128]
+            - text: Metadata
+          - tab "Torrents" [active] [selected] [ref=e131] [cursor=pointer]:
+            - img [ref=e132]
+            - text: Torrents
+        - tabpanel "Torrents" [ref=e152]:
+          - generic [ref=e153]:
+            - generic [ref=e154]:
+              - generic [ref=e155]:
+                - img [ref=e156]
+                - textbox "Search for torrents..." [ref=e159]
+              - button "Search" [disabled]:
+                - img
+                - text: Search
+            - generic [ref=e160]:
+              - img [ref=e161]
+              - paragraph [ref=e164]: Enter a search term to find torrents

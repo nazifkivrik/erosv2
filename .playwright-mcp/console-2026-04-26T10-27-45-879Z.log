@@ -1,0 +1,2 @@
+[     262ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:9697/studios?_rsc=cd4g2:0
+[     269ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:9697/performers?_rsc=cd4g2:0

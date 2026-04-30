@@ -1,0 +1,77 @@
+- generic [ref=e10]:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert [ref=e11]
+  - generic [ref=e25]:
+    - complementary [ref=e26]:
+      - link "Eros" [ref=e28] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e29]: Eros
+      - navigation [ref=e30]:
+        - link "Dashboard" [ref=e31] [cursor=pointer]:
+          - /url: /
+          - img [ref=e32]
+          - text: Dashboard
+        - link "Search" [ref=e37] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e38]
+          - text: Search
+        - link "Discovery" [ref=e41] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e42]
+          - text: Discovery
+        - link "Subscriptions" [ref=e45] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e46]
+          - text: Subscriptions
+        - link "Downloads" [ref=e48] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e49]
+          - text: Downloads
+        - link "Jobs" [active] [ref=e52] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e53]
+          - text: Jobs
+        - link "Logs" [ref=e56] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e57]
+          - text: Logs
+        - link "Settings" [ref=e60] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e61]
+          - text: Settings
+      - button "Logout" [ref=e65] [cursor=pointer]:
+        - img [ref=e66]
+        - text: Logout
+    - main [ref=e69]:
+      - generic [ref=e231]:
+        - generic [ref=e232]:
+          - generic [ref=e233]:
+            - heading "Jobs" [level=1] [ref=e234]
+            - paragraph [ref=e235]: Manage background jobs and scheduled tasks
+          - button [ref=e237] [cursor=pointer]:
+            - img [ref=e238]
+        - generic [ref=e243]:
+          - generic [ref=e244]:
+            - generic [ref=e246]:
+              - heading "Running" [level=3] [ref=e247]
+              - img [ref=e248]
+            - generic [ref=e250]:
+              - generic [ref=e251]: "0"
+              - paragraph [ref=e252]: jobs active
+          - generic [ref=e253]:
+            - generic [ref=e255]:
+              - heading "Scheduled" [level=3] [ref=e256]
+              - img [ref=e257]
+            - generic [ref=e260]:
+              - generic [ref=e261]: "0"
+              - paragraph [ref=e262]: jobs scheduled
+          - generic [ref=e263]:
+            - generic [ref=e265]:
+              - heading "Idle" [level=3] [ref=e266]
+              - img [ref=e267]
+            - generic [ref=e270]:
+              - generic [ref=e271]: "0"
+              - paragraph [ref=e272]: jobs available
+        - paragraph [ref=e273]: Auto-refreshing every 5 seconds

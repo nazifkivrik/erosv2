@@ -1,0 +1,17 @@
+- generic [active] [ref=e1]:
+  - region "Notifications alt+T"
+  - alert [ref=e2]
+  - generic [ref=e18]:
+    - generic [ref=e19]:
+      - heading "Welcome back" [level=3] [ref=e20]
+      - paragraph [ref=e21]: Sign in to your Eros account
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - text: Username
+        - textbox "Username" [ref=e25]:
+          - /placeholder: Enter your username
+      - generic [ref=e26]:
+        - text: Password
+        - textbox "Password" [ref=e27]:
+          - /placeholder: Enter your password
+      - button "Sign in" [ref=e28] [cursor=pointer]

@@ -1,0 +1,95 @@
+- generic [ref=e10]:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary [ref=e13]:
+      - link "Eros" [ref=e15] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e16]: Eros
+      - navigation [ref=e17]:
+        - link "Dashboard" [ref=e18] [cursor=pointer]:
+          - /url: /
+          - img [ref=e19]
+          - text: Dashboard
+        - link "Search" [ref=e24] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e25]
+          - text: Search
+        - link "Discovery" [ref=e28] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e29]
+          - text: Discovery
+        - link "Subscriptions" [ref=e32] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e33]
+          - text: Subscriptions
+        - link "Downloads" [ref=e35] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e36]
+          - text: Downloads
+        - link "Jobs" [ref=e39] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e40]
+          - text: Jobs
+        - link "Logs" [ref=e43] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e44]
+          - text: Logs
+        - link "Settings" [ref=e47] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e48]
+          - text: Settings
+      - button "Logout" [ref=e52] [cursor=pointer]:
+        - img [ref=e53]
+        - text: Logout
+    - main [ref=e56]:
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - heading "Settings" [level=1] [ref=e59]
+          - paragraph [ref=e60]: Configure your Eros application
+        - generic [ref=e61]:
+          - tablist [ref=e62]:
+            - tab "General" [ref=e63] [cursor=pointer]:
+              - img [ref=e64]
+              - text: General
+            - tab "Services" [ref=e67] [cursor=pointer]:
+              - img [ref=e68]
+              - text: Services
+            - tab "Quality" [active] [selected] [ref=e71] [cursor=pointer]:
+              - img [ref=e72]
+              - text: Quality
+            - tab "Download Paths" [ref=e74] [cursor=pointer]:
+              - img [ref=e75]
+              - text: Download Paths
+            - tab "Torrent" [ref=e77] [cursor=pointer]:
+              - img [ref=e78]
+              - text: Torrent
+            - tab "AI Config" [ref=e81] [cursor=pointer]:
+              - img [ref=e82]
+              - text: AI Config
+            - tab "Jobs" [ref=e92] [cursor=pointer]:
+              - img [ref=e93]
+              - text: Jobs
+            - tab "File Mgmt" [ref=e96] [cursor=pointer]:
+              - img [ref=e97]
+              - text: File Mgmt
+          - tabpanel "Quality" [ref=e124]:
+            - generic [ref=e125]:
+              - button "Add Profile" [ref=e127] [cursor=pointer]:
+                - img [ref=e128]
+                - text: Add Profile
+              - generic [ref=e130]:
+                - generic [ref=e132]:
+                  - heading "HD Preferred" [level=3] [ref=e134]
+                  - generic [ref=e135]:
+                    - button [ref=e136] [cursor=pointer]:
+                      - img [ref=e137]
+                    - button [ref=e140] [cursor=pointer]:
+                      - img [ref=e141]
+                - generic [ref=e144]:
+                  - generic [ref=e145]: 2 preferences
+                  - generic [ref=e146]:
+                    - generic [ref=e147]: 2160p / any
+                    - generic [ref=e148]: 1080p / webdl

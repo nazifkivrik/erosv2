@@ -1,0 +1,41 @@
+[    2060ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:1380
+[    9860ms] [LOG] [Fast Refresh] done in 7900ms @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:1380
+[   13127ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[   13393ms] [LOG] [HMR] connected @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[   13811ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/stats:0
+[   13825ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   13832ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/recent-activity?limit=10:0
+[   14828ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/stats:0
+[   14851ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   14873ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/recent-activity?limit=10:0
+[   16872ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   17889ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   19924ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   20941ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   22957ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   23971ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   25989ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   27006ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   29023ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   30034ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   32048ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   33060ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   35075ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   36091ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   38107ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   39123ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   41141ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   42157ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   44178ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   45193ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   47211ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   48226ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   50249ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   51263ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   53280ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   54299ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   56314ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   57328ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   59347ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   60368ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   62390ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0

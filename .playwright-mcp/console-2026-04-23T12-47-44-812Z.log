@@ -1,0 +1,461 @@
+[    1491ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[    1642ms] [LOG] [HMR] connected @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[    2154ms] [WARNING] Image with src "https://cdn.theporndb.net/performer/8a/82/86/14a97b229f1f03b997132fedb2c30ac/poster/jade-hutchison-on-fansdb.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[    2156ms] [WARNING] Image with src "https://cdn.theporndb.net/performer/8a/82/86/14a97b229f1f03b997132fedb2c30ac/poster/jade-hutchison-on-fansdb.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 1324606ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 1328941ms] [LOG] [Fast Refresh] done in 4345ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4700344ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4704881ms] [LOG] [Fast Refresh] done in 4537ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4719814ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4722355ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4723013ms] [LOG] [Fast Refresh] done in 659ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4724346ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4724691ms] [LOG] [Fast Refresh] done in 346ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4730554ms] [LOG] [Fast Refresh] done in 6208ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4730655ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4731410ms] [LOG] [Fast Refresh] done in 754ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4735610ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 4779693ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4779939ms] [LOG] [Fast Refresh] done in 245ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4829041ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4830002ms] [LOG] [Fast Refresh] done in 962ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4833102ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 4857318ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4860104ms] [ERROR] ./src/features/settings/components/job-schedules-tab.tsx:30:1
+Module not found: Can't resolve 'cron-parser'
+  28 | import { Clock, Pencil, X, Check, Calendar, ChevronRight } from 'lucide-react'
+  29 | import { toast } from 'sonner'
+> 30 | import { parseExpression } from 'cron-parser'
+     | ^
+  31 |
+  32 | const JOB_NAME_MAP: Record<string, string> = {
+  33 |   'subscription-search': 'Subscription Search',
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/features/settings/components/settings-view.tsx @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 4860519ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 4862311ms] [ERROR] ./src/features/settings/components/job-schedules-tab.tsx:30:1
+Module not found: Can't resolve 'cron-parser'
+  28 | import { Clock, Pencil, X, Check, Calendar, ChevronRight } from 'lucide-react'
+  29 | import { toast } from 'sonner'
+> 30 | import { parseExpression } from 'cron-parser'
+     | ^
+  31 |
+  32 | const JOB_NAME_MAP: Record<string, string> = {
+  33 |   'subscription-search': 'Subscription Search',
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/features/settings/components/settings-view.tsx @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 4863530ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5391184ms] [ERROR] ./src/features/settings/components/job-schedules-tab.tsx:30:1
+Module not found: Can't resolve 'cron-parser'
+  28 | import { Clock, Pencil, X, Check, Calendar, ChevronRight } from 'lucide-react'
+  29 | import { toast } from 'sonner'
+> 30 | import { parseExpression } from 'cron-parser'
+     | ^
+  31 |
+  32 | const JOB_NAME_MAP: Record<string, string> = {
+  33 |   'subscription-search': 'Subscription Search',
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/features/settings/components/settings-view.tsx @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 5391185ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5395500ms] [LOG] [Fast Refresh] done in 4315ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5398638ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5398943ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5399601ms] [LOG] [Fast Refresh] done in 658ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5399671ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5400864ms] [LOG] [Fast Refresh] done in 1193ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5402905ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5403466ms] [LOG] [Fast Refresh] done in 560ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5403572ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5404330ms] [LOG] [Fast Refresh] done in 759ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5407733ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5417765ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5418386ms] [LOG] [Fast Refresh] done in 621ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5418428ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5419058ms] [LOG] [Fast Refresh] done in 629ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5422414ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5434021ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5436478ms] [LOG] [Fast Refresh] done in 2458ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5436559ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5439659ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5439799ms] [LOG] [Fast Refresh] done in 139ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5439903ms] [LOG] [Fast Refresh] done in 244ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5440008ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5441299ms] [LOG] [Fast Refresh] done in 1292ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5445128ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5445128ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5456500ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5457190ms] [LOG] [Fast Refresh] done in 689ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5460272ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5460272ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5486071ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5487233ms] [LOG] [Fast Refresh] done in 1163ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5487515ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5489276ms] [LOG] [Fast Refresh] done in 1762ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5492371ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5492371ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5512196ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5513329ms] [ERROR] ./src/features/settings/components/ai-config-tab.tsx:8:1
+Module not found: Can't resolve '@/components/ui/slider'
+   6 | import { Label } from '@/components/ui/label'
+   7 | import { Switch } from '@/components/ui/switch'
+>  8 | import { Slider } from '@/components/ui/slider'
+     | ^
+   9 | import { toast } from 'sonner'
+  10 | import { Save, Brain } from 'lucide-react'
+  11 | import { useSettings, useUpdateSettings } from '@/hooks/use-settings'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/features/settings/components/settings-view.tsx @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 5513391ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5514492ms] [ERROR] ./src/features/settings/components/ai-config-tab.tsx:8:1
+Module not found: Can't resolve '@/components/ui/slider'
+   6 | import { Label } from '@/components/ui/label'
+   7 | import { Switch } from '@/components/ui/switch'
+>  8 | import { Slider } from '@/components/ui/slider'
+     | ^
+   9 | import { toast } from 'sonner'
+  10 | import { Save, Brain } from 'lucide-react'
+  11 | import { useSettings, useUpdateSettings } from '@/hooks/use-settings'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/features/settings/components/settings-view.tsx @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 5516392ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5516393ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5583556ms] [ERROR] ./src/features/settings/components/ai-config-tab.tsx:8:1
+Module not found: Can't resolve '@/components/ui/slider'
+   6 | import { Label } from '@/components/ui/label'
+   7 | import { Switch } from '@/components/ui/switch'
+>  8 | import { Slider } from '@/components/ui/slider'
+     | ^
+   9 | import { toast } from 'sonner'
+  10 | import { Save, Brain } from 'lucide-react'
+  11 | import { useSettings, useUpdateSettings } from '@/hooks/use-settings'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./src/features/settings/components/settings-view.tsx @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 5584166ms] [LOG] [Fast Refresh] done in 70776ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5584303ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5585702ms] [LOG] [Fast Refresh] done in 1399ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5589171ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5589171ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5648725ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5652128ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5652129ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5655569ms] [LOG] [Fast Refresh] done in 6844ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5658749ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5658749ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5978889ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5980558ms] [LOG] [Fast Refresh] done in 1669ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5981815ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5982757ms] [LOG] [Fast Refresh] done in 942ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5986192ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5986209ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5986209ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5986869ms] [LOG] [Fast Refresh] done in 677ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5986958ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5987591ms] [LOG] [Fast Refresh] done in 634ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 5991000ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 5991000ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6304401ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6305939ms] [LOG] [Fast Refresh] done in 1538ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6306005ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6307473ms] [LOG] [Fast Refresh] done in 1469ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6310978ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6310979ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6328195ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6328778ms] [LOG] [Fast Refresh] done in 583ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6328852ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6329515ms] [LOG] [Fast Refresh] done in 664ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6332939ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6332940ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6344949ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6345450ms] [LOG] [Fast Refresh] done in 502ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6345537ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6346149ms] [LOG] [Fast Refresh] done in 611ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6349514ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6349514ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6359494ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6360475ms] [LOG] [Fast Refresh] done in 982ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6360689ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6361364ms] [LOG] [Fast Refresh] done in 675ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6364703ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6364703ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6372682ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6373237ms] [LOG] [Fast Refresh] done in 556ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6373279ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6373840ms] [LOG] [Fast Refresh] done in 561ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6377187ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6377187ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6383439ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6383879ms] [LOG] [Fast Refresh] done in 439ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6383943ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6384521ms] [LOG] [Fast Refresh] done in 577ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6387893ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6387893ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6395858ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6396541ms] [LOG] [Fast Refresh] done in 682ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6399628ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6399628ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6411906ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6412865ms] [LOG] [Fast Refresh] done in 959ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6412928ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6414342ms] [LOG] [Fast Refresh] done in 1415ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6417710ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6417710ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6452133ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6452735ms] [LOG] [Fast Refresh] done in 601ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6453314ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6454129ms] [LOG] [Fast Refresh] done in 814ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6457482ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6457482ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6568528ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6569860ms] [LOG] [Fast Refresh] done in 1332ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6569966ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6571386ms] [LOG] [Fast Refresh] done in 1421ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6574888ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6574888ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6589845ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6590452ms] [LOG] [Fast Refresh] done in 608ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6590508ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6591197ms] [LOG] [Fast Refresh] done in 688ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6594619ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953196562 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6594619ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1776953906452 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/subscriptions/1:0
+[ 6963781ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6963977ms] [LOG] [HMR] connected @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6964424ms] [WARNING] Image with src "https://cdn.theporndb.net/performer/8a/82/86/14a97b229f1f03b997132fedb2c30ac/poster/jade-hutchison-on-fansdb.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 6964433ms] [WARNING] Image with src "https://cdn.theporndb.net/performer/8a/82/86/14a97b229f1f03b997132fedb2c30ac/poster/jade-hutchison-on-fansdb.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7738874ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7742491ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7742700ms] [LOG] [Fast Refresh] done in 208ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7746325ms] [ERROR] ./src/features/settings/components/settings-view.tsx:19:1
+Module not found: Can't resolve './matching-tab'
+  17 | import { DownloadPathsTab } from './download-paths-tab'
+  18 | import { TorrentManagementTab } from './torrent-management-tab'
+> 19 | import { MatchingTab } from './matching-tab'
+     | ^
+  20 | import { JobSchedulesTab } from './job-schedules-tab'
+  21 | import { FileManagementTab } from './file-management-tab'
+  22 |
+
+https://nextjs.org/docs/messages/module-not-found @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 7746328ms] [LOG] [Fast Refresh] done in 3837ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7748485ms] [ERROR] ./src/features/settings/components/settings-view.tsx:19:1
+Module not found: Can't resolve './matching-tab'
+  17 | import { DownloadPathsTab } from './download-paths-tab'
+  18 | import { TorrentManagementTab } from './torrent-management-tab'
+> 19 | import { MatchingTab } from './matching-tab'
+     | ^
+  20 | import { JobSchedulesTab } from './job-schedules-tab'
+  21 | import { FileManagementTab } from './file-management-tab'
+  22 |
+
+https://nextjs.org/docs/messages/module-not-found @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 7748579ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7749233ms] [ERROR] ./src/features/settings/components/settings-view.tsx:19:1
+Module not found: Can't resolve './matching-tab'
+  17 | import { DownloadPathsTab } from './download-paths-tab'
+  18 | import { TorrentManagementTab } from './torrent-management-tab'
+> 19 | import { MatchingTab } from './matching-tab'
+     | ^
+  20 | import { JobSchedulesTab } from './job-schedules-tab'
+  21 | import { FileManagementTab } from './file-management-tab'
+  22 |
+
+https://nextjs.org/docs/messages/module-not-found @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 7763833ms] [ERROR] ./src/features/settings/components/settings-view.tsx:19:1
+Module not found: Can't resolve './matching-tab'
+  17 | import { DownloadPathsTab } from './download-paths-tab'
+  18 | import { TorrentManagementTab } from './torrent-management-tab'
+> 19 | import { MatchingTab } from './matching-tab'
+     | ^
+  20 | import { JobSchedulesTab } from './job-schedules-tab'
+  21 | import { FileManagementTab } from './file-management-tab'
+  22 |
+
+https://nextjs.org/docs/messages/module-not-found @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 7767824ms] [ERROR] ./src/features/settings/components/settings-view.tsx:19:1
+Module not found: Can't resolve './matching-tab'
+  17 | import { DownloadPathsTab } from './download-paths-tab'
+  18 | import { TorrentManagementTab } from './torrent-management-tab'
+> 19 | import { MatchingTab } from './matching-tab'
+     | ^
+  20 | import { JobSchedulesTab } from './job-schedules-tab'
+  21 | import { FileManagementTab } from './file-management-tab'
+  22 |
+
+https://nextjs.org/docs/messages/module-not-found @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 7768856ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7769399ms] [ERROR] ./src/features/settings/components/settings-view.tsx:19:1
+Module not found: Can't resolve './matching-tab'
+  17 | import { DownloadPathsTab } from './download-paths-tab'
+  18 | import { TorrentManagementTab } from './torrent-management-tab'
+> 19 | import { MatchingTab } from './matching-tab'
+     | ^
+  20 | import { JobSchedulesTab } from './job-schedules-tab'
+  21 | import { FileManagementTab } from './file-management-tab'
+  22 |
+
+https://nextjs.org/docs/messages/module-not-found @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 7769403ms] [ERROR] ./src/features/settings/components/settings-view.tsx:19:1
+Module not found: Can't resolve './matching-tab'
+  17 | import { DownloadPathsTab } from './download-paths-tab'
+  18 | import { TorrentManagementTab } from './torrent-management-tab'
+> 19 | import { MatchingTab } from './matching-tab'
+     | ^
+  20 | import { JobSchedulesTab } from './job-schedules-tab'
+  21 | import { FileManagementTab } from './file-management-tab'
+  22 |
+
+https://nextjs.org/docs/messages/module-not-found @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 7769621ms] [ERROR] ./src/features/settings/components/settings-view.tsx:19:1
+Module not found: Can't resolve './matching-tab'
+  17 | import { DownloadPathsTab } from './download-paths-tab'
+  18 | import { TorrentManagementTab } from './torrent-management-tab'
+> 19 | import { MatchingTab } from './matching-tab'
+     | ^
+  20 | import { JobSchedulesTab } from './job-schedules-tab'
+  21 | import { FileManagementTab } from './file-management-tab'
+  22 |
+
+https://nextjs.org/docs/messages/module-not-found @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 7769738ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7770141ms] [ERROR] ./src/features/settings/components/settings-view.tsx:19:1
+Module not found: Can't resolve './matching-tab'
+  17 | import { DownloadPathsTab } from './download-paths-tab'
+  18 | import { TorrentManagementTab } from './torrent-management-tab'
+> 19 | import { MatchingTab } from './matching-tab'
+     | ^
+  20 | import { JobSchedulesTab } from './job-schedules-tab'
+  21 | import { FileManagementTab } from './file-management-tab'
+  22 |
+
+https://nextjs.org/docs/messages/module-not-found @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 7771029ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/subscriptions/1?_rsc=3onh9:0
+[ 7771129ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/subscriptions/1?_rsc=3onh9:0
+[ 7771208ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/subscriptions/1:0
+[ 7772272ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/react-dom@19.2.5_react@19.2.5/node_modules/react-dom/cjs/react-dom-client.development.js:28004
+[ 7773153ms] Error: Module not found: Can't resolve './matching-tab'
+  17 | import { DownloadPathsTab } from './download-paths-tab'
+  18 | import { TorrentManagementTab } from './torrent-management-tab'
+> 19 | import { MatchingTab } from './matching-tab'
+     | ^
+  20 | import { JobSchedulesTab } from './job-schedules-tab'
+  21 | import { FileManagementTab } from './file-management-tab'
+  22 |
+
+https://nextjs.org/docs/messages/module-not-found
+
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at getNotFoundError (file:///home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/build/webpack/plugins/wellknown-errors-plugin/parseNotFoundError.js:154:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getModuleBuildError (file:///home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/build/webpack/plugins/wellknown-errors-plugin/webpackModuleError.js:103:27)
+    at async (file:///home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/build/webpack/plugins/wellknown-errors-plugin/index.js:29:49)
+    at async (file:///home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/build/webpack/plugins/wellknown-errors-plugin/index.js:27:21)
+[ 7773069ms] [LOG] [HMR] connected @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7773078ms] [ERROR] ./src/features/settings/components/settings-view.tsx:19:1
+Module not found: Can't resolve './matching-tab'
+  17 | import { DownloadPathsTab } from './download-paths-tab'
+  18 | import { TorrentManagementTab } from './torrent-management-tab'
+> 19 | import { MatchingTab } from './matching-tab'
+     | ^
+  20 | import { JobSchedulesTab } from './job-schedules-tab'
+  21 | import { FileManagementTab } from './file-management-tab'
+  22 |
+
+https://nextjs.org/docs/messages/module-not-found @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/pages/pages-dev-overlay-setup.js:70
+[ 7785631ms] [ERROR] ./src/features/settings/components/settings-view.tsx:19:1
+Module not found: Can't resolve './matching-tab'
+  17 | import { DownloadPathsTab } from './download-paths-tab'
+  18 | import { TorrentManagementTab } from './torrent-management-tab'
+> 19 | import { MatchingTab } from './matching-tab'
+     | ^
+  20 | import { JobSchedulesTab } from './job-schedules-tab'
+  21 | import { FileManagementTab } from './file-management-tab'
+  22 |
+
+https://nextjs.org/docs/messages/module-not-found @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/pages/pages-dev-overlay-setup.js:70
+[ 7787002ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/static/webpack/1f08be4024ea8586.webpack.hot-update.json:0
+[ 7787005ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7787161ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7789003ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/static/webpack/1f08be4024ea8586.webpack.hot-update.json:0
+[ 7789004ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7789118ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7790646ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/static/webpack/1f08be4024ea8586.webpack.hot-update.json:0
+[ 7790646ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7792669ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7792855ms] [LOG] [HMR] connected @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7793369ms] [WARNING] Image with src "https://cdn.theporndb.net/performer/8a/82/86/14a97b229f1f03b997132fedb2c30ac/poster/jade-hutchison-on-fansdb.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7793374ms] [WARNING] Image with src "https://cdn.theporndb.net/performer/8a/82/86/14a97b229f1f03b997132fedb2c30ac/poster/jade-hutchison-on-fansdb.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7801545ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7802138ms] [LOG] [Fast Refresh] done in 594ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7802269ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7802973ms] [LOG] [Fast Refresh] done in 703ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7881940ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 7884771ms] [LOG] [Fast Refresh] done in 2830ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19498971ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19501452ms] [LOG] [HMR] connected @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19505961ms] [WARNING] Image with src "https://cdn.theporndb.net/performer/8a/82/86/14a97b229f1f03b997132fedb2c30ac/poster/jade-hutchison-on-fansdb.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19505961ms] [WARNING] Image with src "https://cdn.theporndb.net/performer/8a/82/86/14a97b229f1f03b997132fedb2c30ac/poster/jade-hutchison-on-fansdb.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19664017ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19691151ms] [LOG] [Fast Refresh] done in 27134ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19691664ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19697780ms] [LOG] [Fast Refresh] done in 6115ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19697944ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19699044ms] [LOG] [Fast Refresh] done in 1099ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19704496ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19704644ms] [LOG] [HMR] connected @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19705026ms] [WARNING] Image with src "https://cdn.theporndb.net/performer/8a/82/86/14a97b229f1f03b997132fedb2c30ac/poster/jade-hutchison-on-fansdb.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19705056ms] [WARNING] Image with src "https://cdn.theporndb.net/performer/8a/82/86/14a97b229f1f03b997132fedb2c30ac/poster/jade-hutchison-on-fansdb.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19720167ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19722243ms] [LOG] [Fast Refresh] done in 2077ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19722314ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[19723288ms] [LOG] [Fast Refresh] done in 970ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[20233669ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[20241507ms] [LOG] [Fast Refresh] done in 7837ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[22493530ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[22497763ms] [LOG] [Fast Refresh] done in 4233ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[22605151ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[22609501ms] [LOG] [Fast Refresh] done in 4351ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[22648392ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[22662339ms] [LOG] [Fast Refresh] done in 13947ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[22662503ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[22688161ms] [LOG] [Fast Refresh] done in 25658ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[24042139ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[24045235ms] [LOG] [Fast Refresh] done in 3096ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[24179694ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[24182741ms] [LOG] [Fast Refresh] done in 3048ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[24182884ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[24186014ms] [LOG] [Fast Refresh] done in 3131ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[25127392ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[25131359ms] [LOG] [Fast Refresh] done in 3967ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[25131493ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[25134680ms] [LOG] [Fast Refresh] done in 3187ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[40562452ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[40562811ms] [LOG] [HMR] connected @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[40563488ms] [WARNING] Image with src "https://cdn.theporndb.net/performer/8a/82/86/14a97b229f1f03b997132fedb2c30ac/poster/jade-hutchison-on-fansdb.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[40563490ms] [WARNING] Image with src "https://cdn.theporndb.net/performer/8a/82/86/14a97b229f1f03b997132fedb2c30ac/poster/jade-hutchison-on-fansdb.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[41625180ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=K4AYmTszRV1p6PkyMguux' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js:59
+[41626182ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=K4AYmTszRV1p6PkyMguux' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js:59
+[41627185ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=K4AYmTszRV1p6PkyMguux' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js:59
+[41641357ms] [LOG] [HMR] connected @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27

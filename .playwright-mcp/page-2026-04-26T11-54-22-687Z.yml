@@ -1,0 +1,187 @@
+- generic:
+  - region "Notifications alt+T"
+  - alert
+  - generic:
+    - complementary:
+      - generic:
+        - link:
+          - /url: /
+          - generic: Eros
+      - navigation:
+        - link:
+          - /url: /
+          - img
+          - text: Dashboard
+        - link:
+          - /url: /search
+          - img
+          - text: Search
+        - link:
+          - /url: /discovery
+          - img
+          - text: Discovery
+        - link:
+          - /url: /subscriptions
+          - img
+          - text: Subscriptions
+        - link:
+          - /url: /performers
+          - img
+          - text: Performers
+        - link:
+          - /url: /studios
+          - img
+          - text: Studios
+        - link:
+          - /url: /downloads
+          - img
+          - text: Downloads
+        - link:
+          - /url: /jobs
+          - img
+          - text: Jobs
+        - link:
+          - /url: /logs
+          - img
+          - text: Logs
+        - link:
+          - /url: /settings
+          - img
+          - text: Settings
+      - generic:
+        - button:
+          - img
+          - text: Logout
+    - main:
+      - generic:
+        - generic:
+          - heading [level=1]: Subscriptions
+          - paragraph: Manage your performer and studio subscriptions
+        - generic:
+          - generic:
+            - img
+            - textbox:
+              - /placeholder: Search subscriptions...
+          - generic:
+            - tablist:
+              - tab [selected]: All
+              - tab: Active
+              - tab: Paused
+          - generic:
+            - tablist:
+              - tab [selected]: All Types
+              - tab: Performers
+              - tab: Studios
+          - generic:
+            - button:
+              - img
+            - button:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+            - generic:
+              - generic:
+                - heading [level=3]: Jade
+                - generic:
+                  - img
+                  - generic: performer
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - text: Quality
+                  - generic: HD 1080p
+                - generic:
+                  - generic:
+                    - img
+                    - text: Last searched
+                  - generic: Never
+              - generic:
+                - button:
+                  - img
+                  - text: Pause
+                - button:
+                  - img
+                - button:
+                  - text: Details
+                  - img
+  - dialog "Jade Jade active Performer" [ref=e883]:
+    - generic [ref=e884]:
+      - heading "Jade Jade active Performer" [level=2] [ref=e885]:
+        - img "Jade" [ref=e887]
+        - generic [ref=e888]:
+          - text: Jade
+          - generic [ref=e889]:
+            - generic [ref=e890]: active
+            - generic [ref=e891]:
+              - img [ref=e892]
+              - text: Performer
+      - paragraph [ref=e895]: Subscription details and actions
+    - generic [ref=e896]:
+      - generic [ref=e897]:
+        - img [ref=e898]
+        - generic [ref=e901]: "Born:"
+        - generic [ref=e902]: Jan 1, 1982 (age 44)
+      - generic [ref=e903]:
+        - img [ref=e904]
+        - generic [ref=e907]: "Nationality:"
+        - generic [ref=e908]: 🇺🇸 American
+      - generic [ref=e909]:
+        - img [ref=e910]
+        - generic [ref=e913]: "Gender:"
+        - generic [ref=e914]: Female
+      - generic [ref=e915]:
+        - img [ref=e916]
+        - generic [ref=e919]: "Ethnicity:"
+        - generic [ref=e920]: Caucasian
+      - generic [ref=e921]:
+        - img [ref=e922]
+        - generic [ref=e925]: "Height:"
+        - generic [ref=e926]: 167cm cm
+      - generic [ref=e927]:
+        - img [ref=e928]
+        - generic [ref=e931]: "Measurements:"
+        - generic [ref=e932]: 34C-34-44
+      - generic [ref=e933]:
+        - img [ref=e934]
+        - generic [ref=e937]: "Hair:"
+        - generic [ref=e938]: Black
+      - generic [ref=e939]:
+        - img [ref=e940]
+        - generic [ref=e943]: "Eyes:"
+        - generic [ref=e944]: Hazel
+      - generic [ref=e945]:
+        - generic [ref=e946]: "aka:"
+        - generic [ref=e947]: Jade 96026
+    - generic [ref=e948]:
+      - generic [ref=e949]:
+        - img [ref=e950]
+        - generic [ref=e953]: "Last searched:"
+        - generic [ref=e954]: Never
+      - generic [ref=e955]:
+        - img [ref=e956]
+        - generic [ref=e958]: "Subscribed:"
+        - generic [ref=e959]: 4/26/2026
+      - generic [ref=e960]:
+        - generic [ref=e961]:
+          - img [ref=e962]
+          - text: Quality Profile
+        - combobox "Quality Profile" [ref=e965] [cursor=pointer]:
+          - generic: HD 1080p
+          - img [ref=e966]
+    - generic [ref=e968]:
+      - button "Pause" [active] [ref=e970] [cursor=pointer]:
+        - img [ref=e971]
+        - text: Pause
+      - generic [ref=e974]:
+        - link "Details" [ref=e975] [cursor=pointer]:
+          - /url: /subscriptions/1
+          - img [ref=e976]
+          - text: Details
+        - button [ref=e980] [cursor=pointer]:
+          - img [ref=e981]
+    - button "Close" [ref=e984] [cursor=pointer]:
+      - img [ref=e985]
+      - generic [ref=e988]: Close

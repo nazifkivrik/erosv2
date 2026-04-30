@@ -1,0 +1,685 @@
+- generic:
+  - region "Notifications alt+T"
+  - alert
+  - generic:
+    - complementary:
+      - generic:
+        - link:
+          - /url: /
+          - generic: Eros
+      - navigation:
+        - link:
+          - /url: /
+          - img
+          - text: Dashboard
+        - link:
+          - /url: /search
+          - img
+          - text: Search
+        - link:
+          - /url: /discovery
+          - img
+          - text: Discovery
+        - link:
+          - /url: /subscriptions
+          - img
+          - text: Subscriptions
+        - link:
+          - /url: /performers
+          - img
+          - text: Performers
+        - link:
+          - /url: /studios
+          - img
+          - text: Studios
+        - link:
+          - /url: /downloads
+          - img
+          - text: Downloads
+        - link:
+          - /url: /jobs
+          - img
+          - text: Jobs
+        - link:
+          - /url: /logs
+          - img
+          - text: Logs
+        - link:
+          - /url: /settings
+          - img
+          - text: Settings
+      - generic:
+        - button:
+          - img
+          - text: Logout
+    - main:
+      - generic:
+        - generic:
+          - heading [level=1]: Search
+          - paragraph: Search for performers and studios to subscribe
+        - generic:
+          - img
+          - textbox:
+            - /placeholder: Search performers or studios...
+            - text: Jade
+        - generic:
+          - tablist:
+            - tab [selected]: All
+            - tab: Performers
+            - tab: Studios
+          - tabpanel:
+            - generic:
+              - generic:
+                - heading [level=3]:
+                  - img
+                  - text: Performers
+                - generic:
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade
+                        - paragraph: PovTrain
+                        - paragraph: American
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade
+                        - paragraph: FTV
+                        - paragraph: American
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade
+                        - paragraph: Brunette, DreamNet
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade
+                        - paragraph: DarkBrown, American, b1990
+                        - paragraph: American
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade
+                        - paragraph: Asian, c.2014, ExploitedX
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade
+                        - paragraph: Blonde, French, Private
+                        - paragraph: French
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade
+                        - paragraph: Brunette, USA, CathysCraving
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade
+                        - paragraph: DarkBrunette, Spanish, PutaLocura
+                        - paragraph: Spanish
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade
+                        - paragraph: Latin, c.2002-2004, Karups
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade
+                        - paragraph: DarkBrunette, American, d2014, ExploitedX
+                        - paragraph: American
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade
+                        - paragraph: b1986, Czech, c.2008-2010
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - paragraph: Czech Model Jade, from Vyskov, CZ. Jade was born 27th January 1986.
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade Solitaire
+                        - paragraph: American
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade Jamison
+                        - paragraph: American
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - paragraph: Jade Jamison.
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade Saratoga
+                        - paragraph: American
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade Jadore
+                        - paragraph: French
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - paragraph: Jade Jadore or Jade Jadoree is a French porn actress.
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade Bunot
+                        - paragraph: Portuguese
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade Jardelli
+                        - paragraph: Brazilian
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - paragraph: Jade Jardelli.
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Samantha Jade
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade Sweet
+                        - paragraph: Canadian
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade Wilde
+                        - paragraph: American
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+              - generic:
+                - heading [level=3]:
+                  - img
+                  - text: Studios
+                - generic:
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: Jade
+                      - paragraph: https://jade.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: Jadethemaskedtrans
+                      - paragraph: https://jadethemaskedtrans.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: Hentai Douga Jade
+                      - paragraph: https://hentaidougajade.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: Manyvids Freya Jade
+                      - paragraph: https://manyvids.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: Pareja de celosos
+                      - paragraph: https://parejadecelosos.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: "APClips: Bunnie Jade"
+                      - paragraph: https://apclipsbunniejade.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: "I Want Clips: Jade Violet"
+                      - paragraph: https://iwantclips.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: Flame Jade
+                      - paragraph: https://flamejade.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: "Manyvids: Jade Vow"
+                      - paragraph: https://manyvidsjadevow.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: BRILL (JADE)
+                      - paragraph: https://brilljade.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: "I Want Clips: Crimxonjade"
+                      - paragraph: https://iwantclips.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: "Manyvids: JadedJuneBug"
+                      - paragraph: https://manyvidsjadedjunebug.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: "Manyvids: juicyxjaden"
+                      - paragraph: https://manyvidsjuicyxjaden.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: Jade Group
+                      - paragraph: https://jadegroup.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: Autumn-Jade
+                      - paragraph: https://bigboobbundle.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: "I Want Clips: Tingedjade"
+                      - paragraph: https://iwantclips.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: Kakusankiboujadenet
+                      - paragraph: https://kakusankiboujadenet.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: Jadexspread
+                      - paragraph: https://jadexspread.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: P-jade
+                      - paragraph: https://pjade.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: Jade×best
+                      - paragraph: https://jadebest.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: Jade Net
+                      - paragraph: https://jadenet.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: Perverted Video Jade
+                      - paragraph: https://pervertedvideojade.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: "I Want Clips: Jadenmadison"
+                      - paragraph: https://iwantclips.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: Thejaderavixen
+                      - paragraph: https://thejaderavixen.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: "I Want Clips: Goddessjademoon"
+                      - paragraph: https://iwantclips.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: "Manyvids: Jadeisabel"
+                      - paragraph: https://manyvidsjadeisabel.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: Jade Mercury
+                      - paragraph: https://jademercury.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: "I Want Clips: Sassy Jade"
+                      - paragraph: https://iwantclips.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: "I Want Clips: Lovelyjadeee"
+                      - paragraph: https://iwantclips.com
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                    - generic:
+                      - heading [level=3]: JadeKink
+                      - paragraph: https://jadekink.com
+  - dialog "Jade Jade Performer" [ref=e967]:
+    - generic [ref=e968]:
+      - heading "Jade Jade Performer" [level=2] [ref=e969]:
+        - img "Jade" [ref=e971]
+        - generic [ref=e972]:
+          - generic [ref=e973]: Jade
+          - generic [ref=e975]:
+            - img [ref=e976]
+            - text: Performer
+      - paragraph [ref=e979]: Subscribe to Jade with optional quality profile
+    - generic [ref=e980]:
+      - generic [ref=e981]:
+        - generic:
+          - generic:
+            - img "Jade"
+        - generic [ref=e982]:
+          - paragraph [ref=e983]: No additional information available
+          - generic [ref=e985]:
+            - generic [ref=e986]:
+              - generic [ref=e987]: Nationality
+              - generic [ref=e988]: American
+            - generic [ref=e989]:
+              - generic [ref=e990]: Gender
+              - generic [ref=e991]: Female
+            - generic [ref=e992]:
+              - generic [ref=e993]: Ethnicity
+              - generic [ref=e994]: Caucasian
+            - generic [ref=e995]:
+              - generic [ref=e996]: Height
+              - generic [ref=e997]: 167cm
+            - generic [ref=e998]:
+              - generic [ref=e999]: Measurements
+              - generic [ref=e1000]: 34C-34-44
+            - generic [ref=e1001]:
+              - generic [ref=e1002]: Eye Color
+              - generic [ref=e1003]: Hazel
+            - generic [ref=e1004]:
+              - generic [ref=e1005]: Hair Color
+              - generic [ref=e1006]: Black
+            - generic [ref=e1007]:
+              - generic [ref=e1008]: Career Start
+              - generic [ref=e1009]: "2014"
+          - generic [ref=e1010]: a.k.a. Jade 96026
+          - generic [ref=e1012]:
+            - img [ref=e1013]
+            - paragraph [ref=e1015]: Eros will automatically search for and download new scenes featuring this performer.
+      - generic [ref=e1017]:
+        - generic [ref=e1018]:
+          - img [ref=e1019]
+          - text: Quality Profile
+        - combobox [active] [ref=e1021] [cursor=pointer]:
+          - generic: No preference
+          - img [ref=e1022]
+    - generic [ref=e1024]:
+      - button "Cancel" [ref=e1025] [cursor=pointer]
+      - button "Subscribe" [ref=e1026] [cursor=pointer]:
+        - img [ref=e1027]
+        - text: Subscribe
+    - button "Close" [ref=e1029] [cursor=pointer]:
+      - img [ref=e1030]
+      - generic [ref=e1033]: Close

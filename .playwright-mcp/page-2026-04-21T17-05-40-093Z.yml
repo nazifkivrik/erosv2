@@ -1,0 +1,436 @@
+- generic [active] [ref=e10]:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary [ref=e13]:
+      - link "Eros" [ref=e15] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e16]: Eros
+      - navigation [ref=e17]:
+        - link "Dashboard" [ref=e18] [cursor=pointer]:
+          - /url: /
+          - img [ref=e19]
+          - text: Dashboard
+        - link "Search" [ref=e24] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e25]
+          - text: Search
+        - link "Discovery" [ref=e28] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e29]
+          - text: Discovery
+        - link "Subscriptions" [ref=e32] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e33]
+          - text: Subscriptions
+        - link "Downloads" [ref=e35] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e36]
+          - text: Downloads
+        - link "Jobs" [ref=e39] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e40]
+          - text: Jobs
+        - link "Logs" [ref=e43] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e44]
+          - text: Logs
+        - link "Settings" [ref=e47] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e48]
+          - text: Settings
+      - button "Logout" [ref=e52] [cursor=pointer]:
+        - img [ref=e53]
+        - text: Logout
+    - main [ref=e56]:
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - heading "Logs" [level=1] [ref=e60]
+            - paragraph [ref=e61]: Job execution history
+          - generic [ref=e62]:
+            - button [ref=e63] [cursor=pointer]:
+              - img [ref=e64]
+            - button "Export" [ref=e69] [cursor=pointer]:
+              - img [ref=e70]
+              - text: Export
+        - generic [ref=e73]:
+          - generic [ref=e74]:
+            - img [ref=e75]
+            - textbox "Search logs..." [ref=e78]
+          - combobox [ref=e79] [cursor=pointer]:
+            - generic: Subscription Search (24)
+            - img [ref=e80]
+        - table [ref=e84]:
+          - rowgroup [ref=e85]:
+            - row "Status Level Source Message Duration Time" [ref=e86]:
+              - columnheader "Status" [ref=e87]
+              - columnheader "Level" [ref=e88]
+              - columnheader "Source" [ref=e89]
+              - columnheader "Message" [ref=e90]
+              - columnheader "Duration" [ref=e91]
+              - columnheader "Time" [ref=e92]
+          - rowgroup [ref=e93]:
+            - row "info Subscription Search Subscription Search — 7 groups found, 0 added 25s 1h ago" [ref=e848] [cursor=pointer]:
+              - cell [ref=e849]:
+                - generic "Completed" [ref=e850]:
+                  - img [ref=e852]
+              - cell "info" [ref=e854]:
+                - generic [ref=e855]: info
+              - cell "Subscription Search" [ref=e856]:
+                - generic [ref=e857]:
+                  - img [ref=e858]
+                  - generic [ref=e861]: Subscription Search
+              - cell "Subscription Search — 7 groups found, 0 added" [ref=e862]:
+                - paragraph [ref=e863]: Subscription Search — 7 groups found, 0 added
+              - cell "25s" [ref=e864]
+              - cell "1h ago" [ref=e865]
+            - row "info Subscription Search Subscription Search — 0 groups found, 0 added 2m 0s 1h ago" [ref=e866] [cursor=pointer]:
+              - cell [ref=e867]:
+                - generic "Completed" [ref=e868]:
+                  - img [ref=e870]
+              - cell "info" [ref=e872]:
+                - generic [ref=e873]: info
+              - cell "Subscription Search" [ref=e874]:
+                - generic [ref=e875]:
+                  - img [ref=e876]
+                  - generic [ref=e879]: Subscription Search
+              - cell "Subscription Search — 0 groups found, 0 added" [ref=e880]:
+                - paragraph [ref=e881]: Subscription Search — 0 groups found, 0 added
+              - cell "2m 0s" [ref=e882]
+              - cell "1h ago" [ref=e883]
+            - row "info Subscription Search Subscription Search — 7 groups found, 2 added 23s 1h ago" [ref=e884] [cursor=pointer]:
+              - cell [ref=e885]:
+                - generic "Completed" [ref=e886]:
+                  - img [ref=e888]
+              - cell "info" [ref=e890]:
+                - generic [ref=e891]: info
+              - cell "Subscription Search" [ref=e892]:
+                - generic [ref=e893]:
+                  - img [ref=e894]
+                  - generic [ref=e897]: Subscription Search
+              - cell "Subscription Search — 7 groups found, 2 added" [ref=e898]:
+                - paragraph [ref=e899]: Subscription Search — 7 groups found, 2 added
+              - cell "23s" [ref=e900]
+              - cell "1h ago" [ref=e901]
+            - 'row "Duration: 23s Items: 2 / 7 4/21/2026, 3:09:28 PM → 4/21/2026, 3:09:51 PM Per-Subscription Breakdown #3 7 found → 2 added Total found: 7 Total added: 2" [ref=e1284]':
+              - 'cell "Duration: 23s Items: 2 / 7 4/21/2026, 3:09:28 PM → 4/21/2026, 3:09:51 PM Per-Subscription Breakdown #3 7 found → 2 added Total found: 7 Total added: 2" [ref=e1285]':
+                - generic [ref=e1286]:
+                  - generic [ref=e1287]:
+                    - generic [ref=e1288]: "Duration: 23s"
+                    - generic [ref=e1289]:
+                      - text: "Items:"
+                      - generic [ref=e1290]: 2 / 7
+                    - generic [ref=e1291]: 4/21/2026, 3:09:28 PM → 4/21/2026, 3:09:51 PM
+                  - generic [ref=e1292]:
+                    - paragraph [ref=e1293]: Per-Subscription Breakdown
+                    - generic [ref=e1295]:
+                      - generic [ref=e1296]: "#3"
+                      - generic [ref=e1297]:
+                        - generic [ref=e1298]: 7 found
+                        - text: →
+                        - generic [ref=e1299]: 2 added
+                    - generic [ref=e1300]:
+                      - generic [ref=e1301]: "Total found: 7"
+                      - generic [ref=e1302]: "Total added: 2"
+            - row "info Subscription Search Subscription Search — 6 groups found, 0 added 9s 2h ago" [ref=e902] [cursor=pointer]:
+              - cell [ref=e903]:
+                - generic "Completed" [ref=e904]:
+                  - img [ref=e906]
+              - cell "info" [ref=e908]:
+                - generic [ref=e909]: info
+              - cell "Subscription Search" [ref=e910]:
+                - generic [ref=e911]:
+                  - img [ref=e912]
+                  - generic [ref=e915]: Subscription Search
+              - cell "Subscription Search — 6 groups found, 0 added" [ref=e916]:
+                - paragraph [ref=e917]: Subscription Search — 6 groups found, 0 added
+              - cell "9s" [ref=e918]
+              - cell "2h ago" [ref=e919]
+            - row "info Subscription Search Subscription Search — 6 groups found, 1 added 29s 2h ago" [ref=e920] [cursor=pointer]:
+              - cell [ref=e921]:
+                - generic "Completed" [ref=e922]:
+                  - img [ref=e924]
+              - cell "info" [ref=e926]:
+                - generic [ref=e927]: info
+              - cell "Subscription Search" [ref=e928]:
+                - generic [ref=e929]:
+                  - img [ref=e930]
+                  - generic [ref=e933]: Subscription Search
+              - cell "Subscription Search — 6 groups found, 1 added" [ref=e934]:
+                - paragraph [ref=e935]: Subscription Search — 6 groups found, 1 added
+              - cell "29s" [ref=e936]
+              - cell "2h ago" [ref=e937]
+            - row "info Subscription Search Subscription Search — 5 groups found, 4 added 2m 7s 4h ago" [ref=e938] [cursor=pointer]:
+              - cell [ref=e939]:
+                - generic "Completed" [ref=e940]:
+                  - img [ref=e942]
+              - cell "info" [ref=e944]:
+                - generic [ref=e945]: info
+              - cell "Subscription Search" [ref=e946]:
+                - generic [ref=e947]:
+                  - img [ref=e948]
+                  - generic [ref=e951]: Subscription Search
+              - cell "Subscription Search — 5 groups found, 4 added" [ref=e952]:
+                - paragraph [ref=e953]: Subscription Search — 5 groups found, 4 added
+              - cell "2m 7s" [ref=e954]
+              - cell "4h ago" [ref=e955]
+            - row "info Subscription Search Subscription Search — 3 groups found, 0 added 1m 7s 5h ago" [ref=e956] [cursor=pointer]:
+              - cell [ref=e957]:
+                - generic "Completed" [ref=e958]:
+                  - img [ref=e960]
+              - cell "info" [ref=e962]:
+                - generic [ref=e963]: info
+              - cell "Subscription Search" [ref=e964]:
+                - generic [ref=e965]:
+                  - img [ref=e966]
+                  - generic [ref=e969]: Subscription Search
+              - cell "Subscription Search — 3 groups found, 0 added" [ref=e970]:
+                - paragraph [ref=e971]: Subscription Search — 3 groups found, 0 added
+              - cell "1m 7s" [ref=e972]
+              - cell "5h ago" [ref=e973]
+            - row "info Subscription Search Subscription Search — 3 groups found, 0 added 8s 5h ago" [ref=e974] [cursor=pointer]:
+              - cell [ref=e975]:
+                - generic "Completed" [ref=e976]:
+                  - img [ref=e978]
+              - cell "info" [ref=e980]:
+                - generic [ref=e981]: info
+              - cell "Subscription Search" [ref=e982]:
+                - generic [ref=e983]:
+                  - img [ref=e984]
+                  - generic [ref=e987]: Subscription Search
+              - cell "Subscription Search — 3 groups found, 0 added" [ref=e988]:
+                - paragraph [ref=e989]: Subscription Search — 3 groups found, 0 added
+              - cell "8s" [ref=e990]
+              - cell "5h ago" [ref=e991]
+            - row "info Subscription Search Subscription Search — 7 groups found, 0 added 1m 7s 5h ago" [ref=e992] [cursor=pointer]:
+              - cell [ref=e993]:
+                - generic "Completed" [ref=e994]:
+                  - img [ref=e996]
+              - cell "info" [ref=e998]:
+                - generic [ref=e999]: info
+              - cell "Subscription Search" [ref=e1000]:
+                - generic [ref=e1001]:
+                  - img [ref=e1002]
+                  - generic [ref=e1005]: Subscription Search
+              - cell "Subscription Search — 7 groups found, 0 added" [ref=e1006]:
+                - paragraph [ref=e1007]: Subscription Search — 7 groups found, 0 added
+              - cell "1m 7s" [ref=e1008]
+              - cell "5h ago" [ref=e1009]
+            - row "info Subscription Search Subscription Search — 7 groups found, 5 added 21s 5h ago" [ref=e1010] [cursor=pointer]:
+              - cell [ref=e1011]:
+                - generic "Completed" [ref=e1012]:
+                  - img [ref=e1014]
+              - cell "info" [ref=e1016]:
+                - generic [ref=e1017]: info
+              - cell "Subscription Search" [ref=e1018]:
+                - generic [ref=e1019]:
+                  - img [ref=e1020]
+                  - generic [ref=e1023]: Subscription Search
+              - cell "Subscription Search — 7 groups found, 5 added" [ref=e1024]:
+                - paragraph [ref=e1025]: Subscription Search — 7 groups found, 5 added
+              - cell "21s" [ref=e1026]
+              - cell "5h ago" [ref=e1027]
+            - row "info Subscription Search Subscription Search — 7 groups found, 0 added 8s 6h ago" [ref=e1028] [cursor=pointer]:
+              - cell [ref=e1029]:
+                - generic "Completed" [ref=e1030]:
+                  - img [ref=e1032]
+              - cell "info" [ref=e1034]:
+                - generic [ref=e1035]: info
+              - cell "Subscription Search" [ref=e1036]:
+                - generic [ref=e1037]:
+                  - img [ref=e1038]
+                  - generic [ref=e1041]: Subscription Search
+              - cell "Subscription Search — 7 groups found, 0 added" [ref=e1042]:
+                - paragraph [ref=e1043]: Subscription Search — 7 groups found, 0 added
+              - cell "8s" [ref=e1044]
+              - cell "6h ago" [ref=e1045]
+            - row "info Subscription Search Subscription Search — 0 groups found, 0 added 30s 6h ago" [ref=e1046] [cursor=pointer]:
+              - cell [ref=e1047]:
+                - generic "Completed" [ref=e1048]:
+                  - img [ref=e1050]
+              - cell "info" [ref=e1052]:
+                - generic [ref=e1053]: info
+              - cell "Subscription Search" [ref=e1054]:
+                - generic [ref=e1055]:
+                  - img [ref=e1056]
+                  - generic [ref=e1059]: Subscription Search
+              - cell "Subscription Search — 0 groups found, 0 added" [ref=e1060]:
+                - paragraph [ref=e1061]: Subscription Search — 0 groups found, 0 added
+              - cell "30s" [ref=e1062]
+              - cell "6h ago" [ref=e1063]
+            - row "info Subscription Search Subscription Search — 5 groups found, 0 added 1m 4s 6h ago" [ref=e1064] [cursor=pointer]:
+              - cell [ref=e1065]:
+                - generic "Completed" [ref=e1066]:
+                  - img [ref=e1068]
+              - cell "info" [ref=e1070]:
+                - generic [ref=e1071]: info
+              - cell "Subscription Search" [ref=e1072]:
+                - generic [ref=e1073]:
+                  - img [ref=e1074]
+                  - generic [ref=e1077]: Subscription Search
+              - cell "Subscription Search — 5 groups found, 0 added" [ref=e1078]:
+                - paragraph [ref=e1079]: Subscription Search — 5 groups found, 0 added
+              - cell "1m 4s" [ref=e1080]
+              - cell "6h ago" [ref=e1081]
+            - row "info Subscription Search Subscription Search — 2 groups found, 1 added 28s 11h ago" [ref=e1082] [cursor=pointer]:
+              - cell [ref=e1083]:
+                - generic "Completed" [ref=e1084]:
+                  - img [ref=e1086]
+              - cell "info" [ref=e1088]:
+                - generic [ref=e1089]: info
+              - cell "Subscription Search" [ref=e1090]:
+                - generic [ref=e1091]:
+                  - img [ref=e1092]
+                  - generic [ref=e1095]: Subscription Search
+              - cell "Subscription Search — 2 groups found, 1 added" [ref=e1096]:
+                - paragraph [ref=e1097]: Subscription Search — 2 groups found, 1 added
+              - cell "28s" [ref=e1098]
+              - cell "11h ago" [ref=e1099]
+            - row "info Subscription Search Subscription Search — 2 groups found, 0 added 2s 17h ago" [ref=e1100] [cursor=pointer]:
+              - cell [ref=e1101]:
+                - generic "Completed" [ref=e1102]:
+                  - img [ref=e1104]
+              - cell "info" [ref=e1106]:
+                - generic [ref=e1107]: info
+              - cell "Subscription Search" [ref=e1108]:
+                - generic [ref=e1109]:
+                  - img [ref=e1110]
+                  - generic [ref=e1113]: Subscription Search
+              - cell "Subscription Search — 2 groups found, 0 added" [ref=e1114]:
+                - paragraph [ref=e1115]: Subscription Search — 2 groups found, 0 added
+              - cell "2s" [ref=e1116]
+              - cell "17h ago" [ref=e1117]
+            - row "info Subscription Search Subscription Search — 2 groups found, 2 added 3s 17h ago" [ref=e1118] [cursor=pointer]:
+              - cell [ref=e1119]:
+                - generic "Completed" [ref=e1120]:
+                  - img [ref=e1122]
+              - cell "info" [ref=e1124]:
+                - generic [ref=e1125]: info
+              - cell "Subscription Search" [ref=e1126]:
+                - generic [ref=e1127]:
+                  - img [ref=e1128]
+                  - generic [ref=e1131]: Subscription Search
+              - cell "Subscription Search — 2 groups found, 2 added" [ref=e1132]:
+                - paragraph [ref=e1133]: Subscription Search — 2 groups found, 2 added
+              - cell "3s" [ref=e1134]
+              - cell "17h ago" [ref=e1135]
+            - row "info Subscription Search Subscription Search — 2 groups found, 0 added 2s 17h ago" [ref=e1136] [cursor=pointer]:
+              - cell [ref=e1137]:
+                - generic "Completed" [ref=e1138]:
+                  - img [ref=e1140]
+              - cell "info" [ref=e1142]:
+                - generic [ref=e1143]: info
+              - cell "Subscription Search" [ref=e1144]:
+                - generic [ref=e1145]:
+                  - img [ref=e1146]
+                  - generic [ref=e1149]: Subscription Search
+              - cell "Subscription Search — 2 groups found, 0 added" [ref=e1150]:
+                - paragraph [ref=e1151]: Subscription Search — 2 groups found, 0 added
+              - cell "2s" [ref=e1152]
+              - cell "17h ago" [ref=e1153]
+            - row "info Subscription Search Subscription Search — 3 groups found, 0 added 4s 17h ago" [ref=e1154] [cursor=pointer]:
+              - cell [ref=e1155]:
+                - generic "Completed" [ref=e1156]:
+                  - img [ref=e1158]
+              - cell "info" [ref=e1160]:
+                - generic [ref=e1161]: info
+              - cell "Subscription Search" [ref=e1162]:
+                - generic [ref=e1163]:
+                  - img [ref=e1164]
+                  - generic [ref=e1167]: Subscription Search
+              - cell "Subscription Search — 3 groups found, 0 added" [ref=e1168]:
+                - paragraph [ref=e1169]: Subscription Search — 3 groups found, 0 added
+              - cell "4s" [ref=e1170]
+              - cell "17h ago" [ref=e1171]
+            - row "info Subscription Search Subscription Search — 3 groups found, 3 added 43s 21h ago" [ref=e1172] [cursor=pointer]:
+              - cell [ref=e1173]:
+                - generic "Completed" [ref=e1174]:
+                  - img [ref=e1176]
+              - cell "info" [ref=e1178]:
+                - generic [ref=e1179]: info
+              - cell "Subscription Search" [ref=e1180]:
+                - generic [ref=e1181]:
+                  - img [ref=e1182]
+                  - generic [ref=e1185]: Subscription Search
+              - cell "Subscription Search — 3 groups found, 3 added" [ref=e1186]:
+                - paragraph [ref=e1187]: Subscription Search — 3 groups found, 3 added
+              - cell "43s" [ref=e1188]
+              - cell "21h ago" [ref=e1189]
+            - row "info Subscription Search Subscription Search — 0 groups found, 0 added 1m 0s 21h ago" [ref=e1190] [cursor=pointer]:
+              - cell [ref=e1191]:
+                - generic "Completed" [ref=e1192]:
+                  - img [ref=e1194]
+              - cell "info" [ref=e1196]:
+                - generic [ref=e1197]: info
+              - cell "Subscription Search" [ref=e1198]:
+                - generic [ref=e1199]:
+                  - img [ref=e1200]
+                  - generic [ref=e1203]: Subscription Search
+              - cell "Subscription Search — 0 groups found, 0 added" [ref=e1204]:
+                - paragraph [ref=e1205]: Subscription Search — 0 groups found, 0 added
+              - cell "1m 0s" [ref=e1206]
+              - cell "21h ago" [ref=e1207]
+            - row "info Subscription Search Subscription Search — 0 groups found, 0 added 0s 23h ago" [ref=e1208] [cursor=pointer]:
+              - cell [ref=e1209]:
+                - generic "Completed" [ref=e1210]:
+                  - img [ref=e1212]
+              - cell "info" [ref=e1214]:
+                - generic [ref=e1215]: info
+              - cell "Subscription Search" [ref=e1216]:
+                - generic [ref=e1217]:
+                  - img [ref=e1218]
+                  - generic [ref=e1221]: Subscription Search
+              - cell "Subscription Search — 0 groups found, 0 added" [ref=e1222]:
+                - paragraph [ref=e1223]: Subscription Search — 0 groups found, 0 added
+              - cell "0s" [ref=e1224]
+              - cell "23h ago" [ref=e1225]
+            - row "info Subscription Search Subscription Search — 0 groups found, 0 added 0s 1d ago" [ref=e1226] [cursor=pointer]:
+              - cell [ref=e1227]:
+                - generic "Completed" [ref=e1228]:
+                  - img [ref=e1230]
+              - cell "info" [ref=e1232]:
+                - generic [ref=e1233]: info
+              - cell "Subscription Search" [ref=e1234]:
+                - generic [ref=e1235]:
+                  - img [ref=e1236]
+                  - generic [ref=e1239]: Subscription Search
+              - cell "Subscription Search — 0 groups found, 0 added" [ref=e1240]:
+                - paragraph [ref=e1241]: Subscription Search — 0 groups found, 0 added
+              - cell "0s" [ref=e1242]
+              - cell "1d ago" [ref=e1243]
+            - row "info Subscription Search Subscription Search — 0 groups found, 0 added 0s 1d ago" [ref=e1244] [cursor=pointer]:
+              - cell [ref=e1245]:
+                - generic "Completed" [ref=e1246]:
+                  - img [ref=e1248]
+              - cell "info" [ref=e1250]:
+                - generic [ref=e1251]: info
+              - cell "Subscription Search" [ref=e1252]:
+                - generic [ref=e1253]:
+                  - img [ref=e1254]
+                  - generic [ref=e1257]: Subscription Search
+              - cell "Subscription Search — 0 groups found, 0 added" [ref=e1258]:
+                - paragraph [ref=e1259]: Subscription Search — 0 groups found, 0 added
+              - cell "0s" [ref=e1260]
+              - cell "1d ago" [ref=e1261]
+            - row "info Subscription Search Subscription Search — 0 groups found, 0 added 0s 1d ago" [ref=e1262] [cursor=pointer]:
+              - cell [ref=e1263]:
+                - generic "Completed" [ref=e1264]:
+                  - img [ref=e1266]
+              - cell "info" [ref=e1268]:
+                - generic [ref=e1269]: info
+              - cell "Subscription Search" [ref=e1270]:
+                - generic [ref=e1271]:
+                  - img [ref=e1272]
+                  - generic [ref=e1275]: Subscription Search
+              - cell "Subscription Search — 0 groups found, 0 added" [ref=e1276]:
+                - paragraph [ref=e1277]: Subscription Search — 0 groups found, 0 added
+              - cell "0s" [ref=e1278]
+              - cell "1d ago" [ref=e1279]
+        - generic [ref=e1280]:
+          - paragraph [ref=e1281]: Showing 24 entries (auto-refresh every 10s)
+          - generic [ref=e1282]:
+            - button "Previous" [disabled]
+            - button "Next" [ref=e1283] [cursor=pointer]

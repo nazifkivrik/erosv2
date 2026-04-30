@@ -1,0 +1,67 @@
+- generic [ref=e2]:
+  - region "Notifications alt+T"
+  - alert [ref=e1]
+  - generic [ref=e27]:
+    - complementary [ref=e28]:
+      - link "Eros" [ref=e30] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e31]: Eros
+      - navigation [ref=e32]:
+        - link "Dashboard" [ref=e33] [cursor=pointer]:
+          - /url: /
+          - img [ref=e34]
+          - text: Dashboard
+        - link "Search" [ref=e39] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e40]
+          - text: Search
+        - link "Discovery" [ref=e43] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e44]
+          - text: Discovery
+        - link "Subscriptions" [ref=e47] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e48]
+          - text: Subscriptions
+        - link "Performers" [ref=e50] [cursor=pointer]:
+          - /url: /performers
+          - img [ref=e51]
+          - text: Performers
+        - link "Studios" [ref=e56] [cursor=pointer]:
+          - /url: /studios
+          - img [ref=e57]
+          - text: Studios
+        - link "Downloads" [ref=e61] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e62]
+          - text: Downloads
+        - link "Jobs" [ref=e65] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e66]
+          - text: Jobs
+        - link "Logs" [ref=e69] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e70]
+          - text: Logs
+        - link "Settings" [ref=e73] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e74]
+          - text: Settings
+      - button "Logout" [ref=e78] [cursor=pointer]:
+        - img [ref=e79]
+        - text: Logout
+    - main [ref=e82]:
+      - generic [ref=e431]:
+        - generic [ref=e432]:
+          - heading "Search" [level=1] [ref=e433]
+          - paragraph [ref=e434]: Search for performers and studios to subscribe
+        - generic [ref=e435]:
+          - img [ref=e436]
+          - textbox "Search performers or studios..." [active] [ref=e439]: Jade
+        - generic [ref=e440]:
+          - tablist [ref=e441]:
+            - tab "All" [selected] [ref=e442] [cursor=pointer]
+            - tab "Performers" [ref=e443] [cursor=pointer]
+            - tab "Studios" [ref=e444] [cursor=pointer]
+          - tabpanel "All" [ref=e445]:
+            - paragraph [ref=e451]: No results found

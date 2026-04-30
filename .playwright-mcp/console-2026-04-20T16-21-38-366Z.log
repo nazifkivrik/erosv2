@@ -1,0 +1,65 @@
+[    1377ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[    1482ms] [LOG] [HMR] connected @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[    1949ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:3000/login:0
+[   37612ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/stats:0
+[   37641ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   37644ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/recent-activity?limit=10:0
+[   38632ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/stats:0
+[   38661ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   38671ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/recent-activity?limit=10:0
+[   40702ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   41715ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   43732ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   44746ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   46762ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   47775ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   49793ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   50806ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   52825ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   53837ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   55853ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   56869ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   58887ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   59899ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   61915ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   63045ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   63340ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[   65125ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/dashboard/active-downloads?limit=5:0
+[   65396ms] [LOG] [Fast Refresh] done in 2057ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[   81334ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/service-connections:0
+[   82351ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/service-connections:0
+[  102670ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  106422ms] [LOG] [Fast Refresh] done in 3751ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  120917ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  122508ms] [LOG] [Fast Refresh] done in 1591ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  141805ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  144522ms] [LOG] [Fast Refresh] done in 2718ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[ 2349697ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/jobs:0
+[ 2350536ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=IlgKplGxsx_SydW0y-5xw' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js:59
+[ 2350701ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/jobs:0
+[ 2351540ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=IlgKplGxsx_SydW0y-5xw' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js:59
+[ 2352542ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=IlgKplGxsx_SydW0y-5xw' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js:59
+[ 2353546ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=IlgKplGxsx_SydW0y-5xw' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js:59
+[ 2354548ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=IlgKplGxsx_SydW0y-5xw' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js:59
+[ 2354696ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/jobs:0
+[ 2355699ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/jobs:0
+[ 2359552ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=IlgKplGxsx_SydW0y-5xw' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js:59
+[ 2359700ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/jobs:0
+[ 2360704ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/jobs:0
+[ 2364563ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=IlgKplGxsx_SydW0y-5xw' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js:59
+[ 2364695ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/jobs:0
+[ 2365698ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/jobs:0
+[ 2369583ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=IlgKplGxsx_SydW0y-5xw' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js:59
+[ 2369695ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/jobs:0
+[ 2370699ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/jobs:0
+[ 2374595ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=IlgKplGxsx_SydW0y-5xw' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js:59
+[ 2374695ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/jobs:0
+[ 2375699ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/jobs:0
+[ 2379623ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=IlgKplGxsx_SydW0y-5xw' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js:59
+[ 2379695ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/jobs:0
+[ 2380700ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/jobs:0
+[ 2385107ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=IlgKplGxsx_SydW0y-5xw' failed: Error during WebSocket handshake: net::ERR_CONNECTION_RESET @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js:59
+[ 2385110ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ http://localhost:3000/api/jobs:0
+[ 2386113ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/jobs:0
+[ 2389695ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/jobs:0
+[ 2390226ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=IlgKplGxsx_SydW0y-5xw' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js:59

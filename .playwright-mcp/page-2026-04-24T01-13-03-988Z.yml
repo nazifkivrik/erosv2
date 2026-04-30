@@ -1,0 +1,104 @@
+- generic [ref=e10]:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert [ref=e11]
+  - generic [ref=e12]:
+    - complementary [ref=e13]:
+      - link "Eros" [ref=e15] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e16]: Eros
+      - navigation [ref=e17]:
+        - link "Dashboard" [ref=e18] [cursor=pointer]:
+          - /url: /
+          - img [ref=e19]
+          - text: Dashboard
+        - link "Search" [ref=e24] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e25]
+          - text: Search
+        - link "Discovery" [ref=e28] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e29]
+          - text: Discovery
+        - link "Subscriptions" [active] [ref=e32] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e33]
+          - text: Subscriptions
+        - link "Performers" [ref=e35] [cursor=pointer]:
+          - /url: /performers
+          - img [ref=e36]
+          - text: Performers
+        - link "Studios" [ref=e41] [cursor=pointer]:
+          - /url: /studios
+          - img [ref=e42]
+          - text: Studios
+        - link "Downloads" [ref=e46] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e47]
+          - text: Downloads
+        - link "Jobs" [ref=e50] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e51]
+          - text: Jobs
+        - link "Logs" [ref=e54] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e55]
+          - text: Logs
+        - link "Settings" [ref=e58] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e59]
+          - text: Settings
+      - button "Logout" [ref=e63] [cursor=pointer]:
+        - img [ref=e64]
+        - text: Logout
+    - main [ref=e67]:
+      - generic [ref=e215]:
+        - generic [ref=e216]:
+          - heading "Subscriptions" [level=1] [ref=e217]
+          - paragraph [ref=e218]: Manage your performer and studio subscriptions
+        - generic [ref=e219]:
+          - generic [ref=e220]:
+            - img [ref=e221]
+            - textbox "Search subscriptions..." [ref=e224]
+          - tablist [ref=e226]:
+            - tab "All" [selected] [ref=e227] [cursor=pointer]
+            - tab "Active" [ref=e228] [cursor=pointer]
+            - tab "Paused" [ref=e229] [cursor=pointer]
+          - tablist [ref=e231]:
+            - tab "All Types" [selected] [ref=e232] [cursor=pointer]
+            - tab "Performers" [ref=e233] [cursor=pointer]
+            - tab "Studios" [ref=e234] [cursor=pointer]
+          - generic [ref=e235]:
+            - button [ref=e236] [cursor=pointer]:
+              - img [ref=e237]
+            - button [ref=e242] [cursor=pointer]:
+              - img [ref=e243]
+        - generic [ref=e245] [cursor=pointer]:
+          - img "Jade Harper" [ref=e248]
+          - generic [ref=e250]:
+            - generic [ref=e251]:
+              - heading "Jade Harper" [level=3] [ref=e252]
+              - generic [ref=e253]:
+                - img [ref=e254]
+                - generic [ref=e257]: performer
+            - generic [ref=e258]:
+              - generic [ref=e259]:
+                - generic [ref=e260]:
+                  - img [ref=e261]
+                  - text: Quality
+                - generic [ref=e263]: Default
+              - generic [ref=e264]:
+                - generic [ref=e265]:
+                  - img [ref=e266]
+                  - text: Last searched
+                - generic [ref=e269]: just now
+            - generic [ref=e270]:
+              - button "Pause" [ref=e271]:
+                - img [ref=e272]
+                - text: Pause
+              - button [ref=e275]:
+                - img [ref=e276]
+              - button "Details" [ref=e279]:
+                - text: Details
+                - img [ref=e280]

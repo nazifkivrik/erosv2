@@ -1,0 +1,180 @@
+[   43857ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[   44281ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/0e-u_react-dom_0037m-m._.js:15305
+[   45661ms] Error: ./apps/web/src/app/login
+You cannot have two parallel pages that resolve to the same path. Please check /(auth)/login and /login.
+
+    at Object.getCompilationErrors (file:///home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1175:55)
+    at DevBundlerService.getCompilationError (file:///home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/server/dev/next-dev-server.js:719:42)
+    at DevServer.findPageComponents (file:///home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/server/dev/next-dev-server.js:689:43)
+    at async DevServer.renderErrorToResponseImpl (file:///home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/server/base-server.js:1745:26)
+[   44733ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:1380
+[   44868ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/favicon.ico:0
+[   44937ms] [ERROR] ./apps/web/src/app/login
+You cannot have two parallel pages that resolve to the same path. Please check /(auth)/login and /login. @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:2099
+[   44937ms] [ERROR] ./apps/web/src/app/setup
+You cannot have two parallel pages that resolve to the same path. Please check /(auth)/setup and /setup. @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:2099
+[   44938ms] [ERROR] ./node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/build/templates/pages.js:1:1
+Module not found: Can't resolve 'next/dist/esm/server/route-modules/pages/module.compiled'
+Unable to watch /home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages
+
+Caused by:
+- OS file watch limit reached. about ["/home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages"]
+
+Debug info:
+- Execution of <ModuleAssetContext as AssetContext>::resolve_asset failed
+- Execution of resolve failed
+- Execution of resolve_internal failed
+- Execution of *ResolveResult::is_unresolvable failed
+- Execution of *ResolveResult::with_replaced_request_key_pattern failed
+- Execution of resolve_internal failed
+- Execution of *ResolveResult::is_unresolvable failed
+- Execution of *ResolveResult::with_replaced_request_key failed
+- Execution of resolve_into_package failed
+- Execution of read_matches failed
+- Execution of <DiskFileSystem as FileSystem>::raw_read_dir failed
+- Unable to watch /home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages
+- OS file watch limit reached. about ["/home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages"]
+Import map: aliased to module 'next' with subpath '/dist/esm/server/route-modules/pages/module.compiled' inside of [project]/apps/web
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:2099
+[   44938ms] [ERROR] ./node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/build/templates/pages.js:9:1
+Module not found: Can't resolve 'next/dist/esm/server/route-modules/pages/pages-handler'
+Unable to watch /home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages
+
+Caused by:
+- OS file watch limit reached. about ["/home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages"]
+
+Debug info:
+- Execution of <ModuleAssetContext as AssetContext>::resolve_asset failed
+- Execution of resolve failed
+- Execution of resolve_internal failed
+- Execution of *ResolveResult::is_unresolvable failed
+- Execution of *ResolveResult::with_replaced_request_key_pattern failed
+- Execution of resolve_internal failed
+- Execution of *ResolveResult::is_unresolvable failed
+- Execution of *ResolveResult::with_replaced_request_key failed
+- Execution of resolve_into_package failed
+- Execution of read_matches failed
+- Execution of <DiskFileSystem as FileSystem>::raw_read_dir failed
+- Unable to watch /home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages
+- OS file watch limit reached. about ["/home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages"]
+Import map: aliased to module 'next' with subpath '/dist/esm/server/route-modules/pages/pages-handler' inside of [project]/apps/web
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:2099
+[   45000ms] [ERROR] ./apps/web/src/app/login
+You cannot have two parallel pages that resolve to the same path. Please check /(auth)/login and /login. @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:2099
+[   45000ms] [ERROR] ./apps/web/src/app/setup
+You cannot have two parallel pages that resolve to the same path. Please check /(auth)/setup and /setup. @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:2099
+[   45001ms] [ERROR] ./node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/build/templates/pages.js:1:1
+Module not found: Can't resolve 'next/dist/esm/server/route-modules/pages/module.compiled'
+Unable to watch /home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages
+
+Caused by:
+- OS file watch limit reached. about ["/home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages"]
+
+Debug info:
+- Execution of <ModuleAssetContext as AssetContext>::resolve_asset failed
+- Execution of resolve failed
+- Execution of resolve_internal failed
+- Execution of *ResolveResult::is_unresolvable failed
+- Execution of *ResolveResult::with_replaced_request_key_pattern failed
+- Execution of resolve_internal failed
+- Execution of *ResolveResult::is_unresolvable failed
+- Execution of *ResolveResult::with_replaced_request_key failed
+- Execution of resolve_into_package failed
+- Execution of read_matches failed
+- Execution of <DiskFileSystem as FileSystem>::raw_read_dir failed
+- Unable to watch /home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages
+- OS file watch limit reached. about ["/home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages"]
+Import map: aliased to module 'next' with subpath '/dist/esm/server/route-modules/pages/module.compiled' inside of [project]/apps/web
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:2099
+[   45001ms] [ERROR] ./node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/build/templates/pages.js:9:1
+Module not found: Can't resolve 'next/dist/esm/server/route-modules/pages/pages-handler'
+Unable to watch /home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages
+
+Caused by:
+- OS file watch limit reached. about ["/home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages"]
+
+Debug info:
+- Execution of <ModuleAssetContext as AssetContext>::resolve_asset failed
+- Execution of resolve failed
+- Execution of resolve_internal failed
+- Execution of *ResolveResult::is_unresolvable failed
+- Execution of *ResolveResult::with_replaced_request_key_pattern failed
+- Execution of resolve_internal failed
+- Execution of *ResolveResult::is_unresolvable failed
+- Execution of *ResolveResult::with_replaced_request_key failed
+- Execution of resolve_into_package failed
+- Execution of read_matches failed
+- Execution of <DiskFileSystem as FileSystem>::raw_read_dir failed
+- Unable to watch /home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages
+- OS file watch limit reached. about ["/home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages"]
+Import map: aliased to module 'next' with subpath '/dist/esm/server/route-modules/pages/pages-handler' inside of [project]/apps/web
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:2099
+[   45052ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:1380
+[   45135ms] [ERROR] ./apps/web/src/app/login
+You cannot have two parallel pages that resolve to the same path. Please check /(auth)/login and /login. @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:2099
+[   45135ms] [ERROR] ./apps/web/src/app/setup
+You cannot have two parallel pages that resolve to the same path. Please check /(auth)/setup and /setup. @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:2099
+[   45135ms] [ERROR] ./node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/build/templates/pages.js:1:1
+Module not found: Can't resolve 'next/dist/esm/server/route-modules/pages/module.compiled'
+Unable to watch /home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages
+
+Caused by:
+- OS file watch limit reached. about ["/home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages"]
+
+Debug info:
+- Execution of <ModuleAssetContext as AssetContext>::resolve_asset failed
+- Execution of resolve failed
+- Execution of resolve_internal failed
+- Execution of *ResolveResult::is_unresolvable failed
+- Execution of *ResolveResult::with_replaced_request_key_pattern failed
+- Execution of resolve_internal failed
+- Execution of *ResolveResult::is_unresolvable failed
+- Execution of *ResolveResult::with_replaced_request_key failed
+- Execution of resolve_into_package failed
+- Execution of read_matches failed
+- Execution of <DiskFileSystem as FileSystem>::raw_read_dir failed
+- Unable to watch /home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages
+- OS file watch limit reached. about ["/home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages"]
+Import map: aliased to module 'next' with subpath '/dist/esm/server/route-modules/pages/module.compiled' inside of [project]/apps/web
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:2099
+[   45135ms] [ERROR] ./node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/build/templates/pages.js:9:1
+Module not found: Can't resolve 'next/dist/esm/server/route-modules/pages/pages-handler'
+Unable to watch /home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages
+
+Caused by:
+- OS file watch limit reached. about ["/home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages"]
+
+Debug info:
+- Execution of <ModuleAssetContext as AssetContext>::resolve_asset failed
+- Execution of resolve failed
+- Execution of resolve_internal failed
+- Execution of *ResolveResult::is_unresolvable failed
+- Execution of *ResolveResult::with_replaced_request_key_pattern failed
+- Execution of resolve_internal failed
+- Execution of *ResolveResult::is_unresolvable failed
+- Execution of *ResolveResult::with_replaced_request_key failed
+- Execution of resolve_into_package failed
+- Execution of read_matches failed
+- Execution of <DiskFileSystem as FileSystem>::raw_read_dir failed
+- Unable to watch /home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages
+- OS file watch limit reached. about ["/home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/esm/server/route-modules/pages"]
+Import map: aliased to module 'next' with subpath '/dist/esm/server/route-modules/pages/pages-handler' inside of [project]/apps/web
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:2099
+[  120118ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/0p91_next_dist_client_10k-4.3._.js:2342
+[  121122ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/0p91_next_dist_client_10k-4.3._.js:2342
+[  122125ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/0p91_next_dist_client_10k-4.3._.js:2342
+[  123128ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/0p91_next_dist_client_10k-4.3._.js:2342
+[  124131ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/0p91_next_dist_client_10k-4.3._.js:2342
+[  129133ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/0p91_next_dist_client_10k-4.3._.js:2342
+[  134136ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/0p91_next_dist_client_10k-4.3._.js:2342
+[  139141ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/0p91_next_dist_client_10k-4.3._.js:2342
+[  144144ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/0p91_next_dist_client_10k-4.3._.js:2342
+[  150302ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:1380
+[  150306ms] [LOG] [Fast Refresh] done in 105354ms @ http://localhost:3000/_next/static/chunks/0p91_next_dist_0vfw32p._.js:1380

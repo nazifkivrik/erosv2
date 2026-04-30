@@ -1,0 +1,107 @@
+[    1254ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[    1354ms] [LOG] [HMR] connected @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[   52638ms] [ERROR] Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `TableBody`.  It was passed a child from LogsView. @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[  194518ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  195524ms] [ERROR] ./src/features/logs/components/logs-view.tsx
+Error:   × Expected '</', got ':'
+     ╭─[/home/nazif/CodeServer/erosv2/apps/web/src/features/logs/components/logs-view.tsx:161:1]
+ 158 │       )}
+ 159 │ 
+ 160 │       {/* Subscription search results */}
+ 161 │       const resultData = log.result as { results?: Array<{ subscriptionId: number; groupsFound: number; groupsAdded: number; errors: string[] }>; summary?: { totalFound: number; totalAdded: number } } | null
+     ·                                                  ─
+ 162 │       if (log.jobType === 'subscription_search' && resultData?.results) {
+ 163 │         return (
+ 164 │           <div className="space-y-2">
+     ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/features/logs/components/logs-view.tsx
+./src/app/(dashboard)/logs/page.tsx @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[  209193ms] [LOG] [Fast Refresh] done in 14676ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  214674ms] [LOG] [Fast Refresh] done in 20158ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  215583ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  217290ms] [ERROR] ./src/features/logs/components/logs-view.tsx
+Error:   × Expected '</', got ':'
+     ╭─[/home/nazif/CodeServer/erosv2/apps/web/src/features/logs/components/logs-view.tsx:161:1]
+ 158 │       )}
+ 159 │ 
+ 160 │       {/* Subscription search results */}
+ 161 │       const resultData = log.result as { results?: Array<{ subscriptionId: number; groupsFound: number; groupsAdded: number; errors: string[] }>; summary?: { totalFound: number; totalAdded: number } } | null
+     ·                                                  ─
+ 162 │       if (log.jobType === 'subscription_search' && resultData?.results) {
+ 163 │         return (
+ 164 │           <div className="space-y-2">
+     ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/features/logs/components/logs-view.tsx
+./src/app/(dashboard)/logs/page.tsx @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[  220454ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/logs?_rsc=jwwxj:0
+[  220485ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/logs?_rsc=jwwxj:0
+[  220559ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/logs?_rsc=jwwxj:0
+[  220639ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/logs:0
+[  221652ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/react-dom@19.2.5_react@19.2.5/node_modules/react-dom/cjs/react-dom-client.development.js:28004
+[  222505ms] ModuleBuildError: Module build failed (from ../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error:   × Expected '</', got ':'
+     ╭─[/home/nazif/CodeServer/erosv2/apps/web/src/features/logs/components/logs-view.tsx:161:1]
+ 158 │       )}
+ 159 │ 
+ 160 │       {/* Subscription search results */}
+ 161 │       const resultData = log.result as { results?: Array<{ subscriptionId: number; groupsFound: number; groupsAdded: number; errors: string[] }>; summary?: { totalFound: number; totalAdded: number } } | null
+     ·                                                  ─
+ 162 │       if (log.jobType === 'subscription_search' && resultData?.results) {
+ 163 │         return (
+ 164 │           <div className="space-y-2">
+     ╰────
+
+
+Caused by:
+    Syntax Error
+    at processResult (file:///home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/compiled/webpack/bundle5.js:29:407096)
+    at <unknown> (file:///home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/compiled/webpack/bundle5.js:29:408891)
+    at <unknown> (file:///home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:8645)
+    at <unknown> (file:///home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:5019)
+    at r.callback (file:///home/nazif/CodeServer/erosv2/node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:4039)
+[  221906ms] [LOG] [HMR] connected @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  221915ms] [ERROR] ./src/features/logs/components/logs-view.tsx
+Error:   × Expected '</', got ':'
+     ╭─[/home/nazif/CodeServer/erosv2/apps/web/src/features/logs/components/logs-view.tsx:161:1]
+ 158 │       )}
+ 159 │ 
+ 160 │       {/* Subscription search results */}
+ 161 │       const resultData = log.result as { results?: Array<{ subscriptionId: number; groupsFound: number; groupsAdded: number; errors: string[] }>; summary?: { totalFound: number; totalAdded: number } } | null
+     ·                                                  ─
+ 162 │       if (log.jobType === 'subscription_search' && resultData?.results) {
+ 163 │         return (
+ 164 │           <div className="space-y-2">
+     ╰────
+
+Caused by:
+    Syntax Error @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/userspace/pages/pages-dev-overlay-setup.js:70
+[  250195ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  250278ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/static/webpack/d13e7cf40f71218e.webpack.hot-update.json:0
+[  250279ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  252489ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/static/webpack/d13e7cf40f71218e.webpack.hot-update.json:0
+[  252489ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  252561ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  253774ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ webpack-internal:///(pages-dir-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  255315ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  255461ms] [LOG] [HMR] connected @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  256405ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27
+[  257694ms] [LOG] [Fast Refresh] done in 1289ms @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@16.2.4_react-dom@19.2.5_react@19.2.5__react@19.2.5/node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:27

@@ -1,0 +1,183 @@
+- generic [active] [ref=e1]:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e20] [cursor=pointer]:
+    - img [ref=e21]
+  - alert [ref=e24]
+  - generic [ref=e25]:
+    - complementary [ref=e26]:
+      - link "Eros" [ref=e28] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e29]: Eros
+      - navigation [ref=e30]:
+        - link "Dashboard" [ref=e31] [cursor=pointer]:
+          - /url: /
+          - img [ref=e32]
+          - text: Dashboard
+        - link "Search" [ref=e37] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e38]
+          - text: Search
+        - link "Discovery" [ref=e41] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e42]
+          - text: Discovery
+        - link "Subscriptions" [ref=e45] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e46]
+          - text: Subscriptions
+        - link "Performers" [ref=e48] [cursor=pointer]:
+          - /url: /performers
+          - img [ref=e49]
+          - text: Performers
+        - link "Studios" [ref=e54] [cursor=pointer]:
+          - /url: /studios
+          - img [ref=e55]
+          - text: Studios
+        - link "Downloads" [ref=e59] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e60]
+          - text: Downloads
+        - link "Jobs" [ref=e63] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e64]
+          - text: Jobs
+        - link "Logs" [ref=e67] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e68]
+          - text: Logs
+        - link "Settings" [ref=e71] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e72]
+          - text: Settings
+      - button "Logout" [ref=e76] [cursor=pointer]:
+        - img [ref=e77]
+        - text: Logout
+    - main [ref=e80]:
+      - generic [ref=e81]:
+        - generic [ref=e82]:
+          - heading "Dashboard" [level=1] [ref=e83]
+          - paragraph [ref=e84]: Overview of your Eros system
+        - generic [ref=e85]:
+          - generic [ref=e86]:
+            - generic [ref=e87]:
+              - heading "Total Scenes" [level=3] [ref=e88]
+              - img [ref=e89]
+            - generic [ref=e92]: "21"
+          - generic [ref=e93]:
+            - generic [ref=e94]:
+              - heading "Active Subscriptions" [level=3] [ref=e95]
+              - img [ref=e96]
+            - generic [ref=e99]: "1"
+          - generic [ref=e100]:
+            - generic [ref=e101]:
+              - heading "Active Downloads" [level=3] [ref=e102]
+              - img [ref=e103]
+            - generic [ref=e107]: "21"
+          - generic [ref=e108]:
+            - generic [ref=e109]:
+              - heading "System Status" [level=3] [ref=e110]
+              - img [ref=e111]
+            - generic [ref=e114]: healthy
+        - generic [ref=e115]:
+          - generic [ref=e116]:
+            - generic [ref=e117]:
+              - heading "Active Downloads" [level=3] [ref=e118]
+              - link "View all" [ref=e119] [cursor=pointer]:
+                - /url: /downloads
+            - generic [ref=e120]:
+              - generic [ref=e121]:
+                - generic [ref=e122]:
+                  - generic [ref=e123]: FantasyPOV 25 06 19 Jade Harper XXX 2160p MP4-WRB [XC]
+                  - generic [ref=e124]: queued
+                - generic [ref=e127]: 0%
+                - generic [ref=e128]:
+                  - generic [ref=e129]: 0 B/s
+                  - generic [ref=e130]: "ETA: 2400h 0m"
+              - generic [ref=e131]:
+                - generic [ref=e132]:
+                  - generic [ref=e133]: OnlyFans 2025 Manuel Ferrara Jade Harper XXX 720p-XLeech.mp4
+                  - generic [ref=e134]: queued
+                - generic [ref=e137]: 0%
+                - generic [ref=e138]:
+                  - generic [ref=e139]: 0 B/s
+                  - generic [ref=e140]: "ETA: 2400h 0m"
+              - generic [ref=e141]:
+                - generic [ref=e142]:
+                  - generic [ref=e143]: OnlyFans 26 03 01 Jade Harper Busty Beach Vibes With Jade XXX V
+                  - generic [ref=e144]: queued
+                - generic [ref=e147]: 0%
+                - generic [ref=e148]:
+                  - generic [ref=e149]: 0 B/s
+                  - generic [ref=e150]: "ETA: 2400h 0m"
+              - generic [ref=e151]:
+                - generic [ref=e152]:
+                  - generic [ref=e153]: OnlyFans 25 07 19 Jade Harper Aka Jade Hutchison XXX 1080p MP4-
+                  - generic [ref=e154]: queued
+                - generic [ref=e157]: 0%
+                - generic [ref=e158]:
+                  - generic [ref=e159]: 0 B/s
+                  - generic [ref=e160]: "ETA: 2400h 0m"
+              - generic [ref=e161]:
+                - generic [ref=e162]:
+                  - generic [ref=e163]: Jade Harper, Violet Grey - Bisexual Aussie Roommates Share A Huge Creampie 2160p
+                  - generic [ref=e164]: queued
+                - generic [ref=e167]: 0%
+                - generic [ref=e168]:
+                  - generic [ref=e169]: 0 B/s
+                  - generic [ref=e170]: "ETA: 2400h 0m"
+          - generic [ref=e171]:
+            - generic [ref=e172]:
+              - heading "Recent Activity" [level=3] [ref=e173]
+              - link "View all" [ref=e174] [cursor=pointer]:
+                - /url: /logs
+            - generic [ref=e175]:
+              - generic [ref=e176]:
+                - img [ref=e177]
+                - generic [ref=e179]:
+                  - paragraph [ref=e180]: "Torrent monitor: 1 items processed"
+                  - paragraph [ref=e181]: just now
+              - generic [ref=e182]:
+                - img [ref=e183]
+                - generic [ref=e185]:
+                  - paragraph [ref=e186]: "Torrent monitor: 1 items processed"
+                  - paragraph [ref=e187]: 1h ago
+              - generic [ref=e188]:
+                - img [ref=e189]
+                - generic [ref=e191]:
+                  - paragraph [ref=e192]: "Torrent monitor: 1 items processed"
+                  - paragraph [ref=e193]: 1h ago
+              - generic [ref=e194]:
+                - img [ref=e195]
+                - generic [ref=e197]:
+                  - paragraph [ref=e198]: "Torrent monitor: 1 items processed"
+                  - paragraph [ref=e199]: 1h ago
+              - generic [ref=e200]:
+                - img [ref=e201]
+                - generic [ref=e203]:
+                  - paragraph [ref=e204]: "Torrent monitor: 1 items processed"
+                  - paragraph [ref=e205]: 1h ago
+              - generic [ref=e206]:
+                - img [ref=e207]
+                - generic [ref=e209]:
+                  - paragraph [ref=e210]: "Torrent monitor: 0 items processed"
+                  - paragraph [ref=e211]: 5h ago
+              - generic [ref=e212]:
+                - img [ref=e213]
+                - generic [ref=e215]:
+                  - paragraph [ref=e216]: "Search completed: 0 items processed"
+                  - paragraph [ref=e217]: 5h ago
+              - generic [ref=e218]:
+                - img [ref=e219]
+                - generic [ref=e221]:
+                  - paragraph [ref=e222]: "Torrent monitor: 1 items processed"
+                  - paragraph [ref=e223]: 5h ago
+              - generic [ref=e224]:
+                - img [ref=e225]
+                - generic [ref=e227]:
+                  - paragraph [ref=e228]: "Torrent monitor: 1 items processed"
+                  - paragraph [ref=e229]: 5h ago
+              - generic [ref=e230]:
+                - img [ref=e231]
+                - generic [ref=e233]:
+                  - paragraph [ref=e234]: "Torrent monitor: 1 items processed"
+                  - paragraph [ref=e235]: 5h ago

@@ -1,0 +1,145 @@
+- generic:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert
+  - generic:
+    - complementary:
+      - generic:
+        - link:
+          - /url: /
+          - generic: Eros
+      - navigation:
+        - link:
+          - /url: /
+          - img
+          - text: Dashboard
+        - link:
+          - /url: /search
+          - img
+          - text: Search
+        - link:
+          - /url: /discovery
+          - img
+          - text: Discovery
+        - link:
+          - /url: /subscriptions
+          - img
+          - text: Subscriptions
+        - link:
+          - /url: /downloads
+          - img
+          - text: Downloads
+        - link:
+          - /url: /jobs
+          - img
+          - text: Jobs
+        - link:
+          - /url: /logs
+          - img
+          - text: Logs
+        - link:
+          - /url: /settings
+          - img
+          - text: Settings
+      - generic:
+        - button:
+          - img
+          - text: Logout
+    - main:
+      - generic:
+        - generic:
+          - heading [level=1]: Subscriptions
+          - paragraph: Manage your performer and studio subscriptions
+        - generic:
+          - generic:
+            - img
+            - textbox:
+              - /placeholder: Search subscriptions...
+          - generic:
+            - tablist:
+              - tab [selected]: All
+              - tab: Active
+              - tab: Paused
+          - generic:
+            - tablist:
+              - tab [selected]: All Types
+              - tab: Performers
+              - tab: Studios
+          - generic:
+            - button:
+              - img
+            - button:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+            - generic:
+              - generic:
+                - heading [level=3]: Jade Harper
+                - generic:
+                  - img
+                  - generic: performer
+              - generic:
+                - generic:
+                  - generic:
+                    - img
+                    - text: Quality
+                  - generic: HD Preferred
+                - generic:
+                  - generic:
+                    - img
+                    - text: Last searched
+                  - generic: just now
+              - generic:
+                - button:
+                  - img
+                  - text: Pause
+                - button:
+                  - img
+                - button:
+                  - text: Details
+                  - img
+  - dialog "Jade Harper Jade Harper active Performer" [ref=e125]:
+    - generic [ref=e126]:
+      - heading "Jade Harper Jade Harper active Performer" [level=2] [ref=e127]:
+        - img "Jade Harper" [ref=e129]
+        - generic [ref=e130]:
+          - text: Jade Harper
+          - generic [ref=e131]:
+            - generic [ref=e132]: active
+            - generic [ref=e133]:
+              - img [ref=e134]
+              - text: Performer
+      - paragraph [ref=e137]: Subscription details and actions
+    - generic [ref=e139]:
+      - generic [ref=e140]:
+        - img [ref=e141]
+        - generic [ref=e144]: "Last searched:"
+        - generic [ref=e145]: just now
+      - generic [ref=e146]:
+        - img [ref=e147]
+        - generic [ref=e149]: "Subscribed:"
+        - generic [ref=e150]: 4/23/2026
+      - generic [ref=e151]:
+        - generic [ref=e152]:
+          - img [ref=e153]
+          - text: Quality Profile
+        - combobox "Quality Profile" [ref=e156] [cursor=pointer]:
+          - generic: HD Preferred
+          - img [ref=e157]
+    - generic [ref=e159]:
+      - button "Pause" [active] [ref=e161] [cursor=pointer]:
+        - img [ref=e162]
+        - text: Pause
+      - generic [ref=e165]:
+        - link "Details" [ref=e166] [cursor=pointer]:
+          - /url: /subscriptions/5
+          - img [ref=e167]
+          - text: Details
+        - button [ref=e171] [cursor=pointer]:
+          - img [ref=e172]
+    - button "Close" [ref=e175] [cursor=pointer]:
+      - img [ref=e176]
+      - generic [ref=e179]: Close

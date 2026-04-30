@@ -1,0 +1,212 @@
+- generic [ref=e10]:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert [ref=e11]
+  - generic [ref=e26]:
+    - complementary [ref=e27]:
+      - link "Eros" [ref=e29] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e30]: Eros
+      - navigation [ref=e31]:
+        - link "Dashboard" [ref=e32] [cursor=pointer]:
+          - /url: /
+          - img [ref=e33]
+          - text: Dashboard
+        - link "Search" [ref=e38] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e39]
+          - text: Search
+        - link "Discovery" [ref=e42] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e43]
+          - text: Discovery
+        - link "Subscriptions" [ref=e46] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e47]
+          - text: Subscriptions
+        - link "Performers" [ref=e49] [cursor=pointer]:
+          - /url: /performers
+          - img [ref=e50]
+          - text: Performers
+        - link "Studios" [ref=e55] [cursor=pointer]:
+          - /url: /studios
+          - img [ref=e56]
+          - text: Studios
+        - link "Downloads" [ref=e60] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e61]
+          - text: Downloads
+        - link "Jobs" [ref=e64] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e65]
+          - text: Jobs
+        - link "Logs" [ref=e68] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e69]
+          - text: Logs
+        - link "Settings" [ref=e72] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e73]
+          - text: Settings
+      - button "Logout" [ref=e77] [cursor=pointer]:
+        - img [ref=e78]
+        - text: Logout
+    - main [ref=e81]:
+      - generic [ref=e227]:
+        - generic [ref=e228]:
+          - heading "Settings" [level=1] [ref=e229]
+          - paragraph [ref=e230]: Configure your Eros application
+        - generic [ref=e231]:
+          - tablist [ref=e232]:
+            - tab "General" [ref=e233] [cursor=pointer]:
+              - img [ref=e234]
+              - text: General
+            - tab "Services" [ref=e237] [cursor=pointer]:
+              - img [ref=e238]
+              - text: Services
+            - tab "Quality" [ref=e241] [cursor=pointer]:
+              - img [ref=e242]
+              - text: Quality
+            - tab "Download Paths" [ref=e244] [cursor=pointer]:
+              - img [ref=e245]
+              - text: Download Paths
+            - tab "Torrent" [ref=e247] [cursor=pointer]:
+              - img [ref=e248]
+              - text: Torrent
+            - tab "Matching" [selected] [ref=e251] [cursor=pointer]:
+              - img [ref=e252]
+              - text: Matching
+            - tab "Jobs" [ref=e254] [cursor=pointer]:
+              - img [ref=e255]
+              - text: Jobs
+            - tab "File Mgmt" [ref=e258] [cursor=pointer]:
+              - img [ref=e259]
+              - text: File Mgmt
+          - tabpanel "Matching" [ref=e287]:
+            - generic [ref=e288]:
+              - generic [ref=e289]:
+                - generic [ref=e291] [cursor=pointer]:
+                  - generic [ref=e292]:
+                    - img [ref=e293]
+                    - generic [ref=e296]:
+                      - heading "Eşleştirme Rehberi" [level=3] [ref=e297]
+                      - paragraph [ref=e298]: Hangi yöntemi ne zaman seçmelisiniz?
+                  - img [ref=e428]
+                - generic [ref=e430]:
+                  - generic [ref=e431]:
+                    - paragraph [ref=e432]: Nasıl Çalışır?
+                    - paragraph [ref=e433]: Prowlarr'dan gelen torrent sonuçları önce spam ve ilgisiz içeriklere karşı filtrelenir. Sonra kalan sonuçlar gruplandırılır (veya gruplandırılmaz) ve en iyi torrent seçilerek sahneye dönüştürülür. Bu sayfa, gruplandırma ve seçim aşamasının nasıl çalışacağını belirler.
+                  - generic [ref=e434]:
+                    - generic [ref=e435]:
+                      - generic [ref=e436]:
+                        - img [ref=e437]
+                        - paragraph [ref=e439]: Metin Tabanlı
+                      - generic [ref=e440]:
+                        - paragraph [ref=e441]: "Algoritma: Jaccard kelime benzerliği"
+                        - paragraph [ref=e442]: AI gerekmez — CPU only, anında çalışır
+                        - paragraph [ref=e443]: "Gruplama: Aynı içeriğe sahip torrentleri bulur"
+                        - paragraph [ref=e444]: "Seçim: Kalite → seeder → boyut sıralaması"
+                      - generic [ref=e445]: ✅ Düşük kaynaklı sistemler
+                      - generic [ref=e446]: ⚠️ Benzer ama farklı yazılımları kaçırabilir ("Scene.Title.1080p" vs "Scene Title 1080p")
+                    - generic [ref=e447]:
+                      - generic [ref=e448]: ÖNERİLEN
+                      - paragraph [ref=e459]: Semantic (Embedding)
+                      - generic [ref=e460]:
+                        - paragraph [ref=e461]: "Algoritma: Vektör benzerliği (cosine)"
+                        - paragraph [ref=e462]: İlk çalıştırmada model indirilir (22–418MB)
+                        - paragraph [ref=e463]: "Gruplama: Anlamsal olarak aynı içeriği bulur"
+                        - paragraph [ref=e464]: "Seçim: Kalite → seeder → boyut sıralaması"
+                      - generic [ref=e465]: ✅ Farklı yazımları yakalar (en iyi denge)
+                      - generic [ref=e466]: ⚠️ İlk çalıştırmada model indirme süresi
+                    - generic [ref=e467]:
+                      - generic [ref=e468]:
+                        - img [ref=e469]
+                        - paragraph [ref=e471]: LLM Seçimi
+                      - generic [ref=e472]:
+                        - paragraph [ref=e473]: "Algoritma: Büyük dil modeli karar verir"
+                        - paragraph [ref=e474]: Gruplama yapılmaz — tüm sonuçlar tek liste
+                        - paragraph [ref=e475]: "Seçim: AI kalite profilini + seeder/boyutu değerlendirir"
+                        - paragraph [ref=e476]: Yerel veya bulut modeller desteklenir
+                      - generic [ref=e477]: ✅ En akıllı seçim, kalite profiline en uygun torrenti bulur
+                      - generic [ref=e478]: "⚠️ Yavaş (yerel: saniyeler, bulut: API maliyeti)"
+                  - generic [ref=e479]:
+                    - paragraph [ref=e480]: Benzerlik Eşiği Nedir?
+                    - paragraph [ref=e481]: İki torrent başlığının "aynı sahneye ait" sayılması için gereken benzerlik skoru (0.0 — 1.0 arası).
+                    - generic [ref=e482]:
+                      - generic [ref=e483]: "Düşük eşik (0.2–0.4): Gevşek eşleştirme. Farklı yazımları yakalar ama yanlış gruplar oluşabilir."
+                      - generic [ref=e484]: "Önerilen (0.40–0.55): Dengeli. Çoğu durumda en iyi sonucu verir."
+                      - generic [ref=e485]: "Yüksek eşik (0.6–0.9): Sıkı eşleştirme. Yalnızca neredeyse aynı başlıkları gruplar."
+                  - generic [ref=e486]:
+                    - paragraph [ref=e487]: LLM Sağlayıcı Karşılaştırması
+                    - table [ref=e489]:
+                      - rowgroup [ref=e490]:
+                        - row "Sağlayıcı Maliyet Hız Gereksinim" [ref=e491]:
+                          - columnheader "Sağlayıcı" [ref=e492]
+                          - columnheader "Maliyet" [ref=e493]
+                          - columnheader "Hız" [ref=e494]
+                          - columnheader "Gereksinim" [ref=e495]
+                      - rowgroup [ref=e496]:
+                        - row "Yerel (HuggingFace) Ücretsiz Yavaş–Orta 77MB–1.1GB RAM" [ref=e497]:
+                          - cell "Yerel (HuggingFace)" [ref=e498]
+                          - cell "Ücretsiz" [ref=e499]
+                          - cell "Yavaş–Orta" [ref=e500]
+                          - cell "77MB–1.1GB RAM" [ref=e501]
+                        - row "Ollama Ücretsiz Orta–Hızlı Ollama kurulumu + model indirme" [ref=e502]:
+                          - cell "Ollama" [ref=e503]
+                          - cell "Ücretsiz" [ref=e504]
+                          - cell "Orta–Hızlı" [ref=e505]
+                          - cell "Ollama kurulumu + model indirme" [ref=e506]
+                        - row "OpenAI Kullanıma göre Hızlı API anahtarı" [ref=e507]:
+                          - cell "OpenAI" [ref=e508]
+                          - cell "Kullanıma göre" [ref=e509]
+                          - cell "Hızlı" [ref=e510]
+                          - cell "API anahtarı" [ref=e511]
+                        - row "Google Gemini Ücretsiz katman var Hızlı API anahtarı" [ref=e512]:
+                          - cell "Google Gemini" [ref=e513]
+                          - cell "Ücretsiz katman var" [ref=e514]
+                          - cell "Hızlı" [ref=e515]
+                          - cell "API anahtarı" [ref=e516]
+              - generic [ref=e301]:
+                - generic [ref=e302]:
+                  - heading "Eşleştirme Yöntemi" [level=3] [ref=e303]
+                  - paragraph [ref=e304]: Torrent eşleştirme ve seçim yöntemini belirleyin
+                - generic [ref=e306]:
+                  - button "Metin Tabanlı Jaccard benzerliği ile gruplama. AI gerekmez." [active] [ref=e307] [cursor=pointer]:
+                    - img [ref=e308]
+                    - generic [ref=e310]:
+                      - paragraph [ref=e311]: Metin Tabanlı
+                      - paragraph [ref=e312]: Jaccard benzerliği ile gruplama. AI gerekmez.
+                  - button "Semantic Embedding ile akıllı gruplama. Daha doğru sonuçlar." [ref=e313] [cursor=pointer]:
+                    - img [ref=e314]
+                    - generic [ref=e324]:
+                      - paragraph [ref=e325]: Semantic
+                      - paragraph [ref=e326]: Embedding ile akıllı gruplama. Daha doğru sonuçlar.
+                  - button "LLM Seçimi AI ile en iyi torrenti seçer. Gruplama yapılmaz." [ref=e327] [cursor=pointer]:
+                    - img [ref=e328]
+                    - generic [ref=e330]:
+                      - paragraph [ref=e331]: LLM Seçimi
+                      - paragraph [ref=e332]: AI ile en iyi torrenti seçer. Gruplama yapılmaz.
+              - generic [ref=e523]:
+                - generic [ref=e524]:
+                  - img [ref=e525]
+                  - generic [ref=e528]:
+                    - heading "Gruplama Ayarları" [level=3] [ref=e529]
+                    - paragraph [ref=e530]: Jaccard metin benzerliği parametreleri
+                - generic [ref=e531]:
+                  - generic [ref=e532]:
+                    - generic [ref=e533]:
+                      - generic [ref=e534]: Metin Benzerlik Eşiği (Jaccard)
+                      - generic [ref=e535]: "0.40"
+                    - slider [ref=e536]: "0.4"
+                    - paragraph [ref=e537]: Düşük = gevşek eşleştirme (fazla grup), Yüksek = sıkı eşleştirme (az grup)
+                  - generic [ref=e538]:
+                    - generic [ref=e539]:
+                      - text: Min Grup Boyutu
+                      - spinbutton [ref=e540]: "2"
+                      - paragraph [ref=e541]: Bir sahne oluşturmak için gereken minimum torrent sayısı
+                    - generic [ref=e542]:
+                      - text: Arama Limiti
+                      - spinbutton [ref=e543]: "100"
+                      - paragraph [ref=e544]: Arama başına maksimum sonuç sayısı
+              - button "Kaydet" [ref=e361] [cursor=pointer]

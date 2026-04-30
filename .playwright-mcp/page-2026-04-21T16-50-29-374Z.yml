@@ -1,0 +1,791 @@
+- generic [ref=e10]:
+  - region "Notifications alt+T"
+  - generic [ref=e5] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=e6]:
+      - img [ref=e7]
+    - generic [ref=e11]:
+      - button "Open issues overlay" [ref=e12]:
+        - generic [ref=e13]:
+          - generic [ref=e14]: "0"
+          - generic [ref=e15]: "1"
+        - generic [ref=e16]: Issue
+      - button "Collapse issues badge" [ref=e17]:
+        - img [ref=e18]
+  - alert [ref=e20]
+  - generic [ref=e21]:
+    - complementary [ref=e22]:
+      - link "Eros" [ref=e24] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e25]: Eros
+      - navigation [ref=e26]:
+        - link "Dashboard" [ref=e27] [cursor=pointer]:
+          - /url: /
+          - img [ref=e28]
+          - text: Dashboard
+        - link "Search" [ref=e33] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e34]
+          - text: Search
+        - link "Discovery" [ref=e37] [cursor=pointer]:
+          - /url: /discovery
+          - img [ref=e38]
+          - text: Discovery
+        - link "Subscriptions" [ref=e41] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e42]
+          - text: Subscriptions
+        - link "Downloads" [ref=e44] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e45]
+          - text: Downloads
+        - link "Jobs" [ref=e48] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e49]
+          - text: Jobs
+        - link "Logs" [ref=e52] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e53]
+          - text: Logs
+        - link "Settings" [ref=e56] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e57]
+          - text: Settings
+      - button "Logout" [ref=e61] [cursor=pointer]:
+        - img [ref=e62]
+        - text: Logout
+    - main [ref=e65]:
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - heading "Logs" [level=1] [ref=e69]
+            - paragraph [ref=e70]: Job execution history
+          - generic [ref=e71]:
+            - button [ref=e72] [cursor=pointer]:
+              - img [ref=e73]
+            - button "Export" [ref=e78] [cursor=pointer]:
+              - img [ref=e79]
+              - text: Export
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - img [ref=e84]
+            - textbox "Search logs..." [ref=e87]
+          - generic [ref=e88]:
+            - button "All (50)" [active] [ref=e89] [cursor=pointer]
+            - button "Torrent Monitor 50" [ref=e90] [cursor=pointer]:
+              - text: Torrent Monitor
+              - generic [ref=e91]: "50"
+        - table [ref=e94]:
+          - rowgroup [ref=e95]:
+            - row "Status Level Source Message Duration Time" [ref=e96]:
+              - columnheader "Status" [ref=e97]
+              - columnheader "Level" [ref=e98]
+              - columnheader "Source" [ref=e99]
+              - columnheader "Message" [ref=e100]
+              - columnheader "Duration" [ref=e101]
+              - columnheader "Time" [ref=e102]
+          - rowgroup [ref=e103]:
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 2m ago" [ref=e104] [cursor=pointer]:
+              - cell [ref=e105]:
+                - generic "Completed" [ref=e106]:
+                  - img [ref=e108]
+              - cell "info" [ref=e110]:
+                - generic [ref=e111]: info
+              - cell "Torrent Monitor" [ref=e112]:
+                - generic [ref=e113]:
+                  - img [ref=e114]
+                  - generic [ref=e116]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e117]:
+                - paragraph [ref=e118]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e119]
+              - cell "2m ago" [ref=e120]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 7m ago" [ref=e121] [cursor=pointer]:
+              - cell [ref=e122]:
+                - generic "Completed" [ref=e123]:
+                  - img [ref=e125]
+              - cell "info" [ref=e127]:
+                - generic [ref=e128]: info
+              - cell "Torrent Monitor" [ref=e129]:
+                - generic [ref=e130]:
+                  - img [ref=e131]
+                  - generic [ref=e133]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e134]:
+                - paragraph [ref=e135]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e136]
+              - cell "7m ago" [ref=e137]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 12m ago" [ref=e138] [cursor=pointer]:
+              - cell [ref=e139]:
+                - generic "Completed" [ref=e140]:
+                  - img [ref=e142]
+              - cell "info" [ref=e144]:
+                - generic [ref=e145]: info
+              - cell "Torrent Monitor" [ref=e146]:
+                - generic [ref=e147]:
+                  - img [ref=e148]
+                  - generic [ref=e150]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e151]:
+                - paragraph [ref=e152]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e153]
+              - cell "12m ago" [ref=e154]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 1s 18m ago" [ref=e155] [cursor=pointer]:
+              - cell [ref=e156]:
+                - generic "Completed" [ref=e157]:
+                  - img [ref=e159]
+              - cell "info" [ref=e161]:
+                - generic [ref=e162]: info
+              - cell "Torrent Monitor" [ref=e163]:
+                - generic [ref=e164]:
+                  - img [ref=e165]
+                  - generic [ref=e167]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e168]:
+                - paragraph [ref=e169]: Torrent Monitor check — 0 active
+              - cell "1s" [ref=e170]
+              - cell "18m ago" [ref=e171]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 23m ago" [ref=e172] [cursor=pointer]:
+              - cell [ref=e173]:
+                - generic "Completed" [ref=e174]:
+                  - img [ref=e176]
+              - cell "info" [ref=e178]:
+                - generic [ref=e179]: info
+              - cell "Torrent Monitor" [ref=e180]:
+                - generic [ref=e181]:
+                  - img [ref=e182]
+                  - generic [ref=e184]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e185]:
+                - paragraph [ref=e186]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e187]
+              - cell "23m ago" [ref=e188]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 24m ago" [ref=e189] [cursor=pointer]:
+              - cell [ref=e190]:
+                - generic "Completed" [ref=e191]:
+                  - img [ref=e193]
+              - cell "info" [ref=e195]:
+                - generic [ref=e196]: info
+              - cell "Torrent Monitor" [ref=e197]:
+                - generic [ref=e198]:
+                  - img [ref=e199]
+                  - generic [ref=e201]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e202]:
+                - paragraph [ref=e203]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e204]
+              - cell "24m ago" [ref=e205]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 25m ago" [ref=e206] [cursor=pointer]:
+              - cell [ref=e207]:
+                - generic "Completed" [ref=e208]:
+                  - img [ref=e210]
+              - cell "info" [ref=e212]:
+                - generic [ref=e213]: info
+              - cell "Torrent Monitor" [ref=e214]:
+                - generic [ref=e215]:
+                  - img [ref=e216]
+                  - generic [ref=e218]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e219]:
+                - paragraph [ref=e220]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e221]
+              - cell "25m ago" [ref=e222]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 26m ago" [ref=e223] [cursor=pointer]:
+              - cell [ref=e224]:
+                - generic "Completed" [ref=e225]:
+                  - img [ref=e227]
+              - cell "info" [ref=e229]:
+                - generic [ref=e230]: info
+              - cell "Torrent Monitor" [ref=e231]:
+                - generic [ref=e232]:
+                  - img [ref=e233]
+                  - generic [ref=e235]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e236]:
+                - paragraph [ref=e237]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e238]
+              - cell "26m ago" [ref=e239]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 27m ago" [ref=e240] [cursor=pointer]:
+              - cell [ref=e241]:
+                - generic "Completed" [ref=e242]:
+                  - img [ref=e244]
+              - cell "info" [ref=e246]:
+                - generic [ref=e247]: info
+              - cell "Torrent Monitor" [ref=e248]:
+                - generic [ref=e249]:
+                  - img [ref=e250]
+                  - generic [ref=e252]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e253]:
+                - paragraph [ref=e254]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e255]
+              - cell "27m ago" [ref=e256]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 28m ago" [ref=e257] [cursor=pointer]:
+              - cell [ref=e258]:
+                - generic "Completed" [ref=e259]:
+                  - img [ref=e261]
+              - cell "info" [ref=e263]:
+                - generic [ref=e264]: info
+              - cell "Torrent Monitor" [ref=e265]:
+                - generic [ref=e266]:
+                  - img [ref=e267]
+                  - generic [ref=e269]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e270]:
+                - paragraph [ref=e271]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e272]
+              - cell "28m ago" [ref=e273]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 29m ago" [ref=e274] [cursor=pointer]:
+              - cell [ref=e275]:
+                - generic "Completed" [ref=e276]:
+                  - img [ref=e278]
+              - cell "info" [ref=e280]:
+                - generic [ref=e281]: info
+              - cell "Torrent Monitor" [ref=e282]:
+                - generic [ref=e283]:
+                  - img [ref=e284]
+                  - generic [ref=e286]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e287]:
+                - paragraph [ref=e288]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e289]
+              - cell "29m ago" [ref=e290]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 30m ago" [ref=e291] [cursor=pointer]:
+              - cell [ref=e292]:
+                - generic "Completed" [ref=e293]:
+                  - img [ref=e295]
+              - cell "info" [ref=e297]:
+                - generic [ref=e298]: info
+              - cell "Torrent Monitor" [ref=e299]:
+                - generic [ref=e300]:
+                  - img [ref=e301]
+                  - generic [ref=e303]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e304]:
+                - paragraph [ref=e305]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e306]
+              - cell "30m ago" [ref=e307]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 31m ago" [ref=e308] [cursor=pointer]:
+              - cell [ref=e309]:
+                - generic "Completed" [ref=e310]:
+                  - img [ref=e312]
+              - cell "info" [ref=e314]:
+                - generic [ref=e315]: info
+              - cell "Torrent Monitor" [ref=e316]:
+                - generic [ref=e317]:
+                  - img [ref=e318]
+                  - generic [ref=e320]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e321]:
+                - paragraph [ref=e322]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e323]
+              - cell "31m ago" [ref=e324]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 32m ago" [ref=e325] [cursor=pointer]:
+              - cell [ref=e326]:
+                - generic "Completed" [ref=e327]:
+                  - img [ref=e329]
+              - cell "info" [ref=e331]:
+                - generic [ref=e332]: info
+              - cell "Torrent Monitor" [ref=e333]:
+                - generic [ref=e334]:
+                  - img [ref=e335]
+                  - generic [ref=e337]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e338]:
+                - paragraph [ref=e339]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e340]
+              - cell "32m ago" [ref=e341]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 33m ago" [ref=e342] [cursor=pointer]:
+              - cell [ref=e343]:
+                - generic "Completed" [ref=e344]:
+                  - img [ref=e346]
+              - cell "info" [ref=e348]:
+                - generic [ref=e349]: info
+              - cell "Torrent Monitor" [ref=e350]:
+                - generic [ref=e351]:
+                  - img [ref=e352]
+                  - generic [ref=e354]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e355]:
+                - paragraph [ref=e356]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e357]
+              - cell "33m ago" [ref=e358]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 34m ago" [ref=e359] [cursor=pointer]:
+              - cell [ref=e360]:
+                - generic "Completed" [ref=e361]:
+                  - img [ref=e363]
+              - cell "info" [ref=e365]:
+                - generic [ref=e366]: info
+              - cell "Torrent Monitor" [ref=e367]:
+                - generic [ref=e368]:
+                  - img [ref=e369]
+                  - generic [ref=e371]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e372]:
+                - paragraph [ref=e373]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e374]
+              - cell "34m ago" [ref=e375]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 1s 35m ago" [ref=e376] [cursor=pointer]:
+              - cell [ref=e377]:
+                - generic "Completed" [ref=e378]:
+                  - img [ref=e380]
+              - cell "info" [ref=e382]:
+                - generic [ref=e383]: info
+              - cell "Torrent Monitor" [ref=e384]:
+                - generic [ref=e385]:
+                  - img [ref=e386]
+                  - generic [ref=e388]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e389]:
+                - paragraph [ref=e390]: Torrent Monitor check — 0 active
+              - cell "1s" [ref=e391]
+              - cell "35m ago" [ref=e392]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 36m ago" [ref=e393] [cursor=pointer]:
+              - cell [ref=e394]:
+                - generic "Completed" [ref=e395]:
+                  - img [ref=e397]
+              - cell "info" [ref=e399]:
+                - generic [ref=e400]: info
+              - cell "Torrent Monitor" [ref=e401]:
+                - generic [ref=e402]:
+                  - img [ref=e403]
+                  - generic [ref=e405]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e406]:
+                - paragraph [ref=e407]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e408]
+              - cell "36m ago" [ref=e409]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 37m ago" [ref=e410] [cursor=pointer]:
+              - cell [ref=e411]:
+                - generic "Completed" [ref=e412]:
+                  - img [ref=e414]
+              - cell "info" [ref=e416]:
+                - generic [ref=e417]: info
+              - cell "Torrent Monitor" [ref=e418]:
+                - generic [ref=e419]:
+                  - img [ref=e420]
+                  - generic [ref=e422]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e423]:
+                - paragraph [ref=e424]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e425]
+              - cell "37m ago" [ref=e426]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 38m ago" [ref=e427] [cursor=pointer]:
+              - cell [ref=e428]:
+                - generic "Completed" [ref=e429]:
+                  - img [ref=e431]
+              - cell "info" [ref=e433]:
+                - generic [ref=e434]: info
+              - cell "Torrent Monitor" [ref=e435]:
+                - generic [ref=e436]:
+                  - img [ref=e437]
+                  - generic [ref=e439]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e440]:
+                - paragraph [ref=e441]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e442]
+              - cell "38m ago" [ref=e443]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 39m ago" [ref=e444] [cursor=pointer]:
+              - cell [ref=e445]:
+                - generic "Completed" [ref=e446]:
+                  - img [ref=e448]
+              - cell "info" [ref=e450]:
+                - generic [ref=e451]: info
+              - cell "Torrent Monitor" [ref=e452]:
+                - generic [ref=e453]:
+                  - img [ref=e454]
+                  - generic [ref=e456]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e457]:
+                - paragraph [ref=e458]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e459]
+              - cell "39m ago" [ref=e460]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 40m ago" [ref=e461] [cursor=pointer]:
+              - cell [ref=e462]:
+                - generic "Completed" [ref=e463]:
+                  - img [ref=e465]
+              - cell "info" [ref=e467]:
+                - generic [ref=e468]: info
+              - cell "Torrent Monitor" [ref=e469]:
+                - generic [ref=e470]:
+                  - img [ref=e471]
+                  - generic [ref=e473]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e474]:
+                - paragraph [ref=e475]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e476]
+              - cell "40m ago" [ref=e477]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 41m ago" [ref=e478] [cursor=pointer]:
+              - cell [ref=e479]:
+                - generic "Completed" [ref=e480]:
+                  - img [ref=e482]
+              - cell "info" [ref=e484]:
+                - generic [ref=e485]: info
+              - cell "Torrent Monitor" [ref=e486]:
+                - generic [ref=e487]:
+                  - img [ref=e488]
+                  - generic [ref=e490]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e491]:
+                - paragraph [ref=e492]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e493]
+              - cell "41m ago" [ref=e494]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 1s 42m ago" [ref=e495] [cursor=pointer]:
+              - cell [ref=e496]:
+                - generic "Completed" [ref=e497]:
+                  - img [ref=e499]
+              - cell "info" [ref=e501]:
+                - generic [ref=e502]: info
+              - cell "Torrent Monitor" [ref=e503]:
+                - generic [ref=e504]:
+                  - img [ref=e505]
+                  - generic [ref=e507]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e508]:
+                - paragraph [ref=e509]: Torrent Monitor check — 0 active
+              - cell "1s" [ref=e510]
+              - cell "42m ago" [ref=e511]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 43m ago" [ref=e512] [cursor=pointer]:
+              - cell [ref=e513]:
+                - generic "Completed" [ref=e514]:
+                  - img [ref=e516]
+              - cell "info" [ref=e518]:
+                - generic [ref=e519]: info
+              - cell "Torrent Monitor" [ref=e520]:
+                - generic [ref=e521]:
+                  - img [ref=e522]
+                  - generic [ref=e524]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e525]:
+                - paragraph [ref=e526]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e527]
+              - cell "43m ago" [ref=e528]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 44m ago" [ref=e529] [cursor=pointer]:
+              - cell [ref=e530]:
+                - generic "Completed" [ref=e531]:
+                  - img [ref=e533]
+              - cell "info" [ref=e535]:
+                - generic [ref=e536]: info
+              - cell "Torrent Monitor" [ref=e537]:
+                - generic [ref=e538]:
+                  - img [ref=e539]
+                  - generic [ref=e541]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e542]:
+                - paragraph [ref=e543]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e544]
+              - cell "44m ago" [ref=e545]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 45m ago" [ref=e546] [cursor=pointer]:
+              - cell [ref=e547]:
+                - generic "Completed" [ref=e548]:
+                  - img [ref=e550]
+              - cell "info" [ref=e552]:
+                - generic [ref=e553]: info
+              - cell "Torrent Monitor" [ref=e554]:
+                - generic [ref=e555]:
+                  - img [ref=e556]
+                  - generic [ref=e558]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e559]:
+                - paragraph [ref=e560]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e561]
+              - cell "45m ago" [ref=e562]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 46m ago" [ref=e563] [cursor=pointer]:
+              - cell [ref=e564]:
+                - generic "Completed" [ref=e565]:
+                  - img [ref=e567]
+              - cell "info" [ref=e569]:
+                - generic [ref=e570]: info
+              - cell "Torrent Monitor" [ref=e571]:
+                - generic [ref=e572]:
+                  - img [ref=e573]
+                  - generic [ref=e575]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e576]:
+                - paragraph [ref=e577]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e578]
+              - cell "46m ago" [ref=e579]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 47m ago" [ref=e580] [cursor=pointer]:
+              - cell [ref=e581]:
+                - generic "Completed" [ref=e582]:
+                  - img [ref=e584]
+              - cell "info" [ref=e586]:
+                - generic [ref=e587]: info
+              - cell "Torrent Monitor" [ref=e588]:
+                - generic [ref=e589]:
+                  - img [ref=e590]
+                  - generic [ref=e592]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e593]:
+                - paragraph [ref=e594]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e595]
+              - cell "47m ago" [ref=e596]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 48m ago" [ref=e597] [cursor=pointer]:
+              - cell [ref=e598]:
+                - generic "Completed" [ref=e599]:
+                  - img [ref=e601]
+              - cell "info" [ref=e603]:
+                - generic [ref=e604]: info
+              - cell "Torrent Monitor" [ref=e605]:
+                - generic [ref=e606]:
+                  - img [ref=e607]
+                  - generic [ref=e609]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e610]:
+                - paragraph [ref=e611]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e612]
+              - cell "48m ago" [ref=e613]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 49m ago" [ref=e614] [cursor=pointer]:
+              - cell [ref=e615]:
+                - generic "Completed" [ref=e616]:
+                  - img [ref=e618]
+              - cell "info" [ref=e620]:
+                - generic [ref=e621]: info
+              - cell "Torrent Monitor" [ref=e622]:
+                - generic [ref=e623]:
+                  - img [ref=e624]
+                  - generic [ref=e626]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e627]:
+                - paragraph [ref=e628]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e629]
+              - cell "49m ago" [ref=e630]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 50m ago" [ref=e631] [cursor=pointer]:
+              - cell [ref=e632]:
+                - generic "Completed" [ref=e633]:
+                  - img [ref=e635]
+              - cell "info" [ref=e637]:
+                - generic [ref=e638]: info
+              - cell "Torrent Monitor" [ref=e639]:
+                - generic [ref=e640]:
+                  - img [ref=e641]
+                  - generic [ref=e643]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e644]:
+                - paragraph [ref=e645]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e646]
+              - cell "50m ago" [ref=e647]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 51m ago" [ref=e648] [cursor=pointer]:
+              - cell [ref=e649]:
+                - generic "Completed" [ref=e650]:
+                  - img [ref=e652]
+              - cell "info" [ref=e654]:
+                - generic [ref=e655]: info
+              - cell "Torrent Monitor" [ref=e656]:
+                - generic [ref=e657]:
+                  - img [ref=e658]
+                  - generic [ref=e660]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e661]:
+                - paragraph [ref=e662]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e663]
+              - cell "51m ago" [ref=e664]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 52m ago" [ref=e665] [cursor=pointer]:
+              - cell [ref=e666]:
+                - generic "Completed" [ref=e667]:
+                  - img [ref=e669]
+              - cell "info" [ref=e671]:
+                - generic [ref=e672]: info
+              - cell "Torrent Monitor" [ref=e673]:
+                - generic [ref=e674]:
+                  - img [ref=e675]
+                  - generic [ref=e677]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e678]:
+                - paragraph [ref=e679]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e680]
+              - cell "52m ago" [ref=e681]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 53m ago" [ref=e682] [cursor=pointer]:
+              - cell [ref=e683]:
+                - generic "Completed" [ref=e684]:
+                  - img [ref=e686]
+              - cell "info" [ref=e688]:
+                - generic [ref=e689]: info
+              - cell "Torrent Monitor" [ref=e690]:
+                - generic [ref=e691]:
+                  - img [ref=e692]
+                  - generic [ref=e694]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e695]:
+                - paragraph [ref=e696]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e697]
+              - cell "53m ago" [ref=e698]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 54m ago" [ref=e699] [cursor=pointer]:
+              - cell [ref=e700]:
+                - generic "Completed" [ref=e701]:
+                  - img [ref=e703]
+              - cell "info" [ref=e705]:
+                - generic [ref=e706]: info
+              - cell "Torrent Monitor" [ref=e707]:
+                - generic [ref=e708]:
+                  - img [ref=e709]
+                  - generic [ref=e711]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e712]:
+                - paragraph [ref=e713]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e714]
+              - cell "54m ago" [ref=e715]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 55m ago" [ref=e716] [cursor=pointer]:
+              - cell [ref=e717]:
+                - generic "Completed" [ref=e718]:
+                  - img [ref=e720]
+              - cell "info" [ref=e722]:
+                - generic [ref=e723]: info
+              - cell "Torrent Monitor" [ref=e724]:
+                - generic [ref=e725]:
+                  - img [ref=e726]
+                  - generic [ref=e728]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e729]:
+                - paragraph [ref=e730]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e731]
+              - cell "55m ago" [ref=e732]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 56m ago" [ref=e733] [cursor=pointer]:
+              - cell [ref=e734]:
+                - generic "Completed" [ref=e735]:
+                  - img [ref=e737]
+              - cell "info" [ref=e739]:
+                - generic [ref=e740]: info
+              - cell "Torrent Monitor" [ref=e741]:
+                - generic [ref=e742]:
+                  - img [ref=e743]
+                  - generic [ref=e745]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e746]:
+                - paragraph [ref=e747]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e748]
+              - cell "56m ago" [ref=e749]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 57m ago" [ref=e750] [cursor=pointer]:
+              - cell [ref=e751]:
+                - generic "Completed" [ref=e752]:
+                  - img [ref=e754]
+              - cell "info" [ref=e756]:
+                - generic [ref=e757]: info
+              - cell "Torrent Monitor" [ref=e758]:
+                - generic [ref=e759]:
+                  - img [ref=e760]
+                  - generic [ref=e762]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e763]:
+                - paragraph [ref=e764]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e765]
+              - cell "57m ago" [ref=e766]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 58m ago" [ref=e767] [cursor=pointer]:
+              - cell [ref=e768]:
+                - generic "Completed" [ref=e769]:
+                  - img [ref=e771]
+              - cell "info" [ref=e773]:
+                - generic [ref=e774]: info
+              - cell "Torrent Monitor" [ref=e775]:
+                - generic [ref=e776]:
+                  - img [ref=e777]
+                  - generic [ref=e779]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e780]:
+                - paragraph [ref=e781]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e782]
+              - cell "58m ago" [ref=e783]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 59m ago" [ref=e784] [cursor=pointer]:
+              - cell [ref=e785]:
+                - generic "Completed" [ref=e786]:
+                  - img [ref=e788]
+              - cell "info" [ref=e790]:
+                - generic [ref=e791]: info
+              - cell "Torrent Monitor" [ref=e792]:
+                - generic [ref=e793]:
+                  - img [ref=e794]
+                  - generic [ref=e796]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e797]:
+                - paragraph [ref=e798]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e799]
+              - cell "59m ago" [ref=e800]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 1h ago" [ref=e801] [cursor=pointer]:
+              - cell [ref=e802]:
+                - generic "Completed" [ref=e803]:
+                  - img [ref=e805]
+              - cell "info" [ref=e807]:
+                - generic [ref=e808]: info
+              - cell "Torrent Monitor" [ref=e809]:
+                - generic [ref=e810]:
+                  - img [ref=e811]
+                  - generic [ref=e813]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e814]:
+                - paragraph [ref=e815]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e816]
+              - cell "1h ago" [ref=e817]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 1h ago" [ref=e818] [cursor=pointer]:
+              - cell [ref=e819]:
+                - generic "Completed" [ref=e820]:
+                  - img [ref=e822]
+              - cell "info" [ref=e824]:
+                - generic [ref=e825]: info
+              - cell "Torrent Monitor" [ref=e826]:
+                - generic [ref=e827]:
+                  - img [ref=e828]
+                  - generic [ref=e830]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e831]:
+                - paragraph [ref=e832]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e833]
+              - cell "1h ago" [ref=e834]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 1h ago" [ref=e835] [cursor=pointer]:
+              - cell [ref=e836]:
+                - generic "Completed" [ref=e837]:
+                  - img [ref=e839]
+              - cell "info" [ref=e841]:
+                - generic [ref=e842]: info
+              - cell "Torrent Monitor" [ref=e843]:
+                - generic [ref=e844]:
+                  - img [ref=e845]
+                  - generic [ref=e847]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e848]:
+                - paragraph [ref=e849]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e850]
+              - cell "1h ago" [ref=e851]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 1h ago" [ref=e852] [cursor=pointer]:
+              - cell [ref=e853]:
+                - generic "Completed" [ref=e854]:
+                  - img [ref=e856]
+              - cell "info" [ref=e858]:
+                - generic [ref=e859]: info
+              - cell "Torrent Monitor" [ref=e860]:
+                - generic [ref=e861]:
+                  - img [ref=e862]
+                  - generic [ref=e864]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e865]:
+                - paragraph [ref=e866]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e867]
+              - cell "1h ago" [ref=e868]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 1h ago" [ref=e869] [cursor=pointer]:
+              - cell [ref=e870]:
+                - generic "Completed" [ref=e871]:
+                  - img [ref=e873]
+              - cell "info" [ref=e875]:
+                - generic [ref=e876]: info
+              - cell "Torrent Monitor" [ref=e877]:
+                - generic [ref=e878]:
+                  - img [ref=e879]
+                  - generic [ref=e881]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e882]:
+                - paragraph [ref=e883]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e884]
+              - cell "1h ago" [ref=e885]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 1h ago" [ref=e886] [cursor=pointer]:
+              - cell [ref=e887]:
+                - generic "Completed" [ref=e888]:
+                  - img [ref=e890]
+              - cell "info" [ref=e892]:
+                - generic [ref=e893]: info
+              - cell "Torrent Monitor" [ref=e894]:
+                - generic [ref=e895]:
+                  - img [ref=e896]
+                  - generic [ref=e898]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e899]:
+                - paragraph [ref=e900]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e901]
+              - cell "1h ago" [ref=e902]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 1h ago" [ref=e903] [cursor=pointer]:
+              - cell [ref=e904]:
+                - generic "Completed" [ref=e905]:
+                  - img [ref=e907]
+              - cell "info" [ref=e909]:
+                - generic [ref=e910]: info
+              - cell "Torrent Monitor" [ref=e911]:
+                - generic [ref=e912]:
+                  - img [ref=e913]
+                  - generic [ref=e915]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e916]:
+                - paragraph [ref=e917]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e918]
+              - cell "1h ago" [ref=e919]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 1h ago" [ref=e920] [cursor=pointer]:
+              - cell [ref=e921]:
+                - generic "Completed" [ref=e922]:
+                  - img [ref=e924]
+              - cell "info" [ref=e926]:
+                - generic [ref=e927]: info
+              - cell "Torrent Monitor" [ref=e928]:
+                - generic [ref=e929]:
+                  - img [ref=e930]
+                  - generic [ref=e932]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e933]:
+                - paragraph [ref=e934]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e935]
+              - cell "1h ago" [ref=e936]
+            - row "info Torrent Monitor Torrent Monitor check — 0 active 0s 1h ago" [ref=e937] [cursor=pointer]:
+              - cell [ref=e938]:
+                - generic "Completed" [ref=e939]:
+                  - img [ref=e941]
+              - cell "info" [ref=e943]:
+                - generic [ref=e944]: info
+              - cell "Torrent Monitor" [ref=e945]:
+                - generic [ref=e946]:
+                  - img [ref=e947]
+                  - generic [ref=e949]: Torrent Monitor
+              - cell "Torrent Monitor check — 0 active" [ref=e950]:
+                - paragraph [ref=e951]: Torrent Monitor check — 0 active
+              - cell "0s" [ref=e952]
+              - cell "1h ago" [ref=e953]
+        - generic [ref=e954]:
+          - paragraph [ref=e955]: Showing 50 entries (auto-refresh every 10s)
+          - generic [ref=e956]:
+            - button "Previous" [disabled]
+            - button "Next" [ref=e957] [cursor=pointer]

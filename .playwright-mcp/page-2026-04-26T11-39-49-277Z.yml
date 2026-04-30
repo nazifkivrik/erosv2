@@ -1,0 +1,181 @@
+- generic:
+  - region "Notifications alt+T"
+  - alert
+  - generic:
+    - complementary:
+      - generic:
+        - link:
+          - /url: /
+          - generic: Eros
+      - navigation:
+        - link:
+          - /url: /
+          - img
+          - text: Dashboard
+        - link:
+          - /url: /search
+          - img
+          - text: Search
+        - link:
+          - /url: /discovery
+          - img
+          - text: Discovery
+        - link:
+          - /url: /subscriptions
+          - img
+          - text: Subscriptions
+        - link:
+          - /url: /performers
+          - img
+          - text: Performers
+        - link:
+          - /url: /studios
+          - img
+          - text: Studios
+        - link:
+          - /url: /downloads
+          - img
+          - text: Downloads
+        - link:
+          - /url: /jobs
+          - img
+          - text: Jobs
+        - link:
+          - /url: /logs
+          - img
+          - text: Logs
+        - link:
+          - /url: /settings
+          - img
+          - text: Settings
+      - generic:
+        - button:
+          - img
+          - text: Logout
+    - main:
+      - generic:
+        - generic:
+          - heading [level=1]: Settings
+          - paragraph: Configure your Eros application
+        - generic:
+          - tablist:
+            - tab:
+              - img
+              - text: General
+            - tab [selected]:
+              - img
+              - text: Services
+            - tab:
+              - img
+              - text: Quality
+            - tab:
+              - img
+              - text: Download Paths
+            - tab:
+              - img
+              - text: Torrent
+            - tab:
+              - img
+              - text: Matching
+            - tab:
+              - img
+              - text: Jobs
+            - tab:
+              - img
+              - text: File Mgmt
+          - tabpanel:
+            - generic:
+              - generic:
+                - generic:
+                  - heading [level=3]: Service Connections
+                  - paragraph: Manage external service connections
+                - button [expanded]:
+                  - img
+                  - text: Add Connection
+              - generic:
+                - generic:
+                  - table:
+                    - rowgroup:
+                      - row:
+                        - columnheader: Name
+                        - columnheader: Type
+                        - columnheader: Provider
+                        - columnheader: URL
+                        - columnheader: Status
+                        - columnheader: Actions
+                    - rowgroup:
+                      - row:
+                        - cell: Prowlarr
+                        - cell:
+                          - generic: indexer
+                        - cell: Prowlarr
+                        - cell: http://prowlarr:9696
+                        - cell:
+                          - generic: Active
+                        - cell:
+                          - generic:
+                            - button:
+                              - img
+                            - button:
+                              - img
+                      - row:
+                        - cell: qBittorrent
+                        - cell:
+                          - generic: torrent client
+                        - cell: qBittorrent
+                        - cell: http://qbittorrent:8180
+                        - cell:
+                          - generic: Active
+                        - cell:
+                          - generic:
+                            - button:
+                              - img
+                            - button:
+                              - img
+  - dialog "Add Service Connection" [ref=e360]:
+    - generic [ref=e361]:
+      - heading "Add Service Connection" [level=2] [ref=e362]
+      - paragraph [ref=e363]: Configure connection to external services
+    - generic [ref=e364]:
+      - generic [ref=e365]:
+        - generic [ref=e366]:
+          - text: Name
+          - textbox "Name" [ref=e367]: TPDB
+        - generic [ref=e368]:
+          - text: Type
+          - combobox [active] [ref=e369] [cursor=pointer]:
+            - generic: Metadata Provider
+            - img [ref=e370]
+          - combobox [ref=e372]
+      - generic [ref=e373]:
+        - text: Provider
+        - textbox "Provider" [ref=e374]:
+          - /placeholder: e.g., qBittorrent, Prowlarr, TPDB, StashDB
+          - text: TPDB
+      - generic [ref=e375]:
+        - text: URL
+        - textbox "URL" [ref=e376]:
+          - /placeholder: http://localhost:8080
+          - text: https://api.tpdb30.com
+      - generic [ref=e377]:
+        - generic [ref=e378]:
+          - text: API Key
+          - textbox "API Key" [ref=e379]:
+            - /placeholder: Optional
+            - text: 1cutzh3lvGCNwaYGRzJbeAzK5cBukZ4JSq6raG1F0e52560e
+        - generic [ref=e380]:
+          - text: Username
+          - textbox "Username" [ref=e381]:
+            - /placeholder: Optional
+      - generic [ref=e382]:
+        - text: Password
+        - textbox "Password" [ref=e383]:
+          - /placeholder: Optional
+      - generic [ref=e384]:
+        - button "Test Connection" [ref=e385] [cursor=pointer]:
+          - img [ref=e386]
+          - text: Test Connection
+        - button "Create" [ref=e388] [cursor=pointer]
+    - button "Close" [ref=e389] [cursor=pointer]:
+      - img [ref=e390]
+      - generic [ref=e393]: Close

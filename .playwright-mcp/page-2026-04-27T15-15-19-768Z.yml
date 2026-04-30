@@ -1,0 +1,121 @@
+- generic [active] [ref=e1]:
+  - region "Notifications alt+T"
+  - alert [ref=e2]
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - link "Eros" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]: Eros
+      - navigation [ref=e8]:
+        - link "Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: /
+          - img [ref=e10]
+          - text: Dashboard
+        - link "Search" [ref=e15] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e16]
+          - text: Search
+        - link "Subscriptions" [ref=e19] [cursor=pointer]:
+          - /url: /subscriptions
+          - img [ref=e20]
+          - text: Subscriptions
+        - link "Downloads" [ref=e22] [cursor=pointer]:
+          - /url: /downloads
+          - img [ref=e23]
+          - text: Downloads
+        - link "Jobs" [ref=e26] [cursor=pointer]:
+          - /url: /jobs
+          - img [ref=e27]
+          - text: Jobs
+        - link "Logs" [ref=e30] [cursor=pointer]:
+          - /url: /logs
+          - img [ref=e31]
+          - text: Logs
+        - link "Settings" [ref=e34] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e35]
+          - text: Settings
+      - button "Logout" [ref=e39] [cursor=pointer]:
+        - img [ref=e40]
+        - text: Logout
+    - main [ref=e43]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - heading "Jobs" [level=1] [ref=e47]
+            - paragraph [ref=e48]: Manage background jobs and scheduled tasks
+          - button [ref=e50] [cursor=pointer]:
+            - img [ref=e51]
+        - generic [ref=e56]:
+          - generic [ref=e57]:
+            - generic [ref=e59]:
+              - heading "Running" [level=3] [ref=e60]
+              - img [ref=e61]
+            - generic [ref=e63]:
+              - generic [ref=e64]: "0"
+              - paragraph [ref=e65]: jobs active
+          - generic [ref=e66]:
+            - generic [ref=e68]:
+              - heading "Scheduled" [level=3] [ref=e69]
+              - img [ref=e70]
+            - generic [ref=e73]:
+              - generic [ref=e74]: "4"
+              - paragraph [ref=e75]: jobs scheduled
+          - generic [ref=e76]:
+            - generic [ref=e78]:
+              - heading "Idle" [level=3] [ref=e79]
+              - img [ref=e80]
+            - generic [ref=e83]:
+              - generic [ref=e84]: "0"
+              - paragraph [ref=e85]: jobs available
+        - generic [ref=e87]:
+          - heading "Scheduled" [level=2] [ref=e88]:
+            - img [ref=e89]
+            - text: Scheduled
+          - generic [ref=e92]:
+            - generic [ref=e93]:
+              - generic [ref=e94]:
+                - generic [ref=e95]:
+                  - heading "Subscription Search" [level=3] [ref=e96]
+                  - generic [ref=e97]: scheduled
+                - paragraph [ref=e98]:
+                  - generic [ref=e99]:
+                    - img [ref=e100]
+                    - text: "Last run: 3h ago"
+              - button "Run Now" [ref=e104] [cursor=pointer]:
+                - img [ref=e105]
+                - text: Run Now
+            - generic [ref=e107]:
+              - generic [ref=e108]:
+                - generic [ref=e109]:
+                  - heading "Torrent Monitor" [level=3] [ref=e110]
+                  - generic [ref=e111]: scheduled
+                - paragraph [ref=e112]:
+                  - generic [ref=e113]:
+                    - img [ref=e114]
+                    - text: "Last run: just now"
+              - button "Run Now" [ref=e118] [cursor=pointer]:
+                - img [ref=e119]
+                - text: Run Now
+            - generic [ref=e121]:
+              - generic [ref=e122]:
+                - generic [ref=e123]:
+                  - heading "Metadata Refresh" [level=3] [ref=e124]
+                  - generic [ref=e125]: scheduled
+                - paragraph [ref=e126]:
+                  - generic [ref=e127]:
+                    - img [ref=e128]
+                    - text: "Last run: 12h ago"
+              - button "Run Now" [ref=e132] [cursor=pointer]:
+                - img [ref=e133]
+                - text: Run Now
+            - generic [ref=e135]:
+              - generic [ref=e136]:
+                - generic [ref=e137]:
+                  - heading "Cleanup" [level=3] [ref=e138]
+                  - generic [ref=e139]: scheduled
+                - paragraph
+              - button "Run Now" [ref=e141] [cursor=pointer]:
+                - img [ref=e142]
+                - text: Run Now
+        - paragraph [ref=e144]: Auto-refreshing every 5 seconds

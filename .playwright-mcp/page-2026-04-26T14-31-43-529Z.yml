@@ -1,0 +1,163 @@
+- generic:
+  - region "Notifications alt+T"
+  - alert
+  - generic:
+    - complementary:
+      - generic:
+        - link:
+          - /url: /
+          - generic: Eros
+      - navigation:
+        - link:
+          - /url: /
+          - img
+          - text: Dashboard
+        - link:
+          - /url: /search
+          - img
+          - text: Search
+        - link:
+          - /url: /discovery
+          - img
+          - text: Discovery
+        - link:
+          - /url: /subscriptions
+          - img
+          - text: Subscriptions
+        - link:
+          - /url: /performers
+          - img
+          - text: Performers
+        - link:
+          - /url: /studios
+          - img
+          - text: Studios
+        - link:
+          - /url: /downloads
+          - img
+          - text: Downloads
+        - link:
+          - /url: /jobs
+          - img
+          - text: Jobs
+        - link:
+          - /url: /logs
+          - img
+          - text: Logs
+        - link:
+          - /url: /settings
+          - img
+          - text: Settings
+      - generic:
+        - button:
+          - img
+          - text: Logout
+    - main:
+      - generic:
+        - generic:
+          - heading [level=1]: Search
+          - paragraph: Search for performers and studios to subscribe
+        - generic:
+          - img
+          - textbox:
+            - /placeholder: Search performers or studios...
+            - text: Jade Harper
+        - generic:
+          - tablist:
+            - tab [selected]: All
+            - tab: Performers
+            - tab: Studios
+          - tabpanel:
+            - generic:
+              - generic:
+                - heading [level=3]:
+                  - img
+                  - text: Performers
+                - generic:
+                  - button:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Jade Harper
+                        - paragraph: Australian
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+                  - button:
+                    - generic:
+                      - generic:
+                        - generic: J
+                      - generic:
+                        - heading [level=3]: Jake Harper
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Subscribe
+  - dialog "Jade Harper Jade Harper Performer" [ref=e107]:
+    - generic [ref=e108]:
+      - heading "Jade Harper Jade Harper Performer" [level=2] [ref=e109]:
+        - img "Jade Harper" [ref=e111]
+        - generic [ref=e112]:
+          - generic [ref=e113]: Jade Harper
+          - generic [ref=e115]:
+            - img [ref=e116]
+            - text: Performer
+      - paragraph [ref=e119]: Subscribe to Jade Harper with optional quality profile
+    - generic [ref=e120]:
+      - generic [ref=e121]:
+        - generic:
+          - generic:
+            - img "Jade Harper"
+        - generic [ref=e122]:
+          - paragraph [ref=e123]: No additional information available
+          - generic [ref=e125]:
+            - generic [ref=e126]:
+              - generic [ref=e127]: Birth Date
+              - generic [ref=e128]: December 30, 2001 (24)
+            - generic [ref=e129]:
+              - generic [ref=e130]: Nationality
+              - generic [ref=e131]: Australian
+            - generic [ref=e132]:
+              - generic [ref=e133]: Gender
+              - generic [ref=e134]: Female
+            - generic [ref=e135]:
+              - generic [ref=e136]: Ethnicity
+              - generic [ref=e137]: Caucasian
+            - generic [ref=e138]:
+              - generic [ref=e139]: Height
+              - generic [ref=e140]: 165cm
+            - generic [ref=e141]:
+              - generic [ref=e142]: Weight
+              - generic [ref=e143]: 54kg
+            - generic [ref=e144]:
+              - generic [ref=e145]: Measurements
+              - generic [ref=e146]: 34F-24-35
+            - generic [ref=e147]:
+              - generic [ref=e148]: Eye Color
+              - generic [ref=e149]: Brown
+            - generic [ref=e150]:
+              - generic [ref=e151]: Hair Color
+              - generic [ref=e152]: Brunette
+            - generic [ref=e153]:
+              - generic [ref=e154]: Career Start
+              - generic [ref=e155]: "2020"
+          - generic [ref=e156]: a.k.a. Jade Hutchison, Jadehub, Jadehubx
+          - generic [ref=e158]:
+            - img [ref=e159]
+            - paragraph [ref=e161]: Eros will automatically search for and download new scenes featuring this performer.
+      - generic [ref=e163]:
+        - generic [ref=e164]:
+          - img [ref=e165]
+          - text: Quality Profile
+        - combobox [active] [ref=e167] [cursor=pointer]:
+          - generic: No preference
+          - img [ref=e168]
+    - generic [ref=e170]:
+      - button "Cancel" [ref=e171] [cursor=pointer]
+      - button "Subscribe" [ref=e172] [cursor=pointer]:
+        - img [ref=e173]
+        - text: Subscribe
+    - button "Close" [ref=e175] [cursor=pointer]:
+      - img [ref=e176]
+      - generic [ref=e179]: Close

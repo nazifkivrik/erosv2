@@ -1,0 +1,180 @@
+- generic:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert
+  - generic:
+    - complementary:
+      - generic:
+        - link:
+          - /url: /
+          - generic: Eros
+      - navigation:
+        - link:
+          - /url: /
+          - img
+          - text: Dashboard
+        - link:
+          - /url: /search
+          - img
+          - text: Search
+        - link:
+          - /url: /discovery
+          - img
+          - text: Discovery
+        - link:
+          - /url: /subscriptions
+          - img
+          - text: Subscriptions
+        - link:
+          - /url: /performers
+          - img
+          - text: Performers
+        - link:
+          - /url: /studios
+          - img
+          - text: Studios
+        - link:
+          - /url: /downloads
+          - img
+          - text: Downloads
+        - link:
+          - /url: /jobs
+          - img
+          - text: Jobs
+        - link:
+          - /url: /logs
+          - img
+          - text: Logs
+        - link:
+          - /url: /settings
+          - img
+          - text: Settings
+      - generic:
+        - button:
+          - img
+          - text: Logout
+    - main:
+      - generic:
+        - generic:
+          - heading [level=1]: Settings
+          - paragraph: Configure your Eros application
+        - generic:
+          - tablist:
+            - tab:
+              - img
+              - text: General
+            - tab:
+              - img
+              - text: Services
+            - tab:
+              - img
+              - text: Quality
+            - tab:
+              - img
+              - text: Download Paths
+            - tab:
+              - img
+              - text: Torrent
+            - tab [selected]:
+              - img
+              - text: Matching
+            - tab:
+              - img
+              - text: Jobs
+            - tab:
+              - img
+              - text: File Mgmt
+          - tabpanel:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img
+                      - generic:
+                        - heading [level=3]: Eşleştirme Rehberi
+                        - paragraph: Hangi yöntemi ne zaman seçmelisiniz?
+                    - img
+              - generic:
+                - generic:
+                  - heading [level=3]: Eşleştirme Yöntemi
+                  - paragraph: Torrent eşleştirme ve seçim yöntemini belirleyin
+                - generic:
+                  - generic:
+                    - button:
+                      - img
+                      - generic:
+                        - paragraph: Metin Tabanlı
+                        - paragraph: Jaccard benzerliği ile gruplama. AI gerekmez.
+                    - button:
+                      - img
+                      - generic:
+                        - paragraph: Semantic
+                        - paragraph: Embedding ile akıllı gruplama. Daha doğru sonuçlar.
+                    - button:
+                      - img
+                      - generic:
+                        - paragraph: LLM Seçimi
+                        - paragraph: AI ile en iyi torrenti seçer. Gruplama yapılmaz.
+              - generic:
+                - generic:
+                  - img
+                  - generic:
+                    - heading [level=3]: LLM Ayarları
+                    - paragraph: AI sağlayıcı ve model yapılandırması
+                - generic:
+                  - generic:
+                    - text: Sağlayıcı
+                    - generic:
+                      - button:
+                        - img
+                        - generic:
+                          - paragraph: Yerel
+                          - paragraph: "@huggingface/transformers"
+                      - button:
+                        - img
+                        - generic:
+                          - paragraph: Ollama
+                          - paragraph: Yerel API sunucusu
+                      - button:
+                        - img
+                        - generic:
+                          - paragraph: OpenAI
+                          - paragraph: GPT-4o, GPT-4o-mini
+                      - button:
+                        - img
+                        - generic:
+                          - paragraph: Gemini
+                          - paragraph: Google Gemini API
+                  - generic:
+                    - text: Yerel Model
+                    - combobox [expanded]:
+                      - generic: TinyLlama 1.1B Chat — 1.1GB — En kaliteli, önerilen
+                      - img
+                    - combobox
+                    - paragraph: İlk çalıştırmada model indirilir. TinyLlama en kaliteli sonucu verir, FLAN-T5 daha hafiftir.
+                  - generic: LLM modunda gruplama yapılmaz. Tüm indexer sonuçları AI'e gönderilir, en iyi torrent kalite profiline göre seçilir.
+                  - generic:
+                    - text: Arama Limiti
+                    - spinbutton: "100"
+                    - paragraph: Arama başına maksimum sonuç sayısı
+              - button: Kaydet
+  - listbox [ref=e251]:
+    - option "TinyLlama 1.1B Chat — 1.1GB — En kaliteli, önerilen" [active] [selected] [ref=e252]:
+      - img [ref=e255]
+      - generic [ref=e257]: TinyLlama 1.1B Chat — 1.1GB — En kaliteli, önerilen
+    - option "LaMini-Flan 783M — 783MB — Kaliteli T5" [ref=e258]:
+      - generic [ref=e260]: LaMini-Flan 783M — 783MB — Kaliteli T5
+    - option "Qwen 1.5 0.5B Chat — 500MB — Hızlı chat model" [ref=e261]:
+      - generic [ref=e263]: Qwen 1.5 0.5B Chat — 500MB — Hızlı chat model
+    - option "LaMini-Flan 248M — 248MB — Hafif, dengeli" [ref=e264]:
+      - generic [ref=e266]: LaMini-Flan 248M — 248MB — Hafif, dengeli
+    - option "FLAN-T5 Small — 77MB — Hızlı, temel" [ref=e267]:
+      - generic [ref=e269]: FLAN-T5 Small — 77MB — Hızlı, temel
+    - option "FLAN-T5 Base — 250MB — Kaliteli" [ref=e270]:
+      - generic [ref=e272]: FLAN-T5 Base — 250MB — Kaliteli
+    - option "LaMini-Flan 77M — 77MB — Çok hafif" [ref=e273]:
+      - generic [ref=e275]: LaMini-Flan 77M — 77MB — Çok hafif
+    - option "Özel model..." [ref=e276]:
+      - generic [ref=e278]: Özel model...

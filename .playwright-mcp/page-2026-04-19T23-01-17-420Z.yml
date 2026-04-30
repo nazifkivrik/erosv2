@@ -1,0 +1,23 @@
+- generic [active] [ref=e10]:
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert [ref=e11]
+  - generic [ref=e14]:
+    - generic [ref=e15]:
+      - heading "Welcome to Eros" [level=3] [ref=e16]
+      - paragraph [ref=e17]: Complete the initial setup to get started
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - text: Admin Username
+        - textbox "Admin Username" [ref=e21]:
+          - /placeholder: Choose a username
+      - generic [ref=e22]:
+        - text: Admin Password
+        - textbox "Admin Password" [ref=e23]:
+          - /placeholder: Choose a password
+      - generic [ref=e24]:
+        - text: Email (optional)
+        - textbox "Email (optional)" [ref=e25]:
+          - /placeholder: your@email.com
+      - button "Complete Setup" [ref=e26] [cursor=pointer]
